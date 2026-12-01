@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rootfetch",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Size, growth, owner and abuse signals for ~1,080 domain extensions (TLDs), from ICANN zone files counted daily.",
   "author": {
-    "name": "RootFetch",
+    "name": "Khalid Saidi",
     "url": "https://rootfetch.com"
   },
   "homepage": "https://rootfetch.com/",
@@ -28,7 +28,7 @@
         "displayName": "RootFetch",
         "shortDescription": "Facts on any domain extension",
         "longDescription": "RootFetch counts the registered domains under about 1,080 generic domain extensions (TLDs) such as .xyz, .shop, .app and .bond, from ICANN's zone files, and publishes the numbers every day.\n\nAsk how big an extension is, who runs it, whether it is growing or shrinking, and what public abuse signals it shows. Compare extensions side by side, rank them by size or growth, see every recorded count for one extension, and find sudden registration bursts, which are often price promotions and sometimes waves of spam or phishing domains.\n\nFor people checking an unfamiliar link, domain buyers, security teams and journalists. Limits: .com and country codes such as .uk or .de are not covered; most extensions are re-counted about every two weeks (.xyz, .app and .dev daily); counts can lag or contain errors; abuse signals describe an extension as a whole and say nothing about any single website. Read-only; no account is needed.",
-        "developerName": "RootFetch",
+        "developerName": "Khalid Saidi",
         "category": "Developer Tools",
         "capabilities": [
           "Look up a domain extension",
