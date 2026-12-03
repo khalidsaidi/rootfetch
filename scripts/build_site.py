@@ -628,6 +628,20 @@ LOGO = (
     '<path d="M5 18.5 10 14l4 2.5 7-9" stroke="var(--panel)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
     '<circle cx="21" cy="7.5" r="2.6" fill="var(--critical)"/></svg>'
 )
+# Where the MCP server is published, linked from the home, MCP, support pages and llms.txt.
+CLAUDE_DIRECTORY_URL = "https://claude.ai/directory/connectors/rootfetch"
+NPM_URL = "https://www.npmjs.com/package/@khalidsaidi/rootfetch-mcp"
+MCP_REGISTRY_URL = "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch"
+MCP_URL = "https://mcp.rootfetch.com/mcp"
+WEBMCP_SCRIPT_URL = f"{REPO_URL}/blob/main/scripts/site/webmcp.js"
+MCP_TOOLS = [
+    ("lookup_tld", "size, rank, who runs an extension, when it launched, its growth and a safety verdict"),
+    ("rank_tlds", "the largest, fastest growing, fastest shrinking or biggest gaining extensions"),
+    ("recent_jumps", "sudden registration bursts in the last days or weeks"),
+    ("compare_tlds", "up to 10 extensions side by side"),
+    ("tld_history", "every recorded count for one extension"),
+]
+
 # Chrome origin trial token for WebMCP on rootfetch.com and its subdomains (not secret).
 # Registered 2026-12-03 at developer.chrome.com/origintrials. EXPIRES 2027-03-29 (or when Chrome 162 ships):
 # renew it there and replace this value before then, or WebMCP stops working for normal Chrome users.
@@ -1692,6 +1706,11 @@ def build(out_dir: Path, counts_dir: Path, today: date) -> dict:
 <a class="cta more" href="spikes.html">See all {len(spikes)} jumps</a> or <a class="cta" href="feed.xml">follow them by RSS</a>.</p></div>
 {watch_block}
 </section>
+
+<section class="section prose" aria-labelledby="ai-h">
+<h2 id="ai-h">Ask your AI about any extension</h2>
+<p>The same numbers answer questions in AI assistants. RootFetch is listed in <a href="{CLAUDE_DIRECTORY_URL}">Claude's connector directory</a>, published on <a href="{NPM_URL}">npm</a> and in the <a href="{MCP_REGISTRY_URL}">official MCP Registry</a>, and works with WebMCP in Chrome on this site. <a href="mcp.html">Setup for Claude, ChatGPT, Cursor and VS Code</a>.</p>
+</section>
 """
     if _og_available():
         (out_dir / "og").mkdir(exist_ok=True)
@@ -1709,8 +1728,8 @@ def build(out_dir: Path, counts_dir: Path, today: date) -> dict:
     (out_dir / "index.html").write_text(
         page("Domain statistics & trends by extension (TLD) | RootFetch", index_body, active="home", trust=trust,
              path="", image="og/home.png",
-             description=(f"Domain statistics for {len(series):,} domain extensions (TLDs): daily counts, fastest growing "
-                          "and shrinking extensions, rankings and unusual registration jumps."),
+             description=(f"Domain and TLD statistics for {len(series):,} extensions: daily counts, fastest growing and "
+                          "shrinking extensions, rankings and unusual registration jumps."),
              jsonld=[{"@type": "Dataset", "@id": f"{SITE_URL}/#dataset", "name": "RootFetch TLD domain counts",
                       "description": f"Registered domain counts for {len(series):,} top-level domains, checked on a rolling daily schedule from ICANN CZDS zone files.",
                       "url": f"{SITE_URL}/", "creator": {"@id": f"{SITE_URL}/#org"}, "license": DATA_LICENSE,
@@ -2184,41 +2203,48 @@ df[df.tld == "lol"].plot(x="date", y="count")</code></pre>
     (out_dir / "about.html").write_text(page("About RootFetch: how domain counts are made", about_body, active="about", trust=trust, path="about.html",
                                                 description="How RootFetch counts registered domains from ICANN CZDS zone files, how growth and unusual jumps are calculated, and where the data comes from."))
 
-    mcp_body = """
-<h1>Ask Claude, ChatGPT or Cursor about domain extensions</h1>
+    mcp_tools_li = "".join(f"<li><b>{n}</b>: {d}. Read-only.</li>" for n, d in MCP_TOOLS)
+    mcp_body = f"""
+<h1>MCP server for domain extension data</h1>
 <div class="prose">
-<p class="lede">RootFetch has an MCP server, so AI assistants can read its numbers directly. Ask things like "Is .bond safe?", "Which extensions grew fastest this month?" or "Compare .xyz, .top and .shop" and the answer comes from today's data, with links back here.</p>
-<p>It is free, needs no account or key, and only reads public data.</p>
+<p class="lede">RootFetch's MCP server lets AI assistants read its numbers directly. Ask "Is .bond safe?", "Which extensions grew fastest this month?" or "Compare .xyz, .top and .shop" and the answer comes from today's data, with links back here.</p>
+<p>It has five read-only tools, covers {len(series):,} extensions, and needs no account or key.</p>
 <h2>The address</h2>
-<pre><code>https://mcp.rootfetch.com/mcp</code></pre>
+<pre><code>{MCP_URL}</code></pre>
 <h2>Claude</h2>
-<p>On claude.ai or Claude Desktop: Settings, Connectors, Add custom connector, then paste the address above.</p>
+<p>RootFetch is in <a href="{CLAUDE_DIRECTORY_URL}">Claude's connector directory</a>: open it and click Add. That works on claude.ai, Claude Desktop and the mobile apps.</p>
 <p>In Claude Code, run:</p>
-<pre><code>claude mcp add --transport http rootfetch https://mcp.rootfetch.com/mcp</code></pre>
+<pre><code>claude mcp add --transport http rootfetch {MCP_URL}</code></pre>
 <h2>ChatGPT</h2>
-<p>Turn on developer mode in Settings, then add a new app or connector with the address above. Custom connectors need a paid ChatGPT plan.</p>
+<p>Turn on developer mode in ChatGPT's settings, then add a custom MCP server with the address above and no authentication.</p>
 <h2>Cursor, VS Code, Windsurf and others</h2>
 <p>Add this to the editor's MCP settings file:</p>
-<pre><code>{
-  "mcpServers": {
-    "rootfetch": { "url": "https://mcp.rootfetch.com/mcp" }
-  }
-}</code></pre>
-<p>Tools that only run local servers can use the npm package instead:</p>
+<pre><code>{{
+  "mcpServers": {{
+    "rootfetch": {{ "url": "{MCP_URL}" }}
+  }}
+}}</code></pre>
+<p>Tools that only run local servers can use the <a href="{NPM_URL}">npm package</a>:</p>
 <pre><code>npx -y @khalidsaidi/rootfetch-mcp</code></pre>
 <h2>What it can answer</h2>
-<ul>
-<li><b>lookup_tld</b>: size, rank, who runs an extension, when it launched, its growth and a safety verdict. Works with ".xyz", "xyz" or a full domain such as "shop.example.top".</li>
-<li><b>rank_tlds</b>: the largest, fastest growing, fastest shrinking or biggest gaining extensions.</li>
-<li><b>recent_jumps</b>: sudden registration bursts in the last days or weeks.</li>
-<li><b>compare_tlds</b>: up to 10 extensions side by side.</li>
-<li><b>tld_history</b>: every recorded count for one extension.</li>
-</ul>
-<p>It covers the same ~1,080 generic extensions as this site. Country codes such as .uk and .de, and .com, aren't included. The source code is <a href="https://github.com/khalidsaidi/rootfetch/tree/main/packages/rootfetch-mcp-local">on GitHub</a>; it is also listed in the official <a href="https://registry.modelcontextprotocol.io/v0/servers?search=rootfetch">MCP Registry</a>.</p>
+<ul>{mcp_tools_li}</ul>
+<p>It covers the same generic extensions as this site. Country codes such as .uk and .de, and .com, aren't included. The server is listed in the official <a href="{MCP_REGISTRY_URL}">MCP Registry</a> as io.github.khalidsaidi/rootfetch, and its source is <a href="{REPO_URL}/tree/main/packages/rootfetch-mcp-local">on GitHub</a>.</p>
+<h2 id="webmcp">Works with WebMCP in Chrome</h2>
+<p>Every page on rootfetch.com also registers the same five tools with WebMCP, so an agent working inside Chrome can call them without installing anything. They read this site's own data files and change nothing:</p>
+<ul>{mcp_tools_li}</ul>
+<p>The page script that registers them is public, a working example of adding web MCP tools to a static site: <a href="{WEBMCP_SCRIPT_URL}">scripts/site/webmcp.js</a>. Chrome enables WebMCP for this site through its origin trial.</p>
 </div>
 """
-    (out_dir / "mcp.html").write_text(page("RootFetch MCP server: domain data in Claude and ChatGPT", mcp_body, trust=trust, path="mcp.html",
-                                           description="Connect Claude, ChatGPT, Cursor or VS Code to RootFetch's free MCP server and ask about any domain extension's size, growth, owner and safety."))
+    (out_dir / "mcp.html").write_text(page("MCP server for domain data: Claude, ChatGPT, Chrome WebMCP", mcp_body, trust=trust, path="mcp.html",
+                                           description=(f"Free MCP server with 5 read-only tools on {len(series):,} domain extensions. In Claude's connector "
+                                                        "directory, npm and the MCP Registry; works with WebMCP in Chrome."),
+                                           jsonld=[{"@type": "SoftwareApplication", "name": "RootFetch MCP server",
+                                                    "applicationCategory": "DeveloperApplication", "operatingSystem": "Any",
+                                                    "url": f"{SITE_URL}/mcp.html", "softwareVersion": "0.2.1",
+                                                    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                                                    "publisher": {"@id": f"{SITE_URL}/#org"},
+                                                    "sameAs": [CLAUDE_DIRECTORY_URL, NPM_URL, f"{REPO_URL}/tree/main/packages/rootfetch-mcp-local"],
+                                                    "featureList": [n for n, _ in MCP_TOOLS]}]))
 
     privacy_body = f"""
 <h1>Privacy</h1>
@@ -2265,10 +2291,19 @@ df[df.tld == "lol"].plot(x="date", y="count")</code></pre>
 <li><b>A count looks old:</b> most extensions are re-counted about every two weeks; each page shows the date of its last check. <a href="status.json">status.json</a> shows when the newest data arrived.</li>
 </ul>
 <p>Please include the extension, the page or tool you used, and what you expected to see.</p>
+<h2>Use RootFetch in your AI</h2>
+<ul>
+<li><a href="{CLAUDE_DIRECTORY_URL}">Claude connector directory</a>: add RootFetch in one click.</li>
+<li><a href="{NPM_URL}">npm package</a> <code>@khalidsaidi/rootfetch-mcp</code> for local MCP clients.</li>
+<li><a href="{MCP_REGISTRY_URL}">Official MCP Registry</a> entry io.github.khalidsaidi/rootfetch.</li>
+<li>Works with WebMCP in Chrome: every page registers {", ".join(n for n, _ in MCP_TOOLS)}, all read-only.</li>
+</ul>
+<p>Setup steps for each assistant are on the <a href="mcp.html">MCP page</a>.</p>
 </div>
 """
     (out_dir / "support.html").write_text(page("Support · RootFetch", support_body, trust=trust, path="support.html",
-                                               description="Get help with RootFetch data or its MCP server: report problems on GitHub, setup steps and known limits."))
+                                               description="Get help with RootFetch data, its MCP server or its WebMCP tools: report problems on GitHub, setup steps and known limits.",
+                                               jsonld=[{"@type": "ContactPage", "url": f"{SITE_URL}/support.html", "name": "RootFetch support"}]))
 
     (out_dir / "404.html").write_text(
         page("Not found · RootFetch", '<h1>No page here</h1><p class="lede"><a href="/">Go to trends</a> or <a href="/tlds.html">find a TLD</a>.</p>', path="404.html", noindex=True)
@@ -2334,7 +2369,14 @@ Counts are distinct second-level names with NS records in each TLD's zone file. 
 - [Unusual jumps]({SITE_URL}/spikes.html): sudden registration spikes with severity
 - [Data]({SITE_URL}/data.html): downloads and method
 - [About]({SITE_URL}/about.html)
-- [MCP server]({SITE_URL}/mcp.html): connect AI assistants at https://mcp.rootfetch.com/mcp (streamable HTTP, no auth)
+- [MCP server]({SITE_URL}/mcp.html): connect AI assistants at {MCP_URL} (streamable HTTP, no auth)
+- [Support]({SITE_URL}/support.html), [Privacy]({SITE_URL}/privacy.html), [Terms]({SITE_URL}/terms.html)
+
+## Use it in your AI
+- Claude connector directory: {CLAUDE_DIRECTORY_URL}
+- npm: {NPM_URL}
+- Official MCP Registry: io.github.khalidsaidi/rootfetch ({MCP_REGISTRY_URL})
+- WebMCP tools (in-browser agents, Chrome): {", ".join(n for n, _ in MCP_TOOLS)}, on every page of {SITE_URL} (script: {WEBMCP_SCRIPT_URL})
 
 ## Data
 - [latest.json]({SITE_URL}/data/latest.json): latest count, change and flags per TLD

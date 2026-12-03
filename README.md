@@ -1,16 +1,18 @@
 # RootFetch
 
-Delegation intelligence from DNS-visible evidence, not marketing claims.
+Daily counts of registered domains for ~1,080 generic domain extensions (TLDs), from ICANN CZDS zone files: which extensions are growing or shrinking, who runs them, sudden registration jumps, and a data-based safety verdict for each. Site: **https://rootfetch.com**. Data: CC BY 4.0. Code: MIT.
 
-RootFetch computes structural movement in the global namespace from CZDS zone snapshots. It runs locally (no raw zone publishing), produces versioned model outputs (DVI + regime classification), and publishes immutable read-only artifacts for analysis, replay, alerting, and AI agents.
+## Use it in your AI
 
-## Positioning
+RootFetch's MCP server has five read-only tools: `lookup_tld`, `rank_tlds`, `recent_jumps`, `compare_tlds` and `tld_history`. It needs no account or key.
 
-RootFetch is the verifiable structural layer, not a full threat-intelligence suite.
+- **Claude**: [RootFetch in Claude's connector directory](https://claude.ai/directory/connectors/rootfetch)
+- **Any MCP client** (Claude Code, Cursor, VS Code, ChatGPT developer mode): `https://mcp.rootfetch.com/mcp` (streamable HTTP)
+- **npm** (local stdio): [`@khalidsaidi/rootfetch-mcp`](https://www.npmjs.com/package/@khalidsaidi/rootfetch-mcp)
+- **Official MCP Registry**: [`io.github.khalidsaidi/rootfetch`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch)
+- **WebMCP in Chrome**: every page on rootfetch.com registers the same five tools for in-browser agents; the script is [scripts/site/webmcp.js](scripts/site/webmcp.js)
 
-- Use RootFetch for immutable run evidence, replay/compare workflows, and agent-ready deterministic outputs.
-- Use broad intel platforms for enrichment breadth and multi-signal threat context.
-- Use both together when you need narrative speed plus citation-grade structural proof.
+Setup steps for each client: https://rootfetch.com/mcp.html
 
 ## Core Outputs
 
@@ -147,16 +149,9 @@ See scheduler setups in [docs/local_runner.md](docs/local_runner.md).
 - Artifact + caching contract: [docs/caching_and_artifacts.md](docs/caching_and_artifacts.md)
 - Operational guarantees: [docs/operational_guarantees.md](docs/operational_guarantees.md)
 - MCP server: [docs/mcp_server.md](docs/mcp_server.md)
-- MCP docs (public): `https://rootfetch.com/docs/mcp`
-- MCP endpoint: `https://rootfetch.com/mcp`
-- MCP live usage (public): `https://rootfetch.com/mcp/live`
-- MCP hosting compatibility page: `https://rootfetch.com/docs/hosting/mcp/`
-- MCP glama connector: `https://rootfetch.com/.well-known/glama.json`
+- MCP setup (public): https://rootfetch.com/mcp.html
+- MCP endpoint: `https://mcp.rootfetch.com/mcp` (code: [packages/rootfetch-mcp-local](packages/rootfetch-mcp-local))
 - Ops scoreboard: [docs/ops_scoreboard.md](docs/ops_scoreboard.md)
-- Public positioning page: `https://rootfetch.com/for-teams`
-- Team workflow runbooks: `https://rootfetch.com/for-teams/workflows`
-- Integration runbooks: `https://rootfetch.com/docs/integrations`
-- Operations scoreboard: `https://rootfetch.com/ops`
 - Public endpoints: [docs/public_endpoints.md](docs/public_endpoints.md)
 - Publishing checklist: [docs/PUBLISHING.md](docs/PUBLISHING.md)
 - GCP deployment: [docs/gcp_deployment.md](docs/gcp_deployment.md)
