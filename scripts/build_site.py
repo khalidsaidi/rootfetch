@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import csv
 import html
+import hashlib
 import json
 import math
 import os
@@ -627,6 +628,15 @@ LOGO = (
     '<path d="M5 18.5 10 14l4 2.5 7-9" stroke="var(--panel)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
     '<circle cx="21" cy="7.5" r="2.6" fill="var(--critical)"/></svg>'
 )
+# Chrome origin trial token for WebMCP on rootfetch.com and its subdomains (not secret).
+# Registered 2026-12-03 at developer.chrome.com/origintrials. EXPIRES 2027-03-29 (or when Chrome 162 ships):
+# renew it there and replace this value before then, or WebMCP stops working for normal Chrome users.
+WEBMCP_ORIGIN_TRIAL = "ApJNhLPjb3c9JhLOqdTXVM7KP3XHsa/plJQTdz+weoZ+jPiG/Q/7h7eDh6HsHUYLt/AEVzJtbs554Y988nOE6wUAAABgeyJvcmlnaW4iOiJodHRwczovL3Jvb3RmZXRjaC5jb206NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwNjM2NDgwMCwiaXNTdWJkb21haW4iOnRydWV9"
+
+# WebMCP tools (scripts/site/webmcp.js), versioned by content hash so changes reach visitors at once.
+WEBMCP_FILE = Path(__file__).parent / "site" / "webmcp.js"
+WEBMCP_SRC = f"/webmcp.js?v={hashlib.sha256(WEBMCP_FILE.read_bytes()).hexdigest()[:10]}"
+
 FAVICON = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='7' fill='%230f1a2a'/%3E"
     "%3Cpath d='M5 18.5 10 14l4 2.5 7-9' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E"
@@ -675,6 +685,8 @@ def page(title: str, body: str, *, active: str = "", depth: int = 0, description
 {GA_HEAD}
 <link rel="alternate" type="application/rss+xml" title="RootFetch spikes" href="{SITE_URL}/feed.xml">
 <link rel="icon" href="{FAVICON}">
+<meta http-equiv="origin-trial" content="{WEBMCP_ORIGIN_TRIAL}">
+<script src="{WEBMCP_SRC}" defer></script>
 <link rel="apple-touch-icon" href="{SITE_URL}/og/logo.png">
 <link rel="sitemap" type="application/xml" href="{SITE_URL}/sitemap.xml">
 {FONTS}
@@ -1207,7 +1219,10 @@ def load_wiki() -> dict[str, dict]:
     path = REPO_ROOT / "data" / "tld_wiki.json"
     if not path.exists():
         return {}
-    return json.loads(path.read_text()).get("tlds", {})
+    # Some Wikipedia table cells hold a tick or "Yes"/"No" rather than a description; drop those.
+    junk = {"yes", "no", "n/a", "none", "✓", "✔"}
+    return {t: {k: v for k, v in f.items() if str(v).strip().lower() not in junk}
+            for t, f in json.loads(path.read_text()).get("tlds", {}).items()}
 
 
 def tld_answers(tld: str, u: str, last_v: int, rank: int, total: int, meta: dict | None, wiki: dict | None,
@@ -2055,8 +2070,9 @@ def build(out_dir: Path, counts_dir: Path, today: date) -> dict:
                                "days": recent_change.gap_days, "weekly_pct": round(recent_change.weekly, 6)}
                               if recent_change else None),
             "kind": kind, "operator": m.get("operator") or None, "delegated": m.get("delegated"),
-            "brand_only": bool(m.get("brand")), "meaning": ((_WIKI.get(tld) or {}).get("translation")
-                                                            or (_WIKI.get(tld) or {}).get("geo") or None),
+            "brand_only": bool(m.get("brand")), "meaning": next((v for v in ((_WIKI.get(tld) or {}).get("translation"),
+                                                                          (_WIKI.get(tld) or {}).get("geo"))
+                                                                if v and v.strip().lower() not in ("yes", "no", "n/a")), None),
             "unusual_jumps": len(tspikes), "last_jump": tspikes[-1].date if tspikes else None,
             "named_in_abuse_reports": tld in KNOWN_ABUSE,
             "safety": answer_faq[0][1], "country_code": False,
@@ -2278,6 +2294,8 @@ df[df.tld == "lol"].plot(x="date", y="count")</code></pre>
         f"<lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>"
         f"{''.join(items)}</channel></rss>\n"
     )
+
+    shutil.copyfile(WEBMCP_FILE, out_dir / "webmcp.js")
 
     # Demo recording for OpenAI's plugin review: RootFetch answering inside ChatGPT.
     (out_dir / "demo").mkdir(exist_ok=True)
