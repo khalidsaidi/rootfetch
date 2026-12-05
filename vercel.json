@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "python3 -m pip install --quiet --disable-pip-version-check --break-system-packages pillow",
+  "buildCommand": "python3 scripts/fetch_tld_meta.py && python3 scripts/fetch_tld_wiki.py && python3 scripts/build_site.py --out _site",
+  "outputDirectory": "_site",
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Origin-Trial",
+          "value": "ApJNhLPjb3c9JhLOqdTXVM7KP3XHsa/plJQTdz+weoZ+jPiG/Q/7h7eDh6HsHUYLt/AEVzJtbs554Y988nOE6wUAAABgeyJvcmlnaW4iOiJodHRwczovL3Jvb3RmZXRjaC5jb206NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwNjM2NDgwMCwiaXNTdWJkb21haW4iOnRydWV9"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:path((?!.*\\.).+)",
+      "destination": "/:path.html"
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "main": true
+    }
+  }
+}

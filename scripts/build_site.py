@@ -646,6 +646,7 @@ MCP_TOOLS = [
 # Registered 2026-12-03 at developer.chrome.com/origintrials. EXPIRES 2027-03-29 (or when Chrome 162 ships):
 # renew it there and replace this value before then, or WebMCP stops working for normal Chrome users.
 WEBMCP_ORIGIN_TRIAL = "ApJNhLPjb3c9JhLOqdTXVM7KP3XHsa/plJQTdz+weoZ+jPiG/Q/7h7eDh6HsHUYLt/AEVzJtbs554Y988nOE6wUAAABgeyJvcmlnaW4iOiJodHRwczovL3Jvb3RmZXRjaC5jb206NDQzIiwiZmVhdHVyZSI6IldlYk1DUCIsImV4cGlyeSI6MTgwNjM2NDgwMCwiaXNTdWJkb21haW4iOnRydWV9"
+# The same token is sent as an Origin-Trial header by vercel.json (rootfetch.com is hosted on Vercel); keep both in sync.
 
 # WebMCP tools (scripts/site/webmcp.js), versioned by content hash so changes reach visitors at once.
 WEBMCP_FILE = Path(__file__).parent / "site" / "webmcp.js"
@@ -2331,6 +2332,9 @@ df[df.tld == "lol"].plot(x="date", y="count")</code></pre>
     )
 
     shutil.copyfile(WEBMCP_FILE, out_dir / "webmcp.js")
+    _vercel = REPO_ROOT / "vercel.json"
+    if _vercel.exists() and WEBMCP_ORIGIN_TRIAL not in _vercel.read_text():
+        raise SystemExit("vercel.json's Origin-Trial header doesn't match WEBMCP_ORIGIN_TRIAL; update both together")
 
     # Demo recording for OpenAI's plugin review: RootFetch answering inside ChatGPT.
     (out_dir / "demo").mkdir(exist_ok=True)

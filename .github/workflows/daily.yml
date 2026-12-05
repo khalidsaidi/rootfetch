@@ -1,6 +1,8 @@
 name: daily
 
-# Daily: fetch zone counts from CZDS, commit them, rebuild rootfetch.com, deploy to GitHub Pages.
+# Daily: fetch zone counts from CZDS and commit them. rootfetch.com is hosted on Vercel (project
+# rootfetch-site, vercel.json), which rebuilds and deploys on every push to main. This job builds
+# the same site to check it, pings IndexNow and fails when the data is stale.
 # Pushes that only touch the site builder rebuild and redeploy without fetching.
 
 on:
@@ -74,11 +76,6 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url || steps.deploy_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -95,21 +92,16 @@ jobs:
           python scripts/fetch_tld_wiki.py
           python scripts/build_site.py --out _site
 
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-      # GitHub sometimes can't see the artifact it just stored; wait and try once more before failing.
-      - id: deploy_first
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-
-      - if: steps.deploy_first.outcome == 'failure'
-        run: sleep 90
-
-      - id: deploy
-        if: steps.deploy_first.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+      # Vercel deploys the pushed commit; give it time before telling search engines.
+      - name: Wait for the Vercel deploy of this commit
+        run: |
+          want=$(python -c "import json;print(json.load(open('_site/status.json'))['last_update'])")
+          for i in $(seq 1 30); do
+            got=$(curl -s "https://rootfetch.com/status.json?cb=$RANDOM" | python -c "import json,sys;print(json.load(sys.stdin)['last_update'])" 2>/dev/null || true)
+            [ "$got" = "$want" ] && { echo "live: $got"; exit 0; }
+            sleep 20
+          done
+          echo "rootfetch.com still shows '$got', expected '$want'" && exit 1
 
       # Tell Bing, Yandex, Seznam and other IndexNow engines which pages changed.
       - name: Ping IndexNow
