@@ -1,26 +1,26 @@
-# RootFetch Daily Digest — 2026-12-05
+# RootFetch Daily Digest — 2026-12-06
 
-- Run ID: 76948329-cfaa-41a4-89ae-a262c84524e6
+- Run ID: 096d5092-eeea-4e1e-a2aa-e62b6e4aa33d
 - Mode: hybrid
 - Approved TLDs observed: 1023
-- Observed today: 81 (core=3, rolling=78)
-- Snapshot rows today: 81
+- Observed today: 69 (core=3, rolling=66)
+- Snapshot rows today: 69
 
 ## Cross-sectional highlights
-- Total delegated counted today: 20,038,227
-- Distribution (p50 / p90 / p99 / max): 1,431 / 83,768 / 5,940,774 / 10,848,208
-- Concentration (Top1 / Top10 share): 54.14% / 97.62% (HHI=0.3608)
-- New approvals vs 2026-12-04: +0 / -7
+- Total delegated counted today: 17,064,411
+- Distribution (p50 / p90 / p99 / max): 589 / 104,380 / 4,909,610 / 10,913,992
+- Concentration (Top1 / Top10 share): 63.96% / 98.70% (HHI=0.4406)
+- New approvals vs 2026-12-05: +0 / -0
 - Added approvals (first 10): none
 
 ## Daily Insights
-- [market/info] Top 10 TLDs hold 97.62% of delegations; median TLD has 1,431 names; 27 TLDs have <100.
-- [movers/positive] Core movers: .xyz +154,599, .app +4,619, .dev +1,208 (day-over-day).
-- [approvals/info] New approvals today: +0, -7.
-- [coverage/neutral] Observed today: 81 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 81. Missing ever: 1.
+- [market/info] Top 10 TLDs hold 98.70% of delegations; median TLD has 589 names; 32 TLDs have <100.
+- [movers/positive] Core movers: .xyz +65,784, .app +3,827, .dev +1,046 (day-over-day).
+- [approvals/info] New approvals today: +0.
+- [coverage/neutral] Observed today: 69 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 69. Missing ever: 1.
 
 ## Security Status
-- Safe aggregates checks date: 2026-12-05
+- Safe aggregates checks date: 2026-12-06
 - no_raw_zones_tracked: True
 - no_ai_dir_tracked: True
 - no_env_tracked: True
@@ -30,64 +30,63 @@
 ## Top TLDs by Count (Today)
 | tld | count | share_pct | sector | cadence |
 | --- | --- | --- | --- | --- |
-| xyz | 10848208 | 54.13756416672992 | other | core |
-| info | 4713916 | 23.524616224778768 | other | rolling |
-| app | 1951589 | 9.73932973211652 | ai_tech | core |
-| dev | 852423 | 4.253984147399867 | ai_tech | core |
-| cyou | 567453 | 2.8318523390317916 | other | rolling |
-| cam | 190060 | 0.9484871091638996 | other | rolling |
-| ink | 152301 | 0.7600522740859259 | other | rolling |
-| casino | 122645 | 0.6120551483921207 | other | rolling |
-| services | 83768 | 0.41804097737788876 | other | rolling |
-| team | 78151 | 0.3900095552365985 | other | rolling |
+| xyz | 10913992 | 63.95762502438554 | other | core |
+| store | 2084018 | 12.212657090830735 | commerce | rolling |
+| app | 1955416 | 11.45903014173768 | ai_tech | core |
+| dev | 853469 | 5.001455954149252 | ai_tech | core |
+| digital | 404527 | 2.3705887065190825 | ai_tech | rolling |
+| link | 239740 | 1.4049122468979445 | other | rolling |
+| bet | 198734 | 1.1646109555143744 | other | rolling |
+| onl | 80792 | 0.47345320034778815 | other | rolling |
+| beauty | 76626 | 0.44903981743055765 | other | rolling |
+| xn--3ds443g | 34909 | 0.20457195973538145 | other | rolling |
 
 ## Core Daily Movers (Absolute)
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| xyz | 10848208 | 154599.0 | 0.014457139773859321 | ok |
-| app | 1951589 | 4619.0 | 0.002372404300014895 | ok |
-| dev | 852423 | 1208.0 | 0.0014191479238500262 | ok |
+| xyz | 10913992 | 65784.0 | 0.006064043019824104 | ok |
+| app | 1955416 | 3827.0 | 0.0019609661665442877 | ok |
+| dev | 853469 | 1046.0 | 0.0012270903061038945 | ok |
 
 ## Core Daily Movers (Percentage)
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| xyz | 10848208 | 154599.0 | 0.014457139773859321 | ok |
-| app | 1951589 | 4619.0 | 0.002372404300014895 | ok |
-| dev | 852423 | 1208.0 | 0.0014191479238500262 | ok |
+| xyz | 10913992 | 65784.0 | 0.006064043019824104 | ok |
+| app | 1955416 | 3827.0 | 0.0019609661665442877 | ok |
+| dev | 853469 | 1046.0 | 0.0012270903061038945 | ok |
 
 ## Core Daily Decliners
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| dev | 852423 | 1208.0 | 0.0014191479238500262 | ok |
-| app | 1951589 | 4619.0 | 0.002372404300014895 | ok |
-| xyz | 10848208 | 154599.0 | 0.014457139773859321 | ok |
+| dev | 853469 | 1046.0 | 0.0012270903061038945 | ok |
+| app | 1955416 | 3827.0 | 0.0019609661665442877 | ok |
+| xyz | 10913992 | 65784.0 | 0.006064043019824104 | ok |
 
 ## Rolling Updates (Since Last Seen)
 | tld | count | prev_date_utc | days_since_prev | delta_abs | delta_pct |
 | --- | --- | --- | --- | --- | --- |
-| info | 4713916 | 2026-11-21 | 14 | -146715.0 | -0.030184352607716982 |
-| yachts | 46704 | 2026-11-21 | 14 | 21774.0 | 0.8734055354993984 |
-| cyou | 567453 | 2026-11-21 | 14 | 8691.0 | 0.015554028369860513 |
-| casino | 122645 | 2026-11-21 | 14 | 6605.0 | 0.05692002757669769 |
-| cam | 190060 | 2026-11-21 | 14 | 6541.0 | 0.035642086105525855 |
-| quest | 77144 | 2026-11-21 | 14 | 3321.0 | 0.04498597997913929 |
-| ink | 152301 | 2026-11-21 | 14 | 2322.0 | 0.015482167503450482 |
-| team | 78151 | 2026-11-21 | 14 | 1540.0 | 0.020101551996449595 |
-| wang | 42637 | 2026-11-21 | 14 | 1443.0 | 0.03502937320969073 |
-| services | 83768 | 2026-11-21 | 14 | -870.0 | -0.010279070866513858 |
+| digital | 404527 | 2026-11-22 | 14 | -59092.0 | -0.1274581067643906 |
+| onl | 80792 | 2026-11-22 | 14 | 6480.0 | 0.08719991387662827 |
+| lifestyle | 22365 | 2026-11-22 | 14 | 5462.0 | 0.3231379045139916 |
+| link | 239740 | 2026-11-22 | 14 | 4579.0 | 0.019471766151700324 |
+| store | 2084018 | 2026-11-22 | 14 | 1622.0 | 0.0007789104473884891 |
+| bet | 198734 | 2026-11-22 | 14 | 1524.0 | 0.007727802849754069 |
+| beauty | 76626 | 2026-11-22 | 14 | -1092.0 | -0.014050799042692812 |
+| loan | 16652 | 2026-11-22 | 14 | -303.0 | -0.017870834562076082 |
+| ooo | 12630 | 2026-11-22 | 14 | -230.0 | -0.017884914463452566 |
+| mobile | 6386 | 2026-11-22 | 14 | 178.0 | 0.028672680412371133 |
 
 ## Notable Anomalies
 | tld | reason | delta_pct | z | robust_z | data_quality |
 | --- | --- | --- | --- | --- | --- |
-| xyz | robust_z | 0.014457139773859321 | 6.708184481451576 | 6.395150133326561 | ok |
-| yachts | suspicious_jump | 0.8734055354993984 |  |  | suspicious |
+| lifestyle | suspicious_jump | 0.3231379045139916 |  |  | suspicious |
 
 ## Sector Snapshot
 | sector | sector_count | sector_delta_abs | sector_delta_pct | member_tlds_count |
 | --- | --- | --- | --- | --- |
-| ai_tech | 2804012 | 5827.0 | 0.002082421283796461 | 2 |
-| commerce | 19544 | 9892.0 | 1.0248653128885206 | 1 |
-| other | 17214671 | 5692099.0 | 0.493995524610304 | 78 |
+| ai_tech | 3213412 | 409400.0 | 0.14600508129066495 | 3 |
+| commerce | 2084018 | 2064474.0 | 105.63211215718378 | 1 |
+| other | 11766981 | -5447690.0 | -0.3164562366599977 | 65 |
 
 ## Data Quality Notes
 - Failed TLD jobs: 0
