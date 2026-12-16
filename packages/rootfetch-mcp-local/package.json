@@ -32,7 +32,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20 <27"
   },
   "type": "module",
   "private": false,
@@ -57,11 +57,14 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
-    "zod": "^3.23.8"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^25.2.3",
     "tsx": "^4.7.0",
     "typescript": "^5.4.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
