@@ -1,102 +1,87 @@
 # RootFetch MCP Server
 
-RootFetch exposes read-only MCP surfaces from committed artifacts.
+RootFetch has two MCP servers. Both are read-only, and neither performs CZDS auth or zone downloads.
 
-## Deployment Modes
+1. The public server (TypeScript, `packages/rootfetch-mcp-local`): hosted at `https://mcp.rootfetch.com/mcp` and published to npm as a local stdio package. This is the one listed in the MCP Registry.
+2. A Python server (`rootfetch mcp serve`) for local work on a checkout of this repository. It is not hosted anywhere.
 
-1. Python MCP server (`rootfetch mcp serve`) for local workflows.
-2. Hosted MCP route at `/mcp` for read-only public access.
+## Hosted MCP
 
-No mode performs CZDS auth or zone downloads.
-
-## Hosted MCP (Pattern 1)
-
-Pattern in use: static artifact sync into web `public/rootfetch/*` at build time.
-
-MCP reads from immutable artifact paths:
-
-- `artifacts/latest.json`
-- `artifacts/replay/index.json`
-- `artifacts/runs/<run_id>/manifest.json`
-- `artifacts/runs/<run_id>/model_latest.json`
-- `artifacts/runs/<run_id>/coverage_latest.json`
-- `artifacts/runs/<run_id>/signals_latest.json`
-
-## Security
-
-Hosted `/mcp` is public and rate-limited:
-
-- no auth token required
-- token bucket per IP (default: 60 requests/minute, burst 20)
-- returns `429` + `Retry-After` when limited
-- artifact allowlist only (no arbitrary path reads, no recompute)
-- optional shared limiter backend via `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`
-
-Operational endpoints:
-
-- `GET /mcp/health`
-- `GET /mcp/healthz`
-- `GET /mcp/readyz`
-- `GET /mcp/live` (public anonymized usage/event view)
-- `GET /api/mcp/public-stats?days=7` (public anonymized stats)
-- `GET /api/mcp/public-events?limit=30` (public anonymized recent event classes)
-- `GET /api/mcp/stats?days=7` (admin-protected)
-- `GET /api/mcp/events?limit=50` (admin-protected)
-- `GET /admin/usage` (human usage dashboard, admin-protected)
-- `GET /admin/agent-events` (human event dashboard, admin-protected)
-- `GET /docs/hosting/mcp/` (hosting compatibility landing)
-- `GET /.well-known/glama.json` (connector metadata)
+- URL: `https://mcp.rootfetch.com/mcp`
+- Transport: streamable HTTP, stateless (no sessions), JSON responses
+- Auth: none. No account, key or token.
+- Server info: name `rootfetch`, version `0.2.1`
+- Setup steps for each client: https://rootfetch.com/mcp.html
 
 Protocol notes:
 
-- `POST /mcp` supports JSON-RPC `initialize`, `tools/list`, and `tools/call`
-- clients should send `Accept: application/json, text/event-stream`
+- `POST /mcp` accepts JSON-RPC (`initialize`, `tools/list`, `tools/call`).
+- Clients should send `Content-Type: application/json` and `Accept: application/json, text/event-stream`.
+- `GET /mcp` answers `405` with `Allow: POST, OPTIONS`; `OPTIONS /mcp` answers `204` with CORS headers.
+- `https://mcp.rootfetch.com/` redirects to the setup page.
+- There are no health, readiness, stats or admin endpoints.
 
-## MCP Usage Auth + Telemetry
+The old `https://rootfetch.com/mcp` address is not an MCP endpoint: it serves the setup page and answers `405` to `POST`.
 
-- Admin protection uses HTTP Basic Auth via middleware:
-  - username: `ADMIN_DASH_USER` (fallback `ROOTFETCH_ADMIN_USER`, default `admin`)
-  - password: `ADMIN_DASH_PASS` (fallback `ROOTFETCH_ADMIN_PASS`, then `ROOTFETCH_MCP_TOKEN`)
-- MCP usage telemetry is persisted in a dedicated GCP backend service (Cloud Run + Firestore).
-- RootFetch web runtime forwards telemetry through:
-  - `ROOTFETCH_MCP_TELEMETRY_BACKEND_URL`
-  - `ROOTFETCH_MCP_TELEMETRY_BACKEND_TOKEN`
+## Tools
 
-- Admin auth env:
-  - `ADMIN_DASH_USER` (default `admin`)
-  - `ADMIN_DASH_PASS` (required)
+The hosted server and the npm package expose the same five tools. All are read-only.
 
-## MCP Behavioral Contract
+- `lookup_tld`: profile of one domain extension (TLD): registered domains, size rank, who runs it, when it launched, growth, unusual registration jumps and a data-based safety verdict. Accepts `.xyz`, `xyz` or `example.xyz`.
+- `rank_tlds`: rank domain extensions by size or by growth at their latest check (`largest`, `fastest_growing`, `fastest_shrinking`, `biggest_gains`). Growth is per week.
+- `recent_jumps`: extensions that gained at least 1,000 domains and 5% or more within 21 days, newest first.
+- `compare_tlds`: side-by-side size, growth, operator and safety for 2 to 10 domain extensions.
+- `tld_history`: every recorded domain count for one extension, oldest first.
 
-- read-only surface only
-- immutable artifact-backed responses only
-- no compute or signal recomputation in MCP handlers
-- bounded response payload size (`ROOTFETCH_MCP_MAX_PAYLOAD_BYTES`, default 5 MB)
-- rate limits enforced on all MCP methods
+Each tool returns a text summary and the same data as structured content.
 
-## Hosted MCP Tools
+Coverage: ~1,080 generic extensions counted from ICANN CZDS zone files. `.com` and country codes such as `.uk` are not covered.
 
-- `rootfetch.latest`
-- `rootfetch.replay_index`
-- `rootfetch.run_manifest`
-- `rootfetch.run_bundle`
-- `rootfetch.compare_link`
+## Where the Code Lives
 
-Tool payloads are returned as JSON text content.
+Everything is in `packages/rootfetch-mcp-local`:
+
+- `src/tools.ts`: the five tools, the server name and `SERVER_VERSION`
+- `src/cli.ts`: stdio entry point for the npm package
+- `api/mcp.ts`: the hosted HTTP handler (a Vercel function; `vercel.json` rewrites `/mcp` to it)
+- `server.json`: MCP Registry metadata
+
+The tools read RootFetch's public data files and nothing else:
+
+- `https://rootfetch.com/data/tlds.json`
+- `https://rootfetch.com/data/spikes.json`
+- `https://rootfetch.com/data/tld/<tld>.csv`
+
+Responses are cached in memory for 10 minutes. `ROOTFETCH_DATA_URL` overrides the base URL (default `https://rootfetch.com`).
 
 ## Local MCP Package
 
-Published local stdio bridge package:
+The same server over stdio:
 
 - npm: `@khalidsaidi/rootfetch-mcp`
-- command: `npx -y @khalidsaidi/rootfetch-mcp@latest rootfetch-mcp`
-- registry metadata: `docs/registry/server.json`
+- command: `npx -y @khalidsaidi/rootfetch-mcp`
+- Node.js: 20 or newer
+- registry name: `io.github.khalidsaidi/rootfetch`
+- registry metadata: `packages/rootfetch-mcp-local/server.json`
 
-## Python MCP Resources/Tools
+Client configuration:
+
+```json
+{
+  "mcpServers": {
+    "rootfetch": { "command": "npx", "args": ["-y", "@khalidsaidi/rootfetch-mcp"] }
+  }
+}
+```
+
+## Python MCP Server (local only)
+
+`rootfetch mcp serve` (code in `rootfetch/mcp_server/`) serves files from a local checkout: signals, counts, digests and docs. Its tools and resources are different from the public server's and it is not deployed.
 
 Resources:
 
 - `rootfetch://signals/latest`
+- `rootfetch://signals/top_movers/{date}`, `rootfetch://signals/anomalies/{date}`, `rootfetch://signals/sector_snapshot/{date}`
 - `rootfetch://growth_trends`
 - `rootfetch://daily_counts/{date}`
 - `rootfetch://approved_tlds/{date}`
@@ -109,9 +94,11 @@ Tools:
 - `rootfetch_top_movers`, `rootfetch_anomalies`
 - `rag_search`, `rag_get_chunk`
 
-## Local Run
+Prompts:
 
-STDIO:
+- `rootfetch_daily_brief`, `rootfetch_investigate_tld`
+
+STDIO (the default transport):
 
 ```bash
 rootfetch mcp serve --transport stdio

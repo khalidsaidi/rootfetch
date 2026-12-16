@@ -1,6 +1,10 @@
-# RootFetch GCP Deployment (Canonical)
+# RootFetch GCP Deployment (Historical)
 
-Status: Canonical runtime deployment reference.
+Status: Historical. This describes a retired GCP runtime and is kept for reference only.
+The workflow and URLs below are not in use: `.github/workflows/gcp_deploy.yml` is not in this repository,
+`rootfetch-mcp.web.app` and `rootfetch-api.web.app` answer `404`, and `rootfetch.com/mcp` is not an MCP endpoint.
+Today rootfetch.com is built by Vercel from `vercel.json`, and the MCP server is hosted at `https://mcp.rootfetch.com/mcp`
+from `packages/rootfetch-mcp-local` (see [mcp_server.md](mcp_server.md)).
 
 ## Project Scope
 

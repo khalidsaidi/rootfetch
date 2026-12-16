@@ -1,42 +1,38 @@
 # Public Endpoints
 
+Everything here is public and needs no account or key.
+
 ## MCP (remote)
-- MCP endpoint: `https://rootfetch.com/mcp`
-- MCP metadata JSON: `https://rootfetch.com/mcp?format=json`
-- MCP health: `https://rootfetch.com/mcp/health`
-- MCP healthz: `https://rootfetch.com/mcp/healthz`
-- MCP readiness: `https://rootfetch.com/mcp/readyz`
-- MCP live usage page (public): `https://rootfetch.com/mcp/live`
-- MCP public stats API: `https://rootfetch.com/api/mcp/public-stats?days=7`
-- MCP public events API: `https://rootfetch.com/api/mcp/public-events?limit=30`
-- MCP usage dashboard: `https://rootfetch.com/admin/usage` (HTTP Basic Auth)
-- MCP agent events: `https://rootfetch.com/admin/agent-events` (HTTP Basic Auth)
-- MCP usage stats API: `https://rootfetch.com/api/mcp/stats?days=7` (HTTP Basic Auth)
-- MCP usage events API: `https://rootfetch.com/api/mcp/events?limit=50` (HTTP Basic Auth)
-- MCP docs: `https://rootfetch.com/docs/mcp`
-- MCP hosting compatibility page: `https://rootfetch.com/docs/hosting/mcp/`
+- MCP endpoint: `https://mcp.rootfetch.com/mcp` (streamable HTTP, `POST` only; `GET` answers `405`)
+- MCP setup page: `https://rootfetch.com/mcp.html`
+- MCP Registry entry: `https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch`
 
-## Discovery + machine entrypoints
-- AIR: `https://rootfetch.com/air.json`
-- AIR (well-known): `https://rootfetch.com/.well-known/air.json`
-- OpenAPI: `https://rootfetch.com/openapi.json`
-- OpenAPI (well-known): `https://rootfetch.com/.well-known/openapi.json`
-- AI Plugin: `https://rootfetch.com/ai-plugin.json`
-- AI Plugin (well-known): `https://rootfetch.com/.well-known/ai-plugin.json`
-- Agent discovery: `https://rootfetch.com/.well-known/agent.json`
-- Agent card alias: `https://rootfetch.com/.well-known/agent-card.json`
-- Glama connector: `https://rootfetch.com/.well-known/glama.json`
+See [mcp_server.md](mcp_server.md) for the tools and the local package.
 
-## Artifact surfaces
-- Latest pointer: `https://rootfetch.com/rootfetch/artifacts/latest.json`
-- Replay index: `https://rootfetch.com/rootfetch/artifacts/replay/index.json`
-- Ops scoreboard: `https://rootfetch.com/rootfetch/ops_scoreboard_latest.json`
-- Ops scoreboard API: `https://rootfetch.com/api/ops/scoreboard`
-- Runs archive UI: `https://rootfetch.com/runs`
-- Compare UI: `https://rootfetch.com/compare`
+## Data files
+- Profiles, one per TLD: `https://rootfetch.com/data/tlds.json`
+- Latest count, change and flags per TLD: `https://rootfetch.com/data/latest.json`
+- Every check for every TLD: `https://rootfetch.com/data/history.csv`
+- Unusual jumps: `https://rootfetch.com/data/spikes.json`
+- History of one TLD: `https://rootfetch.com/data/tld/<tld>.csv` (for example `https://rootfetch.com/data/tld/xyz.csv`)
 
-## Human docs
-- Methodology: `https://rootfetch.com/methodology`
-- Security: `https://rootfetch.com/security`
-- Integrations: `https://rootfetch.com/docs/integrations`
-- Ops scoreboard UI: `https://rootfetch.com/ops`
+## Machine entrypoints
+- LLM index: `https://rootfetch.com/llms.txt`
+- Sitemap: `https://rootfetch.com/sitemap.xml`
+- Robots: `https://rootfetch.com/robots.txt`
+
+## Human pages
+- Trends: `https://rootfetch.com/`
+- All TLDs: `https://rootfetch.com/tlds.html`
+- One TLD: `https://rootfetch.com/tld/<tld>.html` (for example `https://rootfetch.com/tld/xyz.html`)
+- Unusual jumps: `https://rootfetch.com/spikes.html`
+- Data and method: `https://rootfetch.com/data.html`
+- About: `https://rootfetch.com/about.html`
+- Support: `https://rootfetch.com/support.html`
+- Privacy: `https://rootfetch.com/privacy.html`
+- Terms: `https://rootfetch.com/terms.html`
+
+## Retired
+These no longer exist and answer `404`: the MCP health, readiness, stats and events URLs under `rootfetch.com/mcp/` and `rootfetch.com/api/mcp/`, the admin dashboards, the AIR, OpenAPI, AI plugin, agent card and Glama files, the artifact files under `rootfetch.com/rootfetch/`, and the ops scoreboard API.
+
+Old page addresses such as `/methodology`, `/runs`, `/compare`, `/security`, `/ops`, `/docs/mcp`, `/docs/integrations` and `/mcp/live` now only forward to one of the pages above.

@@ -19,10 +19,6 @@ rootfetch auth-check
 Legacy fallback: `.env` is still loaded if present. Canonical path is `.env.czds`.
 See [CZDS Credentials (Canonical Local Setup)](./czds_credentials.md) for troubleshooting and scheduler notes.
 
-Optional local MCP settings file `.env.mcp` (never committed):
-
-- optional `ROOTFETCH_MCP_URL` (default `https://rootfetch.com/mcp`)
-
 Optional hybrid overrides:
 
 - `ROOTFETCH_ROLLING_PERIOD_DAYS`
@@ -61,7 +57,7 @@ Run:
 ./scripts/local_run_hybrid.sh
 ```
 
-Full retest (includes live MCP checks when MCP URL is configured):
+Full retest (its last step, `scripts/mcp_live_check.py`, was written for the retired artifact-backed MCP server and fails against the current one):
 
 ```bash
 ./scripts/retest_new_approvals.sh

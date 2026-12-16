@@ -71,15 +71,6 @@ chmod 600 .env.czds
 rootfetch auth-check
 ```
 
-Optional local MCP endpoint override for step-9 live checks (keep this local-only, never commit):
-
-```bash
-cat > .env.mcp <<'EOF'
-ROOTFETCH_MCP_URL=https://rootfetch.com/mcp
-EOF
-chmod 600 .env.mcp
-```
-
 ## CLI
 
 ```bash
@@ -110,7 +101,7 @@ Primary daily entrypoint:
 ./scripts/local_run_hybrid.sh
 ```
 
-Full retest entrypoint (includes MCP checks when MCP URL is configured):
+Full retest entrypoint (its last step, `scripts/mcp_live_check.py`, was written for the retired artifact-backed MCP server and fails against the current one):
 
 ```bash
 ./scripts/retest_new_approvals.sh
