@@ -28,57 +28,66 @@
       "resource_uri": "rootfetch://docs/readme"
     },
     {
-      "id": "f95969c8ca7d5ae1e2a1e8a0cdec6d441447a013",
+      "id": "9588595728195f4b22cf77b73b9e641a0afbdf07",
       "source_path": "README.md",
       "source_type": "readme",
       "date_utc": null,
       "title": "Setup",
-      "text": "venv .venv\nsource .venv/bin/activate\npip install -e \".[dev]\"\n```\n\nSet local env vars with a local credential file (`.env.czds` recommended; `.env` remains legacy-compatible):\n\n- `CZDS_USERNAME`\n- `CZDS_PASSWORD`\n- optional `CZDS_TOTP_SECRET`\n\nQuick start:\n\n```bash\ncp .env.example .env.czds\nchmod 600 .env.czds\nrootfetch auth-check\n```\n\nOptional local MCP endpoint override for step-9 live checks (keep this local-only, never commit):\n\n```bash\ncat > .env.mcp <<'EOF'\nROOTFETCH_MCP_URL=https://rootfetch.com/mcp\nEOF\nchmod 600 .env.mcp\n```\n\n## CLI\n\n```bash\nrootfetch auth-check\nrootfetch discover\nrootfetch run-baseline --dry-run\nrootfetch run-baseline --resume\nrootfetch baseline-status\nrootfetch run-hybrid\nrootfetch run-hybrid --dry-run\nrootfetch compute-signals --date YYYY-MM-DD\npython compute_model_v1.py snapshot.json\nrootfetch rag build\nrootfetch rag build-static\nrootfetch rag search \"count_ns_sld\"\nrootfetch mcp serve --transport stdio\nrootfetch alerts run --date YYYY-MM-DD\nrootfetch alerts run --date YYYY-MM-DD --recover-corrupt-state\nrootfetch publish prepare --date YYYY-MM-DD --out-dir",
+      "text": "venv .venv\nsource .venv/bin/activate\npip install -e \".[dev]\"\n```\n\nSet local env vars with a local credential file (`.env.czds` recommended; `.env` remains legacy-compatible):\n\n- `CZDS_USERNAME`\n- `CZDS_PASSWORD`\n- optional `CZDS_TOTP_SECRET`\n\nQuick start:\n\n```bash\ncp .env.example .env.czds\nchmod 600 .env.czds\nrootfetch auth-check\n```\n\n## CLI\n\n```bash\nrootfetch auth-check\nrootfetch discover\nrootfetch run-baseline --dry-run\nrootfetch run-baseline --resume\nrootfetch baseline-status\nrootfetch run-hybrid\nrootfetch run-hybrid --dry-run\nrootfetch compute-signals --date YYYY-MM-DD\npython compute_model_v1.py snapshot.json\nrootfetch rag build\nrootfetch rag build-static\nrootfetch rag search \"count_ns_sld\"\nrootfetch mcp serve --transport stdio\nrootfetch alerts run --date YYYY-MM-DD\nrootfetch alerts run --date YYYY-MM-DD --recover-corrupt-state\nrootfetch publish prepare --date YYYY-MM-DD --out-dir .ai/publish/latest\nrootfetch publish run --source-dir .ai/publish/latest --artifacts-root data/artifacts --model-version rootfetch_model_v1 --snapshot-ts-utc 2026-02-25T23:15:01Z\n```\n\n## Local Automatio",
       "resource_uri": "rootfetch://docs/readme"
     },
     {
-      "id": "36da736221271d6984a2a6e94ddcbd62e00c1bfa",
+      "id": "4ece7e1595e949f9cfaef0728837b022aefb02f4",
       "source_path": "README.md",
       "source_type": "readme",
       "date_utc": null,
       "title": "CLI",
-      "text": "dio\nrootfetch alerts run --date YYYY-MM-DD\nrootfetch alerts run --date YYYY-MM-DD --recover-corrupt-state\nrootfetch publish prepare --date YYYY-MM-DD --out-dir .ai/publish/latest\nrootfetch publish run --source-dir .ai/publish/latest --artifacts-root data/artifacts --model-version rootfetch_model_v1 --snapshot-ts-utc 2026-02-25T23:15:01Z\n```\n\n## Local Automation\n\nPrimary daily entrypoint:\n\n```bash\n./scripts/local_run_hybrid.sh\n```\n\nFull retest entrypoint (includes MCP checks when MCP URL is configured):\n\n```bash\n./scripts/retest_new_approvals.sh\n```\n\nBoth run scripts load local env files in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script auto-switches:\n\n1. runs `rootfetch discover`\n2. if baseline is incomplete, repeatedly runs `rootfetch run-baseline --resume` until 100% coverage\n3. once baseline is complete, runs `rootfetch run-hybrid`\n4. rebuilds static RAG + commits safe artifacts only\n\nSee scheduler setups in [docs/local_runner.md](docs/local_runner.md).\n\n## Outputs\n\n- `data/approved_tlds/latest.json`\n- `data/daily_counts/<YYYY-MM-DD>.csv`\n- `data/growth_trends.csv`\n-",
+      "text": "-source-dir .ai/publish/latest --artifacts-root data/artifacts --model-version rootfetch_model_v1 --snapshot-ts-utc 2026-02-25T23:15:01Z\n```\n\n## Local Automation\n\nPrimary daily entrypoint:\n\n```bash\n./scripts/local_run_hybrid.sh\n```\n\nFull retest entrypoint (its last step, `scripts/mcp_live_check.py`, was written for the retired artifact-backed MCP server and fails against the current one):\n\n```bash\n./scripts/retest_new_approvals.sh\n```\n\nBoth run scripts load local env files in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script auto-switches:\n\n1. runs `rootfetch discover`\n2. if baseline is incomplete, repeatedly runs `rootfetch run-baseline --resume` until 100% coverage\n3. once baseline is complete, runs `rootfetch run-hybrid`\n4. rebuilds static RAG + commits safe artifacts only\n\nSee scheduler setups in [docs/local_runner.md](docs/local_runner.md).\n\n## Outputs\n\n- `data/approved_tlds/latest.json`\n- `data/daily_counts/<YYYY-MM-DD>.csv`\n- `data/growth_trends.csv`\n- `data/signals/*`\n- `data/digests/*`\n- `data/rag/rag_chunks.json`\n- `data/rag/rag_meta.json`\n- `data/artifacts/lates",
       "resource_uri": "rootfetch://docs/readme"
     },
     {
-      "id": "3c21c2954d5d2afc13f4923433caf9187b1a6ee3",
+      "id": "0c70305355f96a8a3821bbed2155b12b84b1ad96",
       "source_path": "README.md",
       "source_type": "readme",
       "date_utc": null,
-      "title": "Local Automation",
-      "text": "docs/local_runner.md](docs/local_runner.md).\n\n## Outputs\n\n- `data/approved_tlds/latest.json`\n- `data/daily_counts/<YYYY-MM-DD>.csv`\n- `data/growth_trends.csv`\n- `data/signals/*`\n- `data/digests/*`\n- `data/rag/rag_chunks.json`\n- `data/rag/rag_meta.json`\n- `data/artifacts/latest.json`\n- `data/artifacts/replay/index.json`\n- `data/artifacts/runs/<run_id>/*`\n- `data/state/baseline_complete.json` (written once baseline reaches 100%)\n\n## Docs\n\n- Metrics: [docs/metrics_spec.md](docs/metrics_spec.md)\n- Signals: [docs/signal_spec.md](docs/signal_spec.md)\n- Model contract v1: [docs/model_contract_v1.md](docs/model_contract_v1.md)\n- Artifact + caching contract: [docs/caching_and_artifacts.md](docs/caching_and_artifacts.md)\n- Operational guarantees: [docs/operational_guarantees.md](docs/operational_guarantees.md)\n- MCP server: [docs/mcp_server.md](docs/mcp_server.md)\n- MCP setup (public): https://rootfetch.com/mcp.html\n- MCP endpoint: `https://mcp.rootfetch.com/mcp` (code: [packages/rootfetch-mcp-local](packages/rootfetch-mcp-local))\n- Ops scoreboard: [docs/ops_scoreboard.md](docs/ops_scoreboard.",
+      "title": "Outputs",
+      "text": "YYY-MM-DD>.csv`\n- `data/growth_trends.csv`\n- `data/signals/*`\n- `data/digests/*`\n- `data/rag/rag_chunks.json`\n- `data/rag/rag_meta.json`\n- `data/artifacts/latest.json`\n- `data/artifacts/replay/index.json`\n- `data/artifacts/runs/<run_id>/*`\n- `data/state/baseline_complete.json` (written once baseline reaches 100%)\n\n## Docs\n\n- Metrics: [docs/metrics_spec.md](docs/metrics_spec.md)\n- Signals: [docs/signal_spec.md](docs/signal_spec.md)\n- Model contract v1: [docs/model_contract_v1.md](docs/model_contract_v1.md)\n- Artifact + caching contract: [docs/caching_and_artifacts.md](docs/caching_and_artifacts.md)\n- Operational guarantees: [docs/operational_guarantees.md](docs/operational_guarantees.md)\n- MCP server: [docs/mcp_server.md](docs/mcp_server.md)\n- MCP setup (public): https://rootfetch.com/mcp.html\n- MCP endpoint: `https://mcp.rootfetch.com/mcp` (code: [packages/rootfetch-mcp-local](packages/rootfetch-mcp-local))\n- Ops scoreboard: [docs/ops_scoreboard.md](docs/ops_scoreboard.md)\n- Public endpoints: [docs/public_endpoints.md](docs/public_endpoints.md)\n- Publishing checklist: [docs/PUBLISHIN",
       "resource_uri": "rootfetch://docs/readme"
     },
     {
-      "id": "29c401f9605f99ff3022af42666a38a1f0dea366",
+      "id": "efc265d54d57a5c60776dc1c0537e276bc845b73",
       "source_path": "README.md",
       "source_type": "readme",
       "date_utc": null,
       "title": "Docs",
-      "text": "ps://mcp.rootfetch.com/mcp` (code: [packages/rootfetch-mcp-local](packages/rootfetch-mcp-local))\n- Ops scoreboard: [docs/ops_scoreboard.md](docs/ops_scoreboard.md)\n- Public endpoints: [docs/public_endpoints.md](docs/public_endpoints.md)\n- Publishing checklist: [docs/PUBLISHING.md](docs/PUBLISHING.md)\n- GCP deployment: [docs/gcp_deployment.md](docs/gcp_deployment.md)\n- RAG: [docs/rag.md](docs/rag.md)\n- CZDS credentials: [docs/czds_credentials.md](docs/czds_credentials.md)\n- Local runner: [docs/local_runner.md](docs/local_runner.md)\n\nRootFetch is a read-only intelligence layer. If it is not in the artifacts, it did not happen.\n\n## GitHub Actions\n\n- `.github/workflows/rootfetch_daily.yml` runs scheduled ingestion and publish.\n- `.github/workflows/release.yml` runs CI tests/build checks.\n- `.github/workflows/gcp_deploy.yml` deploys web + telemetry services to GCP on safe artifact/code changes.\n\n## License\n\nCode: [MIT](LICENSE). Published data (counts, history, jumps) on rootfetch.com: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "text": "docs/ops_scoreboard.md](docs/ops_scoreboard.md)\n- Public endpoints: [docs/public_endpoints.md](docs/public_endpoints.md)\n- Publishing checklist: [docs/PUBLISHING.md](docs/PUBLISHING.md)\n- GCP deployment: [docs/gcp_deployment.md](docs/gcp_deployment.md)\n- RAG: [docs/rag.md](docs/rag.md)\n- CZDS credentials: [docs/czds_credentials.md](docs/czds_credentials.md)\n- Local runner: [docs/local_runner.md](docs/local_runner.md)\n\nRootFetch is a read-only intelligence layer. If it is not in the artifacts, it did not happen.\n\n## GitHub Actions\n\n- `.github/workflows/rootfetch_daily.yml` runs scheduled ingestion and publish.\n- `.github/workflows/release.yml` runs CI tests/build checks.\n- `.github/workflows/gcp_deploy.yml` deploys web + telemetry services to GCP on safe artifact/code changes.\n\n## License\n\nCode: [MIT](LICENSE). Published data (counts, history, jumps) on rootfetch.com: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
       "resource_uri": "rootfetch://docs/readme"
     },
     {
-      "id": "88a5e676702f2889c72912eb5b0f8a600a12e8e6",
+      "id": "69e160e43e045c42ebad357ec4bdfe7745684c54",
       "source_path": "docs/PUBLISHING.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Publishing Checklist",
-      "text": "# Publishing Checklist\n\nThis repository has two distinct publish surfaces:\n\n- website/runtime deploy (`apps/web`)\n- local MCP npm package (`packages/rootfetch-mcp-local`)\n\n## MCP Registry\n\n- `docs/registry/server.json` exists and is valid\n- `mcpName` in package metadata matches registry name\n- `remotes` includes canonical streamable HTTP endpoint (`https://rootfetch.com/mcp`)\n\n## NPM Package\n\n- package path: `packages/rootfetch-mcp-local`\n- package name: `@khalidsaidi/rootfetch-mcp`\n- published artifact includes `dist/`, `README.md`, and `server.json`\n\nPre-publish sanity:\n\n```bash\ncd packages/rootfetch-mcp-local\nnpm install\nnpm run build\nnpm pack\n```\n\nPublish:\n\n```bash\ncd packages/rootfetch-mcp-local\nnpm publish --access public\n```\n\n## MCP Registry Publish\n\nFrom `packages/rootfetch-mcp-local`:\n\n```bash\n../bin/mcp-publisher login github\n../bin/mcp-publisher publish\n```\n\n## Post-publish Verification\n\n- npm package resolves: `npx -y @khalidsaidi/rootfetch-mcp@latest`\n- MCP endpoint works: `https://rootfetch.com/mcp`\n- health/ready endpoints return expected status:\n  - `https://rootfetch",
+      "text": "# Publishing Checklist\n\nThe MCP server in `packages/rootfetch-mcp-local` is published to npm and to the official MCP Registry by one workflow: `.github/workflows/publish-npm.yml`.\n\n## Before Publishing\n\nBump the version in all three places. They must match:\n\n- `packages/rootfetch-mcp-local/package.json`: `version`\n- `packages/rootfetch-mcp-local/server.json`: top-level `version` and `packages[0].version`\n- `packages/rootfetch-mcp-local/src/tools.ts`: `SERVER_VERSION`\n\nAlso check in `packages/rootfetch-mcp-local`:\n\n- `mcpName` in `package.json` equals `name` in `server.json` (`io.github.khalidsaidi/rootfetch`)\n- `remotes` in `server.json` holds the hosted endpoint (`https://mcp.rootfetch.com/mcp`)\n\nLocal sanity check:\n\n```bash\ncd packages/rootfetch-mcp-local\nnpm install\nnpm run build\nnpm pack --dry-run\n```\n\nThe package ships `dist/`, `README.md` and `server.json`.\n\n## Publish\n\nThe workflow runs on a pushed tag matching `v*`, or by manual dispatch (`workflow_dispatch`). It uses Node.js 24 and the latest npm, and needs no stored tokens: the job has `id-token: write`.\n\nSteps, in order:",
       "resource_uri": "rootfetch://docs/publishing"
     },
     {
-      "id": "6c8fb018955b8c308e06c10fa3d4cd647114ab30",
+      "id": "89998e7aa7bd104724dc4148da1f0c950aff96e5",
+      "source_path": "docs/PUBLISHING.md",
+      "source_type": "doc",
+      "date_utc": null,
+      "title": "Publish",
+      "text": "by manual dispatch (`workflow_dispatch`). It uses Node.js 24 and the latest npm, and needs no stored tokens: the job has `id-token: write`.\n\nSteps, in order:\n\n1. `npm install` and `npm run build` in `packages/rootfetch-mcp-local`.\n2. npm, with trusted publishing (OIDC): `npm publish --access public` from `packages/rootfetch-mcp-local`. Skipped when that version is already on npm.\n3. MCP Registry: download `mcp-publisher` from the latest `modelcontextprotocol/registry` release, run `mcp-publisher login github-oidc`, wait until the version is visible on npm, then run `mcp-publisher publish` from `packages/rootfetch-mcp-local` (it reads `server.json` there).\n\nThe workflow does not deploy the hosted endpoint or the website.\n\n## Post-publish Verification\n\n- npm has the new version: `npm view @khalidsaidi/rootfetch-mcp version`\n- the package starts: `npx -y @khalidsaidi/rootfetch-mcp`\n- the registry lists it: `https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch`\n- the hosted endpoint answers a JSON-RPC `initialize` and reports the new version in `ser",
+      "resource_uri": "rootfetch://docs/publishing"
+    },
+    {
+      "id": "4c673d7fa7a1db07bf6baa3879f1fb6191ca7868",
       "source_path": "docs/PUBLISHING.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Post-publish Verification",
-      "text": "-y @khalidsaidi/rootfetch-mcp@latest`\n- MCP endpoint works: `https://rootfetch.com/mcp`\n- health/ready endpoints return expected status:\n  - `https://rootfetch.com/mcp/health`\n  - `https://rootfetch.com/mcp/readyz`\n- AIR/OpenAPI/plugin endpoints are live under `rootfetch.com` and `.well-known/*`",
+      "text": "lcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch`\n- the hosted endpoint answers a JSON-RPC `initialize` and reports the new version in `serverInfo`:\n\n```bash\ncurl -s -X POST https://mcp.rootfetch.com/mcp \\\n  -H 'Content-Type: application/json' \\\n  -H 'Accept: application/json, text/event-stream' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"check\",\"version\":\"0\"}}}'\n```",
       "resource_uri": "rootfetch://docs/publishing"
     },
     {
@@ -172,30 +181,39 @@
       "resource_uri": "rootfetch://docs/ga4_custom_dimensions"
     },
     {
-      "id": "c6f88a97895123fb54f606dfd81272e79395a800",
+      "id": "7227db80ec294f8d37c3ff7073825738d07c135b",
       "source_path": "docs/gcp_deployment.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "RootFetch GCP Deployment (Canonical)",
-      "text": "# RootFetch GCP Deployment (Canonical)\n\nStatus: Canonical runtime deployment reference.\n\n## Project Scope\n\n- GCP project ID: `rootfetch-prod-20260308`\n- Region: `us-central1`\n- Runtime platform: Cloud Run\n- Edge/public routing: Firebase Hosting rewrites\n- Artifact registry repo: `rootfetch`\n\n## Cloud Run Services\n\n- Web app: `rootfetch-web`\n- MCP telemetry backend: `rootfetch-mcp-telemetry`\n\n## Firebase Hosting Sites\n\n- API edge: `rootfetch-api` (`https://rootfetch-api.web.app`)\n- MCP edge: `rootfetch-mcp` (`https://rootfetch-mcp.web.app`)\n\n## Service Accounts\n\n- Runtime: `rootfetch-runtime@rootfetch-prod-20260308.iam.gserviceaccount.com`\n- Build: `rootfetch-build@rootfetch-prod-20260308.iam.gserviceaccount.com`\n- GitHub deployer (WIF): `rootfetch-github-deployer@rootfetch-prod-20260308.iam.gserviceaccount.com`\n\n## Secret Manager (GCP)\n\n- `rootfetch-mcp-token`\n- `rootfetch-admin-dash-pass`\n\nRuntime secret wiring:\n\n- `ROOTFETCH_MCP_TOKEN` <- `rootfetch-mcp-token`\n- `ROOTFETCH_MCP_TELEMETRY_BACKEND_TOKEN` <- `rootfetch-mcp-token`\n- `INGEST_TOKEN` (telemetry service) <- `rootfetch-mcp-t",
+      "title": "RootFetch GCP Deployment (Historical)",
+      "text": "# RootFetch GCP Deployment (Historical)\n\nStatus: Historical. This describes a retired GCP runtime and is kept for reference only.\nThe workflow and URLs below are not in use: `.github/workflows/gcp_deploy.yml` is not in this repository,\n`rootfetch-mcp.web.app` and `rootfetch-api.web.app` answer `404`, and `rootfetch.com/mcp` is not an MCP endpoint.\nToday rootfetch.com is built by Vercel from `vercel.json`, and the MCP server is hosted at `https://mcp.rootfetch.com/mcp`\nfrom `packages/rootfetch-mcp-local` (see [mcp_server.md](mcp_server.md)).\n\n## Project Scope\n\n- GCP project ID: `rootfetch-prod-20260308`\n- Region: `us-central1`\n- Runtime platform: Cloud Run\n- Edge/public routing: Firebase Hosting rewrites\n- Artifact registry repo: `rootfetch`\n\n## Cloud Run Services\n\n- Web app: `rootfetch-web`\n- MCP telemetry backend: `rootfetch-mcp-telemetry`\n\n## Firebase Hosting Sites\n\n- API edge: `rootfetch-api` (`https://rootfetch-api.web.app`)\n- MCP edge: `rootfetch-mcp` (`https://rootfetch-mcp.web.app`)\n\n## Service Accounts\n\n- Runtime: `rootfetch-runtime@rootfetch-prod-20260308.iam.gserviceaccount",
       "resource_uri": "rootfetch://docs/gcp_deployment"
     },
     {
-      "id": "c658d09c7d2d29caa9fe4c4529551bd25c1b9299",
+      "id": "2f285d94624febfa81fca5c642179eab97e87a24",
       "source_path": "docs/gcp_deployment.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "Secret Manager (GCP)",
-      "text": "_MCP_TOKEN` <- `rootfetch-mcp-token`\n- `ROOTFETCH_MCP_TELEMETRY_BACKEND_TOKEN` <- `rootfetch-mcp-token`\n- `INGEST_TOKEN` (telemetry service) <- `rootfetch-mcp-token`\n- `ADMIN_DASH_PASS` <- `rootfetch-admin-dash-pass`\n\n## GitHub Repo Configuration\n\nWorkflow: `.github/workflows/gcp_deploy.yml`\n\n### Required GitHub secrets\n\n- `WIF_PROVIDER`\n- `WIF_SERVICE_ACCOUNT`\n\n### Required GitHub variables\n\n- `GCP_PROJECT_ID`\n- `GCP_REGION`\n- `ARTIFACT_REPO`\n- `WEB_SERVICE`\n- `TELEMETRY_SERVICE`\n- `ADMIN_DASH_USER`\n- `NEXT_PUBLIC_SITE_URL`\n- `ROOTFETCH_MCP_ALLOWED_ORIGINS`\n- `ROOTFETCH_MCP_TOKEN_SECRET`\n- `ADMIN_DASH_PASS_SECRET`\n\n## Deployment Flow\n\n1. Build/push web image via Cloud Build.\n2. Build/push telemetry image via Cloud Build.\n3. Deploy telemetry service first.\n4. Read telemetry URL from Cloud Run.\n5. Deploy web service with telemetry backend URL + runtime secrets.\n6. Deploy Firebase Hosting targets (`hosting:api`, `hosting:mcp`) to route public traffic to Cloud Run.\n\n## Operational Notes\n\n- RootFetch ingestion remains local (`scripts/local_run_hybrid.sh`).\n- Hosted runtime stays read-onl",
+      "title": "Firebase Hosting Sites",
+      "text": "`)\n- MCP edge: `rootfetch-mcp` (`https://rootfetch-mcp.web.app`)\n\n## Service Accounts\n\n- Runtime: `rootfetch-runtime@rootfetch-prod-20260308.iam.gserviceaccount.com`\n- Build: `rootfetch-build@rootfetch-prod-20260308.iam.gserviceaccount.com`\n- GitHub deployer (WIF): `rootfetch-github-deployer@rootfetch-prod-20260308.iam.gserviceaccount.com`\n\n## Secret Manager (GCP)\n\n- `rootfetch-mcp-token`\n- `rootfetch-admin-dash-pass`\n\nRuntime secret wiring:\n\n- `ROOTFETCH_MCP_TOKEN` <- `rootfetch-mcp-token`\n- `ROOTFETCH_MCP_TELEMETRY_BACKEND_TOKEN` <- `rootfetch-mcp-token`\n- `INGEST_TOKEN` (telemetry service) <- `rootfetch-mcp-token`\n- `ADMIN_DASH_PASS` <- `rootfetch-admin-dash-pass`\n\n## GitHub Repo Configuration\n\nWorkflow: `.github/workflows/gcp_deploy.yml`\n\n### Required GitHub secrets\n\n- `WIF_PROVIDER`\n- `WIF_SERVICE_ACCOUNT`\n\n### Required GitHub variables\n\n- `GCP_PROJECT_ID`\n- `GCP_REGION`\n- `ARTIFACT_REPO`\n- `WEB_SERVICE`\n- `TELEMETRY_SERVICE`\n- `ADMIN_DASH_USER`\n- `NEXT_PUBLIC_SITE_URL`\n- `ROOTFETCH_MCP_ALLOWED_ORIGINS`\n- `ROOTFETCH_MCP_TOKEN_SECRET`\n- `ADMIN_DASH_PASS_SECRET`\n\n## Deployment Flo",
       "resource_uri": "rootfetch://docs/gcp_deployment"
     },
     {
-      "id": "9f7d0683bf3d3d9807091d780643d7089efe8d1b",
+      "id": "49eb2a3fd777170b2dfe191ea96d9e90a43f5793",
       "source_path": "docs/gcp_deployment.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "Deployment Flow",
-      "text": "o route public traffic to Cloud Run.\n\n## Operational Notes\n\n- RootFetch ingestion remains local (`scripts/local_run_hybrid.sh`).\n- Hosted runtime stays read-only and serves committed artifacts.\n- Historical run artifacts are immutable and are not rewritten for platform migration.\n\n## Domain Cutover\n\nCanonical public base URL remains `https://rootfetch.com`.\n\nIf DNS changes are required, map the domain to Firebase Hosting (same pattern as other MCP projects), then verify:\n\n1. `https://rootfetch.com/mcp`\n2. `https://rootfetch.com/api/mcp/stats?days=7`\n3. `https://rootfetch.com/rootfetch/artifacts/latest.json`\n\n## Decommission Checklist\n\n1. Confirm all production traffic resolves to Firebase Hosting + GCP runtime.\n2. Confirm legacy deployment projects are removed.\n3. Keep domain, hosting targets, and Cloud Run services in sync.",
+      "title": "Required GitHub variables",
+      "text": "ICE`\n- `ADMIN_DASH_USER`\n- `NEXT_PUBLIC_SITE_URL`\n- `ROOTFETCH_MCP_ALLOWED_ORIGINS`\n- `ROOTFETCH_MCP_TOKEN_SECRET`\n- `ADMIN_DASH_PASS_SECRET`\n\n## Deployment Flow\n\n1. Build/push web image via Cloud Build.\n2. Build/push telemetry image via Cloud Build.\n3. Deploy telemetry service first.\n4. Read telemetry URL from Cloud Run.\n5. Deploy web service with telemetry backend URL + runtime secrets.\n6. Deploy Firebase Hosting targets (`hosting:api`, `hosting:mcp`) to route public traffic to Cloud Run.\n\n## Operational Notes\n\n- RootFetch ingestion remains local (`scripts/local_run_hybrid.sh`).\n- Hosted runtime stays read-only and serves committed artifacts.\n- Historical run artifacts are immutable and are not rewritten for platform migration.\n\n## Domain Cutover\n\nCanonical public base URL remains `https://rootfetch.com`.\n\nIf DNS changes are required, map the domain to Firebase Hosting (same pattern as other MCP projects), then verify:\n\n1. `https://rootfetch.com/mcp`\n2. `https://rootfetch.com/api/mcp/stats?days=7`\n3. `https://rootfetch.com/rootfetch/artifacts/latest.json`\n\n## Decommission Checklist",
+      "resource_uri": "rootfetch://docs/gcp_deployment"
+    },
+    {
+      "id": "3198adf729264749202232be2409773997238385",
+      "source_path": "docs/gcp_deployment.md",
+      "source_type": "doc",
+      "date_utc": null,
+      "title": "Domain Cutover",
+      "text": "https://rootfetch.com/mcp`\n2. `https://rootfetch.com/api/mcp/stats?days=7`\n3. `https://rootfetch.com/rootfetch/artifacts/latest.json`\n\n## Decommission Checklist\n\n1. Confirm all production traffic resolves to Firebase Hosting + GCP runtime.\n2. Confirm legacy deployment projects are removed.\n3. Keep domain, hosting targets, and Cloud Run services in sync.",
       "resource_uri": "rootfetch://docs/gcp_deployment"
     },
     {
@@ -217,84 +235,93 @@
       "resource_uri": "rootfetch://docs/kpi_dashboard_spec"
     },
     {
-      "id": "7c72d9e736189ac27e486c63360dad9741b136a9",
+      "id": "e402550eac0fdb589a2312b4d36ed852cc3d4f7a",
       "source_path": "docs/local_runner.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "RootFetch Local Runner",
-      "text": "# RootFetch Local Runner\n\nRootFetch ingestion runs on your machine, not on the hosted runtime and not on GitHub-hosted runners.\n\n## Required Local Environment\n\nCreate a local credential file `.env.czds` (never committed):\n\n```bash\ncp .env.example .env.czds\nchmod 600 .env.czds\nrootfetch auth-check\n```\n\n- `CZDS_USERNAME`\n- `CZDS_PASSWORD`\n- `CZDS_TOTP_SECRET` (only if your account uses TOTP MFA)\n\nLegacy fallback: `.env` is still loaded if present. Canonical path is `.env.czds`.\nSee [CZDS Credentials (Canonical Local Setup)](./czds_credentials.md) for troubleshooting and scheduler notes.\n\nOptional local MCP settings file `.env.mcp` (never committed):\n\n- optional `ROOTFETCH_MCP_URL` (default `https://rootfetch.com/mcp`)\n\nOptional hybrid overrides:\n\n- `ROOTFETCH_ROLLING_PERIOD_DAYS`\n- `ROOTFETCH_ROLLING_MIN_PER_DAY`\n- `ROOTFETCH_ROLLING_MAX_PER_DAY`\n- `ROOTFETCH_MAX_WORKERS`\n- `ROOTFETCH_HTTP_TIMEOUT`\n- `ROOTFETCH_RETRY_MAX`\n- `ROOTFETCH_FETCH_MAX_SECONDS`\n- `ROOTFETCH_BASELINE_TAIL_RETRY_MAX`\n- `ROOTFETCH_BASELINE_TAIL_FETCH_MAX_SECONDS`\n- `ROOTFETCH_LOG_EVERY`\n- `ROOTFETCH_REPLAY_INDEX_",
+      "text": "# RootFetch Local Runner\n\nRootFetch ingestion runs on your machine, not on the hosted runtime and not on GitHub-hosted runners.\n\n## Required Local Environment\n\nCreate a local credential file `.env.czds` (never committed):\n\n```bash\ncp .env.example .env.czds\nchmod 600 .env.czds\nrootfetch auth-check\n```\n\n- `CZDS_USERNAME`\n- `CZDS_PASSWORD`\n- `CZDS_TOTP_SECRET` (only if your account uses TOTP MFA)\n\nLegacy fallback: `.env` is still loaded if present. Canonical path is `.env.czds`.\nSee [CZDS Credentials (Canonical Local Setup)](./czds_credentials.md) for troubleshooting and scheduler notes.\n\nOptional hybrid overrides:\n\n- `ROOTFETCH_ROLLING_PERIOD_DAYS`\n- `ROOTFETCH_ROLLING_MIN_PER_DAY`\n- `ROOTFETCH_ROLLING_MAX_PER_DAY`\n- `ROOTFETCH_MAX_WORKERS`\n- `ROOTFETCH_HTTP_TIMEOUT`\n- `ROOTFETCH_RETRY_MAX`\n- `ROOTFETCH_FETCH_MAX_SECONDS`\n- `ROOTFETCH_BASELINE_TAIL_RETRY_MAX`\n- `ROOTFETCH_BASELINE_TAIL_FETCH_MAX_SECONDS`\n- `ROOTFETCH_LOG_EVERY`\n- `ROOTFETCH_REPLAY_INDEX_MAX_RUNS` (default `365`)\n\nOptional local alerting and delivery-reliability overrides:\n\n- `ROOTFETCH_SLACK_WEBHOOK_URL`\n- `ROOTFETCH_D",
       "resource_uri": "rootfetch://docs/local_runner"
     },
     {
-      "id": "200ec080c7ae66224363accc077454f10bd9a791",
+      "id": "a0fbac4c2d244e6305427c06a7b0c7dc907b580d",
       "source_path": "docs/local_runner.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Required Local Environment",
-      "text": "TFETCH_FETCH_MAX_SECONDS`\n- `ROOTFETCH_BASELINE_TAIL_RETRY_MAX`\n- `ROOTFETCH_BASELINE_TAIL_FETCH_MAX_SECONDS`\n- `ROOTFETCH_LOG_EVERY`\n- `ROOTFETCH_REPLAY_INDEX_MAX_RUNS` (default `365`)\n\nOptional local alerting and delivery-reliability overrides:\n\n- `ROOTFETCH_SLACK_WEBHOOK_URL`\n- `ROOTFETCH_DISCORD_WEBHOOK_URL`\n- `ROOTFETCH_ALERT_MOVER_ABS_THRESHOLD`\n- `ROOTFETCH_ALERT_MOVER_PCT_THRESHOLD`\n- `ROOTFETCH_ALERT_ANOMALY_Z_THRESHOLD`\n- `ROOTFETCH_ALERT_FAILURE_THRESHOLD`\n- `ROOTFETCH_ALERT_RETRY_MAX`\n- `ROOTFETCH_ALERT_RETRY_BASE_SECONDS`\n- `ROOTFETCH_ALERT_RETRY_MAX_SECONDS`\n- `ROOTFETCH_ALERT_RETRY_JITTER_PCT`\n- `ROOTFETCH_ALERT_LOCK_TIMEOUT_SECONDS`\n- `ROOTFETCH_ALERT_DEDUP_HOURS`\n- `ROOTFETCH_ALERT_RECOVER_CORRUPT_STATE` (default `false`; requires explicit opt-in)\n\n## Daily Local Command\n\nRun:\n\n```bash\n./scripts/local_run_hybrid.sh\n```\n\nFull retest (includes live MCP checks when MCP URL is configured):\n\n```bash\n./scripts/retest_new_approvals.sh\n```\n\nBoth scripts load local env files in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script does:\n\n1. `rootfetch discover`\n2. chec",
+      "text": "- `ROOTFETCH_REPLAY_INDEX_MAX_RUNS` (default `365`)\n\nOptional local alerting and delivery-reliability overrides:\n\n- `ROOTFETCH_SLACK_WEBHOOK_URL`\n- `ROOTFETCH_DISCORD_WEBHOOK_URL`\n- `ROOTFETCH_ALERT_MOVER_ABS_THRESHOLD`\n- `ROOTFETCH_ALERT_MOVER_PCT_THRESHOLD`\n- `ROOTFETCH_ALERT_ANOMALY_Z_THRESHOLD`\n- `ROOTFETCH_ALERT_FAILURE_THRESHOLD`\n- `ROOTFETCH_ALERT_RETRY_MAX`\n- `ROOTFETCH_ALERT_RETRY_BASE_SECONDS`\n- `ROOTFETCH_ALERT_RETRY_MAX_SECONDS`\n- `ROOTFETCH_ALERT_RETRY_JITTER_PCT`\n- `ROOTFETCH_ALERT_LOCK_TIMEOUT_SECONDS`\n- `ROOTFETCH_ALERT_DEDUP_HOURS`\n- `ROOTFETCH_ALERT_RECOVER_CORRUPT_STATE` (default `false`; requires explicit opt-in)\n\n## Daily Local Command\n\nRun:\n\n```bash\n./scripts/local_run_hybrid.sh\n```\n\nFull retest (its last step, `scripts/mcp_live_check.py`, was written for the retired artifact-backed MCP server and fails against the current one):\n\n```bash\n./scripts/retest_new_approvals.sh\n```\n\nBoth scripts load local env files in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script does:\n\n1. `rootfetch discover`\n2. checks `rootfetch baseline-status --date <today>`\n3. loop",
       "resource_uri": "rootfetch://docs/local_runner"
     },
     {
-      "id": "6e0a114425d2fc312cdf44210a996e8634ccb263",
+      "id": "9cc52c3276b5ee9dd6287fef2a143e4bb3badbd7",
       "source_path": "docs/local_runner.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Daily Local Command",
-      "text": "t_new_approvals.sh\n```\n\nBoth scripts load local env files in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script does:\n\n1. `rootfetch discover`\n2. checks `rootfetch baseline-status --date <today>`\n3. loops `rootfetch run-baseline --resume` until baseline completion (`missing_ever_count=0`)\n   - baseline tail mode automatically lowers retry/time budgets when only a small number of missing TLDs remain\n4. after baseline completion, runs `rootfetch run-hybrid --date <today>`\n5. `rootfetch compute-signals --date <run_date>`\n6. `rootfetch rag build-static`\n7. `rootfetch publish prepare --date <run_date> --out-dir .ai/publish/latest ...`\n8. `rootfetch publish run --source-dir .ai/publish/latest --artifacts-root data/artifacts ...`\n9. commit/push safe artifacts only under `data/` (including `data/state/baseline_complete.json` and `data/artifacts/*`)\n\nAlert delivery is local-only and persistent:\n\n- queue state is stored at `.ai/alerts/state.json`\n- delivery attempts are append-logged at `.ai/alerts/delivery_log.jsonl`\n- failed notifications are retried with exponential backoff\n- exha",
+      "text": "iles in this order: `.env.czds` -> `.env` -> `.env.mcp`.\n\nThe script does:\n\n1. `rootfetch discover`\n2. checks `rootfetch baseline-status --date <today>`\n3. loops `rootfetch run-baseline --resume` until baseline completion (`missing_ever_count=0`)\n   - baseline tail mode automatically lowers retry/time budgets when only a small number of missing TLDs remain\n4. after baseline completion, runs `rootfetch run-hybrid --date <today>`\n5. `rootfetch compute-signals --date <run_date>`\n6. `rootfetch rag build-static`\n7. `rootfetch publish prepare --date <run_date> --out-dir .ai/publish/latest ...`\n8. `rootfetch publish run --source-dir .ai/publish/latest --artifacts-root data/artifacts ...`\n9. commit/push safe artifacts only under `data/` (including `data/state/baseline_complete.json` and `data/artifacts/*`)\n\nAlert delivery is local-only and persistent:\n\n- queue state is stored at `.ai/alerts/state.json`\n- delivery attempts are append-logged at `.ai/alerts/delivery_log.jsonl`\n- failed notifications are retried with exponential backoff\n- exhausted retries are retained in `dead_letters` for oper",
       "resource_uri": "rootfetch://docs/local_runner"
     },
     {
-      "id": "8c4f103932c44f2e245268bad57e0ec92946d578",
+      "id": "280c1c62a263d62f572f665664e12e034293596b",
       "source_path": "docs/local_runner.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Daily Local Command",
-      "text": "i/alerts/state.json`\n- delivery attempts are append-logged at `.ai/alerts/delivery_log.jsonl`\n- failed notifications are retried with exponential backoff\n- exhausted retries are retained in `dead_letters` for operator review\n- dedup keys are bucketed by snapshot UTC date (`YYYY-MM-DD`), not wall-clock runtime\n- if `state.json` is corrupt, it is quarantined to `.ai/alerts/state.corrupt.<run_id>.<timestamp>.json`\n- by default, runner halts on corrupt state and requires explicit recovery:\n  - CLI: `rootfetch alerts run --date <YYYY-MM-DD> --recover-corrupt-state`\n  - env: `ROOTFETCH_ALERT_RECOVER_CORRUPT_STATE=true`\n\n## Scheduling\n\n### Option 1: cron\n\n```bash\nmkdir -p /path/to/rootfetch/.ai/logs\n```\n\nAdd this entry to crontab:\n\n```bash\nCRON_TZ=UTC\n30 2 * * * /bin/bash -lc \"cd /path/to/rootfetch && ./scripts/local_run_hybrid.sh >> .ai/logs/cron.log 2>&1\"\n```\n\n### Option 2: systemd timer (recommended)\n\nService (`/etc/systemd/system/rootfetch-hybrid.service`):\n\n```ini\n[Unit]\nDescription=RootFetch Hybrid Daily Run\n\n[Service]\nType=oneshot\nWorkingDirectory=/path/to/rootfetch\nExecStart=/bin/ba",
+      "text": "ogged at `.ai/alerts/delivery_log.jsonl`\n- failed notifications are retried with exponential backoff\n- exhausted retries are retained in `dead_letters` for operator review\n- dedup keys are bucketed by snapshot UTC date (`YYYY-MM-DD`), not wall-clock runtime\n- if `state.json` is corrupt, it is quarantined to `.ai/alerts/state.corrupt.<run_id>.<timestamp>.json`\n- by default, runner halts on corrupt state and requires explicit recovery:\n  - CLI: `rootfetch alerts run --date <YYYY-MM-DD> --recover-corrupt-state`\n  - env: `ROOTFETCH_ALERT_RECOVER_CORRUPT_STATE=true`\n\n## Scheduling\n\n### Option 1: cron\n\n```bash\nmkdir -p /path/to/rootfetch/.ai/logs\n```\n\nAdd this entry to crontab:\n\n```bash\nCRON_TZ=UTC\n30 2 * * * /bin/bash -lc \"cd /path/to/rootfetch && ./scripts/local_run_hybrid.sh >> .ai/logs/cron.log 2>&1\"\n```\n\n### Option 2: systemd timer (recommended)\n\nService (`/etc/systemd/system/rootfetch-hybrid.service`):\n\n```ini\n[Unit]\nDescription=RootFetch Hybrid Daily Run\n\n[Service]\nType=oneshot\nWorkingDirectory=/path/to/rootfetch\nExecStart=/bin/bash -lc './scripts/local_run_hybrid.sh'\n```\n\nTimer (`/",
       "resource_uri": "rootfetch://docs/local_runner"
     },
     {
-      "id": "9044a6b5abb1cc752b3df61b83acaf94da7acc42",
+      "id": "f93dfc095b51027cb578f562752cf9c69a546923",
       "source_path": "docs/local_runner.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Option 2: systemd timer (recommended)",
-      "text": "/rootfetch-hybrid.service`):\n\n```ini\n[Unit]\nDescription=RootFetch Hybrid Daily Run\n\n[Service]\nType=oneshot\nWorkingDirectory=/path/to/rootfetch\nExecStart=/bin/bash -lc './scripts/local_run_hybrid.sh'\n```\n\nTimer (`/etc/systemd/system/rootfetch-hybrid.timer`):\n\n```ini\n[Unit]\nDescription=Run RootFetch Hybrid Daily at 02:30 UTC\n\n[Timer]\nOnCalendar=*-*-* 02:30:00 UTC\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n```\n\nEnable:\n\n```bash\nsudo systemctl daemon-reload\nsudo systemctl enable --now rootfetch-hybrid.timer\n```",
+      "text": "on=RootFetch Hybrid Daily Run\n\n[Service]\nType=oneshot\nWorkingDirectory=/path/to/rootfetch\nExecStart=/bin/bash -lc './scripts/local_run_hybrid.sh'\n```\n\nTimer (`/etc/systemd/system/rootfetch-hybrid.timer`):\n\n```ini\n[Unit]\nDescription=Run RootFetch Hybrid Daily at 02:30 UTC\n\n[Timer]\nOnCalendar=*-*-* 02:30:00 UTC\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n```\n\nEnable:\n\n```bash\nsudo systemctl daemon-reload\nsudo systemctl enable --now rootfetch-hybrid.timer\n```",
       "resource_uri": "rootfetch://docs/local_runner"
     },
     {
-      "id": "76fa6859ffb53b5104c7b0feb6b8bbb72c3092d9",
+      "id": "bb2fe0819b175153b8e4cdd3f3c566a799bc5d6b",
       "source_path": "docs/mcp_server.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "RootFetch MCP Server",
-      "text": "# RootFetch MCP Server\n\nRootFetch exposes read-only MCP surfaces from committed artifacts.\n\n## Deployment Modes\n\n1. Python MCP server (`rootfetch mcp serve`) for local workflows.\n2. Hosted MCP route at `/mcp` for read-only public access.\n\nNo mode performs CZDS auth or zone downloads.\n\n## Hosted MCP (Pattern 1)\n\nPattern in use: static artifact sync into web `public/rootfetch/*` at build time.\n\nMCP reads from immutable artifact paths:\n\n- `artifacts/latest.json`\n- `artifacts/replay/index.json`\n- `artifacts/runs/<run_id>/manifest.json`\n- `artifacts/runs/<run_id>/model_latest.json`\n- `artifacts/runs/<run_id>/coverage_latest.json`\n- `artifacts/runs/<run_id>/signals_latest.json`\n\n## Security\n\nHosted `/mcp` is public and rate-limited:\n\n- no auth token required\n- token bucket per IP (default: 60 requests/minute, burst 20)\n- returns `429` + `Retry-After` when limited\n- artifact allowlist only (no arbitrary path reads, no recompute)\n- optional shared limiter backend via `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`\n\nOperational endpoints:\n\n- `GET /mcp/health`\n- `GET /mcp/healthz`\n- `GET",
+      "text": "# RootFetch MCP Server\n\nRootFetch has two MCP servers. Both are read-only, and neither performs CZDS auth or zone downloads.\n\n1. The public server (TypeScript, `packages/rootfetch-mcp-local`): hosted at `https://mcp.rootfetch.com/mcp` and published to npm as a local stdio package. This is the one listed in the MCP Registry.\n2. A Python server (`rootfetch mcp serve`) for local work on a checkout of this repository. It is not hosted anywhere.\n\n## Hosted MCP\n\n- URL: `https://mcp.rootfetch.com/mcp`\n- Transport: streamable HTTP, stateless (no sessions), JSON responses\n- Auth: none. No account, key or token.\n- Server info: name `rootfetch`, version `0.2.1`\n- Setup steps for each client: https://rootfetch.com/mcp.html\n\nProtocol notes:\n\n- `POST /mcp` accepts JSON-RPC (`initialize`, `tools/list`, `tools/call`).\n- Clients should send `Content-Type: application/json` and `Accept: application/json, text/event-stream`.\n- `GET /mcp` answers `405` with `Allow: POST, OPTIONS`; `OPTIONS /mcp` answers `204` with CORS headers.\n- `https://mcp.rootfetch.com/` redirects to the setup page.\n- There are no h",
       "resource_uri": "rootfetch://docs/mcp_server"
     },
     {
-      "id": "c8fe8ef30be27ec4cde475b0445d7161245d5d4b",
+      "id": "789c96220df6865dc63b73442ae8d429e6bba94f",
       "source_path": "docs/mcp_server.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "Security",
-      "text": "tional shared limiter backend via `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`\n\nOperational endpoints:\n\n- `GET /mcp/health`\n- `GET /mcp/healthz`\n- `GET /mcp/readyz`\n- `GET /mcp/live` (public anonymized usage/event view)\n- `GET /api/mcp/public-stats?days=7` (public anonymized stats)\n- `GET /api/mcp/public-events?limit=30` (public anonymized recent event classes)\n- `GET /api/mcp/stats?days=7` (admin-protected)\n- `GET /api/mcp/events?limit=50` (admin-protected)\n- `GET /admin/usage` (human usage dashboard, admin-protected)\n- `GET /admin/agent-events` (human event dashboard, admin-protected)\n- `GET /docs/hosting/mcp/` (hosting compatibility landing)\n- `GET /.well-known/glama.json` (connector metadata)\n\nProtocol notes:\n\n- `POST /mcp` supports JSON-RPC `initialize`, `tools/list`, and `tools/call`\n- clients should send `Accept: application/json, text/event-stream`\n\n## MCP Usage Auth + Telemetry\n\n- Admin protection uses HTTP Basic Auth via middleware:\n  - username: `ADMIN_DASH_USER` (fallback `ROOTFETCH_ADMIN_USER`, default `admin`)\n  - password: `ADMIN_DASH_PASS` (fallback `ROOTFETC",
+      "title": "Hosted MCP",
+      "text": "`405` with `Allow: POST, OPTIONS`; `OPTIONS /mcp` answers `204` with CORS headers.\n- `https://mcp.rootfetch.com/` redirects to the setup page.\n- There are no health, readiness, stats or admin endpoints.\n\nThe old `https://rootfetch.com/mcp` address is not an MCP endpoint: it serves the setup page and answers `405` to `POST`.\n\n## Tools\n\nThe hosted server and the npm package expose the same five tools. All are read-only.\n\n- `lookup_tld`: profile of one domain extension (TLD): registered domains, size rank, who runs it, when it launched, growth, unusual registration jumps and a data-based safety verdict. Accepts `.xyz`, `xyz` or `example.xyz`.\n- `rank_tlds`: rank domain extensions by size or by growth at their latest check (`largest`, `fastest_growing`, `fastest_shrinking`, `biggest_gains`). Growth is per week.\n- `recent_jumps`: extensions that gained at least 1,000 domains and 5% or more within 21 days, newest first.\n- `compare_tlds`: side-by-side size, growth, operator and safety for 2 to 10 domain extensions.\n- `tld_history`: every recorded domain count for one extension, oldest firs",
       "resource_uri": "rootfetch://docs/mcp_server"
     },
     {
-      "id": "c8b75796ae387fc8f2d35b8ff789791af5a00708",
+      "id": "d8512dc48d6b2ac7f2ba280e23252ebad72b0d2b",
       "source_path": "docs/mcp_server.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "MCP Usage Auth + Telemetry",
-      "text": "asic Auth via middleware:\n  - username: `ADMIN_DASH_USER` (fallback `ROOTFETCH_ADMIN_USER`, default `admin`)\n  - password: `ADMIN_DASH_PASS` (fallback `ROOTFETCH_ADMIN_PASS`, then `ROOTFETCH_MCP_TOKEN`)\n- MCP usage telemetry is persisted in a dedicated GCP backend service (Cloud Run + Firestore).\n- RootFetch web runtime forwards telemetry through:\n  - `ROOTFETCH_MCP_TELEMETRY_BACKEND_URL`\n  - `ROOTFETCH_MCP_TELEMETRY_BACKEND_TOKEN`\n\n- Admin auth env:\n  - `ADMIN_DASH_USER` (default `admin`)\n  - `ADMIN_DASH_PASS` (required)\n\n## MCP Behavioral Contract\n\n- read-only surface only\n- immutable artifact-backed responses only\n- no compute or signal recomputation in MCP handlers\n- bounded response payload size (`ROOTFETCH_MCP_MAX_PAYLOAD_BYTES`, default 5 MB)\n- rate limits enforced on all MCP methods\n\n## Hosted MCP Tools\n\n- `rootfetch.latest`\n- `rootfetch.replay_index`\n- `rootfetch.run_manifest`\n- `rootfetch.run_bundle`\n- `rootfetch.compare_link`\n\nTool payloads are returned as JSON text content.\n\n## Local MCP Package\n\nPublished local stdio bridge package:\n\n- npm: `@khalidsaidi/rootfetch-mcp`\n-",
+      "title": "Tools",
+      "text": "tlds`: side-by-side size, growth, operator and safety for 2 to 10 domain extensions.\n- `tld_history`: every recorded domain count for one extension, oldest first.\n\nEach tool returns a text summary and the same data as structured content.\n\nCoverage: ~1,080 generic extensions counted from ICANN CZDS zone files. `.com` and country codes such as `.uk` are not covered.\n\n## Where the Code Lives\n\nEverything is in `packages/rootfetch-mcp-local`:\n\n- `src/tools.ts`: the five tools, the server name and `SERVER_VERSION`\n- `src/cli.ts`: stdio entry point for the npm package\n- `api/mcp.ts`: the hosted HTTP handler (a Vercel function; `vercel.json` rewrites `/mcp` to it)\n- `server.json`: MCP Registry metadata\n\nThe tools read RootFetch's public data files and nothing else:\n\n- `https://rootfetch.com/data/tlds.json`\n- `https://rootfetch.com/data/spikes.json`\n- `https://rootfetch.com/data/tld/<tld>.csv`\n\nResponses are cached in memory for 10 minutes. `ROOTFETCH_DATA_URL` overrides the base URL (default `https://rootfetch.com`).\n\n## Local MCP Package\n\nThe same server over stdio:\n\n- npm: `@khalidsaidi/ro",
       "resource_uri": "rootfetch://docs/mcp_server"
     },
     {
-      "id": "5400f0e69c6bab34fa8ed6dd0f97eb48c98f905c",
+      "id": "22d09bb2f147d802baf0f69d2acc88fa0b9c769b",
       "source_path": "docs/mcp_server.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "Hosted MCP Tools",
-      "text": "pare_link`\n\nTool payloads are returned as JSON text content.\n\n## Local MCP Package\n\nPublished local stdio bridge package:\n\n- npm: `@khalidsaidi/rootfetch-mcp`\n- command: `npx -y @khalidsaidi/rootfetch-mcp@latest rootfetch-mcp`\n- registry metadata: `docs/registry/server.json`\n\n## Python MCP Resources/Tools\n\nResources:\n\n- `rootfetch://signals/latest`\n- `rootfetch://growth_trends`\n- `rootfetch://daily_counts/{date}`\n- `rootfetch://approved_tlds/{date}`\n- `rootfetch://digest/{date}` and `rootfetch://digest/latest`\n- `rootfetch://docs/{doc_name}`\n\nTools:\n\n- `rootfetch_health`, `rootfetch_get_latest`, `rootfetch_get_tld_timeseries`\n- `rootfetch_top_movers`, `rootfetch_anomalies`\n- `rag_search`, `rag_get_chunk`\n\n## Local Run\n\nSTDIO:\n\n```bash\nrootfetch mcp serve --transport stdio\n```\n\nStreamable HTTP:\n\n```bash\nrootfetch mcp serve --transport streamable-http --port 8000\n```\n\nWhen using STDIO transport, logs must stay off stdout.",
+      "title": "Where the Code Lives",
+      "text": "utes. `ROOTFETCH_DATA_URL` overrides the base URL (default `https://rootfetch.com`).\n\n## Local MCP Package\n\nThe same server over stdio:\n\n- npm: `@khalidsaidi/rootfetch-mcp`\n- command: `npx -y @khalidsaidi/rootfetch-mcp`\n- Node.js: 20 or newer\n- registry name: `io.github.khalidsaidi/rootfetch`\n- registry metadata: `packages/rootfetch-mcp-local/server.json`\n\nClient configuration:\n\n```json\n{\n  \"mcpServers\": {\n    \"rootfetch\": { \"command\": \"npx\", \"args\": [\"-y\", \"@khalidsaidi/rootfetch-mcp\"] }\n  }\n}\n```\n\n## Python MCP Server (local only)\n\n`rootfetch mcp serve` (code in `rootfetch/mcp_server/`) serves files from a local checkout: signals, counts, digests and docs. Its tools and resources are different from the public server's and it is not deployed.\n\nResources:\n\n- `rootfetch://signals/latest`\n- `rootfetch://signals/top_movers/{date}`, `rootfetch://signals/anomalies/{date}`, `rootfetch://signals/sector_snapshot/{date}`\n- `rootfetch://growth_trends`\n- `rootfetch://daily_counts/{date}`\n- `rootfetch://approved_tlds/{date}`\n- `rootfetch://digest/{date}` and `rootfetch://digest/latest`\n- `rootfe",
+      "resource_uri": "rootfetch://docs/mcp_server"
+    },
+    {
+      "id": "9df80c917b208186586d0956b4e76a1d19524b2f",
+      "source_path": "docs/mcp_server.md",
+      "source_type": "doc",
+      "date_utc": null,
+      "title": "Python MCP Server (local only)",
+      "text": "/growth_trends`\n- `rootfetch://daily_counts/{date}`\n- `rootfetch://approved_tlds/{date}`\n- `rootfetch://digest/{date}` and `rootfetch://digest/latest`\n- `rootfetch://docs/{doc_name}`\n\nTools:\n\n- `rootfetch_health`, `rootfetch_get_latest`, `rootfetch_get_tld_timeseries`\n- `rootfetch_top_movers`, `rootfetch_anomalies`\n- `rag_search`, `rag_get_chunk`\n\nPrompts:\n\n- `rootfetch_daily_brief`, `rootfetch_investigate_tld`\n\nSTDIO (the default transport):\n\n```bash\nrootfetch mcp serve --transport stdio\n```\n\nStreamable HTTP:\n\n```bash\nrootfetch mcp serve --transport streamable-http --port 8000\n```\n\nWhen using STDIO transport, logs must stay off stdout.",
       "resource_uri": "rootfetch://docs/mcp_server"
     },
     {
@@ -424,30 +451,21 @@
       "resource_uri": "rootfetch://docs/ops_scoreboard"
     },
     {
-      "id": "4b03d34b49bf7e18811fb40b026862649760b635",
+      "id": "63e297d3f1473e4465dafc93c212b4f1fa44c10b",
       "source_path": "docs/public_endpoints.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "Public Endpoints",
-      "text": "# Public Endpoints\n\n## MCP (remote)\n- MCP endpoint: `https://rootfetch.com/mcp`\n- MCP metadata JSON: `https://rootfetch.com/mcp?format=json`\n- MCP health: `https://rootfetch.com/mcp/health`\n- MCP healthz: `https://rootfetch.com/mcp/healthz`\n- MCP readiness: `https://rootfetch.com/mcp/readyz`\n- MCP live usage page (public): `https://rootfetch.com/mcp/live`\n- MCP public stats API: `https://rootfetch.com/api/mcp/public-stats?days=7`\n- MCP public events API: `https://rootfetch.com/api/mcp/public-events?limit=30`\n- MCP usage dashboard: `https://rootfetch.com/admin/usage` (HTTP Basic Auth)\n- MCP agent events: `https://rootfetch.com/admin/agent-events` (HTTP Basic Auth)\n- MCP usage stats API: `https://rootfetch.com/api/mcp/stats?days=7` (HTTP Basic Auth)\n- MCP usage events API: `https://rootfetch.com/api/mcp/events?limit=50` (HTTP Basic Auth)\n- MCP docs: `https://rootfetch.com/docs/mcp`\n- MCP hosting compatibility page: `https://rootfetch.com/docs/hosting/mcp/`\n\n## Discovery + machine entrypoints\n- AIR: `https://rootfetch.com/air.json`\n- AIR (well-known): `https://rootfetch.com/.well-known/",
+      "text": "# Public Endpoints\n\nEverything here is public and needs no account or key.\n\n## MCP (remote)\n- MCP endpoint: `https://mcp.rootfetch.com/mcp` (streamable HTTP, `POST` only; `GET` answers `405`)\n- MCP setup page: `https://rootfetch.com/mcp.html`\n- MCP Registry entry: `https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khalidsaidi/rootfetch`\n\nSee [mcp_server.md](mcp_server.md) for the tools and the local package.\n\n## Data files\n- Profiles, one per TLD: `https://rootfetch.com/data/tlds.json`\n- Latest count, change and flags per TLD: `https://rootfetch.com/data/latest.json`\n- Every check for every TLD: `https://rootfetch.com/data/history.csv`\n- Unusual jumps: `https://rootfetch.com/data/spikes.json`\n- History of one TLD: `https://rootfetch.com/data/tld/<tld>.csv` (for example `https://rootfetch.com/data/tld/xyz.csv`)\n\n## Machine entrypoints\n- LLM index: `https://rootfetch.com/llms.txt`\n- Sitemap: `https://rootfetch.com/sitemap.xml`\n- Robots: `https://rootfetch.com/robots.txt`\n\n## Human pages\n- Trends: `https://rootfetch.com/`\n- All TLDs: `https://rootfetch.com/tlds.html`",
       "resource_uri": "rootfetch://docs/public_endpoints"
     },
     {
-      "id": "f5679c84e0386ddb11b5ecc48a6bcf6fa8ab3bae",
+      "id": "e52de10ff0701cdbd3cfb253fa85c80a596ca3c7",
       "source_path": "docs/public_endpoints.md",
       "source_type": "doc",
       "date_utc": null,
-      "title": "MCP (remote)",
-      "text": "fetch.com/docs/hosting/mcp/`\n\n## Discovery + machine entrypoints\n- AIR: `https://rootfetch.com/air.json`\n- AIR (well-known): `https://rootfetch.com/.well-known/air.json`\n- OpenAPI: `https://rootfetch.com/openapi.json`\n- OpenAPI (well-known): `https://rootfetch.com/.well-known/openapi.json`\n- AI Plugin: `https://rootfetch.com/ai-plugin.json`\n- AI Plugin (well-known): `https://rootfetch.com/.well-known/ai-plugin.json`\n- Agent discovery: `https://rootfetch.com/.well-known/agent.json`\n- Agent card alias: `https://rootfetch.com/.well-known/agent-card.json`\n- Glama connector: `https://rootfetch.com/.well-known/glama.json`\n\n## Artifact surfaces\n- Latest pointer: `https://rootfetch.com/rootfetch/artifacts/latest.json`\n- Replay index: `https://rootfetch.com/rootfetch/artifacts/replay/index.json`\n- Ops scoreboard: `https://rootfetch.com/rootfetch/ops_scoreboard_latest.json`\n- Ops scoreboard API: `https://rootfetch.com/api/ops/scoreboard`\n- Runs archive UI: `https://rootfetch.com/runs`\n- Compare UI: `https://rootfetch.com/compare`\n\n## Human docs\n- Methodology: `https://rootfetch.com/methodology",
-      "resource_uri": "rootfetch://docs/public_endpoints"
-    },
-    {
-      "id": "c36f04eb8adb2b35eeb5d5581da50120bb43081d",
-      "source_path": "docs/public_endpoints.md",
-      "source_type": "doc",
-      "date_utc": null,
-      "title": "Artifact surfaces",
-      "text": "`\n- Runs archive UI: `https://rootfetch.com/runs`\n- Compare UI: `https://rootfetch.com/compare`\n\n## Human docs\n- Methodology: `https://rootfetch.com/methodology`\n- Security: `https://rootfetch.com/security`\n- Integrations: `https://rootfetch.com/docs/integrations`\n- Ops scoreboard UI: `https://rootfetch.com/ops`",
+      "title": "Machine entrypoints",
+      "text": ".com/sitemap.xml`\n- Robots: `https://rootfetch.com/robots.txt`\n\n## Human pages\n- Trends: `https://rootfetch.com/`\n- All TLDs: `https://rootfetch.com/tlds.html`\n- One TLD: `https://rootfetch.com/tld/<tld>.html` (for example `https://rootfetch.com/tld/xyz.html`)\n- Unusual jumps: `https://rootfetch.com/spikes.html`\n- Data and method: `https://rootfetch.com/data.html`\n- About: `https://rootfetch.com/about.html`\n- Support: `https://rootfetch.com/support.html`\n- Privacy: `https://rootfetch.com/privacy.html`\n- Terms: `https://rootfetch.com/terms.html`\n\n## Retired\nThese no longer exist and answer `404`: the MCP health, readiness, stats and events URLs under `rootfetch.com/mcp/` and `rootfetch.com/api/mcp/`, the admin dashboards, the AIR, OpenAPI, AI plugin, agent card and Glama files, the artifact files under `rootfetch.com/rootfetch/`, and the ops scoreboard API.\n\nOld page addresses such as `/methodology`, `/runs`, `/compare`, `/security`, `/ops`, `/docs/mcp`, `/docs/integrations` and `/mcp/live` now only forward to one of the pages above.",
       "resource_uri": "rootfetch://docs/public_endpoints"
     },
     {
@@ -487,12 +505,12 @@
       "resource_uri": "rootfetch://docs/quarterly_drill_cadence"
     },
     {
-      "id": "16dea13ec720a7722287c61f933e6cab2df5a2ae",
+      "id": "60986a2eb15db84caaf3300ee6b105e80ef40ad3",
       "source_path": "docs/rag.md",
       "source_type": "doc",
       "date_utc": null,
       "title": "RootFetch RAG",
-      "text": "# RootFetch RAG\n\nRootFetch supports two RAG forms:\n\n1. Local SQLite FTS index under `.ai/rag/` (developer tooling)\n2. Committed static chunks under `data/rag/` (hosted MCP runtime)\n\n## Indexed Sources\n\n- `README.md`\n- `docs/*.md`\n- `data/digests/*.md` (capped)\n\n## Chunking\n\nStatic build defaults:\n\n- chunk size: 1100 chars\n- overlap: 160 chars\n- digest cap: last 60\n- hard chunk cap: 2000\n\nIf chunk cap is exceeded, oldest digest chunks are dropped first.\n\n## Static Build Command\n\n```bash\nrootfetch rag build-static\n```\n\nOutputs:\n\n- `data/rag/rag_chunks.json`\n- `data/rag/rag_meta.json`\n\nThese files are committed and served to the hosted MCP runtime.\n\n## Local SQLite Build (optional)\n\n```bash\nrootfetch rag build\nrootfetch rag search \"count_ns_sld\"\n```\n\nSQLite index path:\n\n- `.ai/rag/rootfetch_rag.sqlite` (gitignored)\n\n## MCP Integration\n\nHosted `rag_search` and `rag_get_chunk` read static `rag_chunks.json`.\nSearch uses lexical scoring (token overlap + phrase boost) for fast, cheap retrieval.",
+      "text": "# RootFetch RAG\n\nRootFetch supports two RAG forms:\n\n1. Local SQLite FTS index under `.ai/rag/` (developer tooling)\n2. Committed static chunks under `data/rag/`\n\n## Indexed Sources\n\n- `README.md`\n- `docs/*.md`\n- `data/digests/*.md` (capped)\n\n## Chunking\n\nStatic build defaults:\n\n- chunk size: 1100 chars\n- overlap: 160 chars\n- digest cap: last 60\n- hard chunk cap: 2000\n\nIf chunk cap is exceeded, oldest digest chunks are dropped first.\n\n## Static Build Command\n\n```bash\nrootfetch rag build-static\n```\n\nOutputs:\n\n- `data/rag/rag_chunks.json`\n- `data/rag/rag_meta.json`\n\nThese files are committed. The hosted MCP server at `https://mcp.rootfetch.com/mcp` does not read them and has no RAG tools.\n\n## Local SQLite Build (optional)\n\n```bash\nrootfetch rag build\nrootfetch rag search \"count_ns_sld\"\n```\n\nSQLite index path:\n\n- `.ai/rag/rootfetch_rag.sqlite` (gitignored)\n\n## MCP Integration\n\n`rag_search` and `rag_get_chunk` exist only in the local Python MCP server (`rootfetch mcp serve`).\nThey query the local SQLite FTS index, which is built at startup if it is missing.",
       "resource_uri": "rootfetch://docs/rag"
     },
     {
