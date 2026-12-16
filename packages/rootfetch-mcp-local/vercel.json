@@ -1,7 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "env -u npm_config_cache_dir -u NPM_CONFIG_CACHE_DIR npm ci",
-  "buildCommand": "env -u npm_config_cache_dir -u NPM_CONFIG_CACHE_DIR npm run build",
+  "build": { "env": { "npm_config_cache_dir": "" } },
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
   "outputDirectory": "public",
   "rewrites": [{ "source": "/mcp", "destination": "/api/mcp" }],
   "redirects": [{ "source": "/", "destination": "https://rootfetch.com/mcp.html", "permanent": false }],
