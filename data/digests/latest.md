@@ -1,26 +1,26 @@
-# RootFetch Daily Digest — 2026-12-20
+# RootFetch Daily Digest — 2026-12-21
 
-- Run ID: eb52e567-f972-440f-8f3a-8ebdf62d37f7
+- Run ID: 6b124f25-75b3-4974-b72e-5db80a2a0e93
 - Mode: hybrid
 - Approved TLDs observed: 1023
-- Observed today: 69 (core=3, rolling=66)
-- Snapshot rows today: 69
+- Observed today: 76 (core=3, rolling=73)
+- Snapshot rows today: 76
 
 ## Cross-sectional highlights
-- Total delegated counted today: 18,373,327
-- Distribution (p50 / p90 / p99 / max): 588 / 106,055 / 5,303,659 / 12,096,750
-- Concentration (Top1 / Top10 share): 65.84% / 98.72% (HHI=0.4617)
-- New approvals vs 2026-12-19: +0 / -0
+- Total delegated counted today: 21,104,688
+- Distribution (p50 / p90 / p99 / max): 693 / 160,053 / 5,864,725 / 12,093,793
+- Concentration (Top1 / Top10 share): 57.30% / 98.34% (HHI=0.3740)
+- New approvals vs 2026-12-20: +0 / -0
 - Added approvals (first 10): none
 
 ## Daily Insights
-- [market/info] Top 10 TLDs hold 98.72% of delegations; median TLD has 588 names; 32 TLDs have <100.
-- [movers/positive] Core movers: .app 0, .dev 0, .xyz -14,823 (day-over-day).
+- [market/info] Top 10 TLDs hold 98.34% of delegations; median TLD has 693 names; 31 TLDs have <100.
+- [movers/positive] Core movers: .app +9,525, .dev +2,374, .xyz -2,957 (day-over-day).
 - [approvals/info] New approvals today: +0.
-- [coverage/neutral] Observed today: 69 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 69. Missing ever: 1.
+- [coverage/neutral] Observed today: 76 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 76. Missing ever: 1.
 
 ## Security Status
-- Safe aggregates checks date: 2026-12-20
+- Safe aggregates checks date: 2026-12-21
 - no_raw_zones_tracked: True
 - no_ai_dir_tracked: True
 - no_env_tracked: True
@@ -30,65 +30,66 @@
 ## Top TLDs by Count (Today)
 | tld | count | share_pct | sector | cadence |
 | --- | --- | --- | --- | --- |
-| xyz | 12096750 | 65.83864751332189 | other | core |
-| store | 2106911 | 11.467226376583838 | commerce | rolling |
-| app | 2016271 | 10.973902549059297 | ai_tech | core |
-| dev | 869743 | 4.733726232597939 | ai_tech | core |
-| digital | 404236 | 2.2001241255870534 | ai_tech | rolling |
-| link | 243884 | 1.3273807187995947 | other | rolling |
-| bet | 202043 | 1.0996538623625434 | other | rolling |
-| onl | 82058 | 0.44661481287520766 | other | rolling |
-| beauty | 78912 | 0.42949216546355484 | other | rolling |
-| lifestyle | 37649 | 0.20491117368128267 | other | rolling |
+| xyz | 12093793 | 57.30382273360307 | other | core |
+| online | 3788369 | 17.95036723594303 | other | rolling |
+| app | 2025796 | 9.598796248492278 | ai_tech | core |
+| click | 910980 | 4.3164817219757055 | other | rolling |
+| dev | 872117 | 4.132337800966306 | ai_tech | core |
+| blog | 384357 | 1.8211925236705704 | media_social | rolling |
+| studio | 222704 | 1.0552347421577613 | other | rolling |
+| help | 182902 | 0.8666415727159766 | other | rolling |
+| homes | 137204 | 0.650111482339848 | other | rolling |
+| motorcycles | 136464 | 0.6466051523718332 | other | rolling |
 
 ## Core Daily Movers (Absolute)
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| app | 2016271 | 0.0 | 0.0 | ok |
-| dev | 869743 | 0.0 | 0.0 | ok |
-| xyz | 12096750 | -14823.0 | -0.0012238707556813636 | ok |
+| app | 2025796 | 9525.0 | 0.004724067350073477 | ok |
+| dev | 872117 | 2374.0 | 0.002729541945149314 | ok |
+| xyz | 12093793 | -2957.0 | -0.0002444458222249778 | ok |
 
 ## Core Daily Movers (Percentage)
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| app | 2016271 | 0.0 | 0.0 | ok |
-| dev | 869743 | 0.0 | 0.0 | ok |
-| xyz | 12096750 | -14823.0 | -0.0012238707556813636 | ok |
+| app | 2025796 | 9525.0 | 0.004724067350073477 | ok |
+| dev | 872117 | 2374.0 | 0.002729541945149314 | ok |
+| xyz | 12093793 | -2957.0 | -0.0002444458222249778 | ok |
 
 ## Core Daily Decliners
 | tld | count | delta_abs | delta_pct | data_quality |
 | --- | --- | --- | --- | --- |
-| xyz | 12096750 | -14823.0 | -0.0012238707556813636 | ok |
-| app | 2016271 | 0.0 | 0.0 | ok |
-| dev | 869743 | 0.0 | 0.0 | ok |
+| xyz | 12093793 | -2957.0 | -0.0002444458222249778 | ok |
+| dev | 872117 | 2374.0 | 0.002729541945149314 | ok |
+| app | 2025796 | 9525.0 | 0.004724067350073477 | ok |
 
 ## Rolling Updates (Since Last Seen)
 | tld | count | prev_date_utc | days_since_prev | delta_abs | delta_pct |
 | --- | --- | --- | --- | --- | --- |
-| store | 2106911 | 2026-12-06 | 14 | 22893.0 | 0.01098502987978031 |
-| lifestyle | 37649 | 2026-12-06 | 14 | 15284.0 | 0.6833892242342947 |
-| link | 243884 | 2026-12-06 | 14 | 4144.0 | 0.01728539250855093 |
-| bet | 202043 | 2026-12-06 | 14 | 3309.0 | 0.01665039701309288 |
-| beauty | 78912 | 2026-12-06 | 14 | 2286.0 | 0.02983321587972751 |
-| onl | 82058 | 2026-12-06 | 14 | 1266.0 | 0.015669868303792453 |
-| loan | 16241 | 2026-12-06 | 14 | -411.0 | -0.0246817199135239 |
-| digital | 404236 | 2026-12-06 | 14 | -291.0 | -0.000719358658383742 |
-| cafe | 25904 | 2026-12-06 | 14 | 162.0 | 0.006293217310232305 |
-| mobile | 6544 | 2026-12-06 | 14 | 158.0 | 0.02474162229877858 |
+| motorcycles | 136464 | 2026-12-07 | 14 | 108889.0 | 3.94883046237534 |
+| online | 3788369 | 2026-12-07 | 14 | 54366.0 | 0.014559709780629529 |
+| click | 910980 | 2026-12-07 | 14 | 10010.0 | 0.011110247843990366 |
+| blog | 384357 | 2026-12-07 | 14 | 3473.0 | 0.009118261727980172 |
+| surf | 97090 | 2026-12-07 | 14 | 3278.0 | 0.03494222487528248 |
+| homes | 137204 | 2026-12-07 | 14 | 3053.0 | 0.022757936951644044 |
+| studio | 222704 | 2026-12-07 | 14 | 2760.0 | 0.01254864874695377 |
+| help | 182902 | 2026-12-07 | 14 | -931.0 | -0.005064379083189634 |
+| fly | 3527 | 2026-12-07 | 14 | 710.0 | 0.25204117855875047 |
+| llc | 60173 | 2026-12-07 | 14 | 458.0 | 0.007669764715733066 |
 
 ## Notable Anomalies
 | tld | reason | delta_pct | z | robust_z | data_quality |
 | --- | --- | --- | --- | --- | --- |
-| app | robust_z | 0.0 | -2.4348135499994297 | -5.4321059185680145 | ok |
-| dev | robust_z | 0.0 | -1.405101116564395 | -4.195423738367436 | ok |
-| lifestyle | suspicious_jump | 0.6833892242342947 |  |  | suspicious |
+| app | robust_z | 0.004724067350073477 | 2.4571744918730016 | 5.910513635014482 | ok |
+| jewelry | robust_z | -0.003589177250138045 | 0.13855183806680627 | -5.630464002829833 | ok |
+| motorcycles | suspicious_jump | 3.94883046237534 | 19.206552243534396 | 93.03472905910792 | suspicious |
 
 ## Sector Snapshot
 | sector | sector_count | sector_delta_abs | sector_delta_pct | member_tlds_count |
 | --- | --- | --- | --- | --- |
-| ai_tech | 3290250 | 404236.0 | 0.14006723460107956 | 3 |
-| commerce | 2106911 | 2087241.0 | 106.1129130655821 | 1 |
-| other | 12976166 | -5671514.0 | -0.3041404614407798 | 65 |
+| ai_tech | 2897913 | -392337.0 | -0.11924230681559152 | 2 |
+| finance | 5247 | -17589.0 | -0.7702312138728323 | 1 |
+| media_social | 384357 | -262047.0 | -0.4053919839604953 | 1 |
+| other | 17817171 | 4841005.0 | 0.373068978926441 | 72 |
 
 ## Data Quality Notes
 - Failed TLD jobs: 0
