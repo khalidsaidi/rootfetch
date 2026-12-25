@@ -1,102 +1,102 @@
 {
-  "date_utc": "2026-12-24",
-  "run_id": "aaec0fd1-a725-4a27-a72c-249fb715ecf5",
+  "date_utc": "2026-12-25",
+  "run_id": "2f321ece-5fad-4b76-b6fb-8bd0c7c862f2",
   "approved_tlds_count": 1023,
-  "counted_today_count": 71,
+  "counted_today_count": 82,
   "counted_today_core_count": 3,
-  "counted_today_rolling_count": 68,
-  "snapshot_rows_today": 71,
-  "processed_tlds_count_today": 71,
-  "coverage_pct_today": 0.06940371456500488,
+  "counted_today_rolling_count": 79,
+  "snapshot_rows_today": 82,
+  "processed_tlds_count_today": 82,
+  "coverage_pct_today": 0.0801564027370479,
   "note_if_partial": "Snapshot rows are incomplete. See /approved for full list.",
-  "total_delegated_counted_today": 17030952,
-  "total_delegated_domains_today": 17030952,
+  "total_delegated_counted_today": 25327742,
+  "total_delegated_domains_today": 25327742,
   "top_tlds": [
     {
       "tld": "xyz",
-      "count": 12453092,
-      "share_pct": 73.12035169848403,
+      "count": 12584156,
+      "share_pct": 49.685266061222514,
       "sector": "other",
       "cadence": "core",
+      "status": "ok",
+      "is_estimate": false
+    },
+    {
+      "tld": "top",
+      "count": 6298735,
+      "share_pct": 24.868916463220447,
+      "sector": "other",
+      "cadence": "rolling",
       "status": "ok",
       "is_estimate": false
     },
     {
       "tld": "app",
-      "count": 2041759,
-      "share_pct": 11.988519490865807,
+      "count": 2046609,
+      "share_pct": 8.080503188953836,
       "sector": "ai_tech",
       "cadence": "core",
+      "status": "ok",
+      "is_estimate": false
+    },
+    {
+      "tld": "pro",
+      "count": 1153316,
+      "share_pct": 4.55356817832399,
+      "sector": "other",
+      "cadence": "rolling",
       "status": "ok",
       "is_estimate": false
     },
     {
       "tld": "dev",
-      "count": 876411,
-      "share_pct": 5.145989490194089,
+      "count": 877719,
+      "share_pct": 3.465445123374993,
       "sector": "ai_tech",
       "cadence": "core",
       "status": "ok",
       "is_estimate": false
     },
     {
-      "tld": "club",
-      "count": 563835,
-      "share_pct": 3.310648752929372,
+      "tld": "tech",
+      "count": 651436,
+      "share_pct": 2.5720255678536206,
+      "sector": "ai_tech",
+      "cadence": "rolling",
+      "status": "ok",
+      "is_estimate": false
+    },
+    {
+      "tld": "fun",
+      "count": 453330,
+      "share_pct": 1.7898555662798525,
       "sector": "other",
       "cadence": "rolling",
       "status": "ok",
       "is_estimate": false
     },
     {
-      "tld": "buzz",
-      "count": 289872,
-      "share_pct": 1.7020305147944752,
+      "tld": "lat",
+      "count": 268500,
+      "share_pct": 1.0601023968105803,
       "sector": "other",
       "cadence": "rolling",
       "status": "ok",
       "is_estimate": false
     },
     {
-      "tld": "pics",
-      "count": 122361,
-      "share_pct": 0.7184624793728501,
+      "tld": "boats",
+      "count": 268171,
+      "share_pct": 1.0588034259035013,
       "sector": "other",
       "cadence": "rolling",
       "status": "ok",
       "is_estimate": false
     },
     {
-      "tld": "cat",
-      "count": 119267,
-      "share_pct": 0.7002955559971046,
-      "sector": "other",
-      "cadence": "rolling",
-      "status": "ok",
-      "is_estimate": false
-    },
-    {
-      "tld": "design",
-      "count": 116755,
-      "share_pct": 0.6855459401212569,
-      "sector": "other",
-      "cadence": "rolling",
-      "status": "ok",
-      "is_estimate": false
-    },
-    {
-      "tld": "news",
-      "count": 76937,
-      "share_pct": 0.45174808783443227,
-      "sector": "media_social",
-      "cadence": "rolling",
-      "status": "ok",
-      "is_estimate": false
-    },
-    {
-      "tld": "africa",
-      "count": 63780,
-      "share_pct": 0.3744946260197316,
+      "tld": "company",
+      "count": 109153,
+      "share_pct": 0.43096222316225424,
       "sector": "other",
       "cadence": "rolling",
       "status": "ok",
@@ -104,40 +104,36 @@
     }
   ],
   "distribution": {
-    "p50": 1193,
-    "p90": 116755,
-    "p99": 5165159,
-    "max": 12453092,
+    "p50": 1558,
+    "p90": 252269,
+    "p99": 7492965,
+    "max": 12584156,
     "min": 1,
-    "tiny_tlds_lt_100": 29,
-    "small_tlds_lt_1000": 35,
-    "tiny_lt_100": 29,
-    "small_lt_1000": 35
+    "tiny_tlds_lt_100": 30,
+    "small_tlds_lt_1000": 39,
+    "tiny_lt_100": 30,
+    "small_lt_1000": 39
   },
   "concentration": {
-    "top1_share_pct": 73.12035169848403,
-    "top3_share_pct": 90.25486067954394,
-    "top10_share_pct": 98.19808663661316,
-    "hhi": 0.5532692072357578
+    "top1_share_pct": 49.685266061222514,
+    "top3_share_pct": 82.63468571339679,
+    "top10_share_pct": 97.56544819510557,
+    "hhi": 0.3197812981705071
   },
   "approvals_diff": {
-    "prev_date_utc": "2026-12-23",
+    "prev_date_utc": "2026-12-24",
     "added_count": 0,
     "removed_count": 0,
     "added_preview": [],
     "added_first_10": []
   },
   "pulse": {
-    "total_delegated_today": 17030952,
-    "delta_abs_today": -625482,
-    "delta_pct_today": -0.03542516002948274,
-    "rolling_7d_delta_abs": 596759,
-    "rolling_7d_delta_pct": 0.03631203552252307,
+    "total_delegated_today": 25327742,
+    "delta_abs_today": 8296790,
+    "delta_pct_today": 0.48715949642744577,
+    "rolling_7d_delta_abs": 9415308,
+    "rolling_7d_delta_pct": 0.5916950228984453,
     "series_30d": [
-      {
-        "date_utc": "2026-11-24",
-        "total_delegated_count": 21868788
-      },
       {
         "date_utc": "2026-11-25",
         "total_delegated_count": 15950606
@@ -253,19 +249,23 @@
       {
         "date_utc": "2026-12-24",
         "total_delegated_count": 17030952
+      },
+      {
+        "date_utc": "2026-12-25",
+        "total_delegated_count": 25327742
       }
     ]
   },
   "dvi": {
-    "score": 8.9,
-    "level": "stable",
-    "dispersion_component": 9.17,
-    "anomaly_component": 0.49,
-    "top10_shift_component": 14.04,
+    "score": 31.2,
+    "level": "elevated",
+    "dispersion_component": 10.82,
+    "anomaly_component": 0.98,
+    "top10_shift_component": 85.3,
     "inputs": {
-      "dispersion_raw": 0.27508,
-      "concentration_shift_raw": 0.03844,
-      "anomaly_prop_raw": 0.000978,
+      "dispersion_raw": 0.324604,
+      "concentration_shift_raw": 0.233488,
+      "anomaly_prop_raw": 0.001955,
       "approved_tlds_count": 1023
     },
     "model_version": "rootfetch_model_v1",
@@ -273,627 +273,683 @@
   },
   "anomaly_spotlight": [
     {
-      "tld": "dev",
-      "count": 876411,
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "z_score": 1.7387026111757968,
-      "robust_z": 4.446879263597158,
-      "anomaly_score": 4.446879263597158,
-      "volatility": 0.0011347465247638785,
-      "sector": "ai_tech",
-      "cadence": "core",
-      "label": "z-score spike",
-      "intensity": "high"
+      "tld": "boats",
+      "count": 268171,
+      "delta_abs": 134539.0,
+      "delta_pct": 1.0067872964559388,
+      "z_score": null,
+      "robust_z": null,
+      "anomaly_score": 0.0,
+      "volatility": null,
+      "sector": "other",
+      "cadence": "rolling",
+      "label": "data quality jump",
+      "intensity": "medium"
     }
   ],
   "market_map": [
     {
       "tld": "xyz",
-      "count": 12453092,
-      "share_pct": 73.12035169848403,
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "delta_7d_abs": 316887.0,
-      "delta_30d_abs": 1467328.0,
-      "delta_7d_pct": 0.026110880625368475,
-      "delta_30d_pct": 0.1335663136400891,
+      "count": 12584156,
+      "share_pct": 49.685266061222514,
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "delta_7d_abs": 472583.0,
+      "delta_30d_abs": 1676570.0,
+      "delta_7d_pct": 0.039019126582484374,
+      "delta_30d_pct": 0.15370678718462547,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "core"
+    },
+    {
+      "tld": "top",
+      "count": 6298735,
+      "share_pct": 24.868916463220447,
+      "delta_abs": -44348.0,
+      "delta_pct": -0.0069915528458322235,
+      "delta_7d_abs": -44348.0,
+      "delta_30d_abs": -18525.0,
+      "delta_7d_pct": -0.0069915528458322235,
+      "delta_30d_pct": -0.002932442229700851,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
     },
     {
       "tld": "app",
-      "count": 2041759,
-      "share_pct": 11.988519490865807,
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "delta_7d_abs": 34842.0,
-      "delta_30d_abs": 136184.0,
-      "delta_7d_pct": 0.0173609571297667,
-      "delta_30d_pct": 0.07146609291158837,
+      "count": 2046609,
+      "share_pct": 8.080503188953836,
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "delta_7d_abs": 35482.0,
+      "delta_30d_abs": 135066.0,
+      "delta_7d_pct": 0.017642844037199044,
+      "delta_30d_pct": 0.07065810185802779,
       "anomaly_score": 0.0,
       "sector": "ai_tech",
       "cadence": "core"
+    },
+    {
+      "tld": "pro",
+      "count": 1153316,
+      "share_pct": 4.55356817832399,
+      "delta_abs": -2538.0,
+      "delta_pct": -0.0021957790516795375,
+      "delta_7d_abs": -2538.0,
+      "delta_30d_abs": -21970.0,
+      "delta_7d_pct": -0.0021957790516795375,
+      "delta_30d_pct": -0.018693322306230144,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
     },
     {
       "tld": "dev",
-      "count": 876411,
-      "share_pct": 5.145989490194089,
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "delta_7d_abs": 9202.0,
-      "delta_30d_abs": 37150.0,
-      "delta_7d_pct": 0.010611052237695873,
-      "delta_30d_pct": 0.044265133254136675,
-      "anomaly_score": 4.446879263597158,
+      "count": 877719,
+      "share_pct": 3.465445123374993,
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "delta_7d_abs": 10510.0,
+      "delta_30d_abs": 37234.0,
+      "delta_7d_pct": 0.012119339167374878,
+      "delta_30d_pct": 0.044300612146558234,
+      "anomaly_score": 0.0,
       "sector": "ai_tech",
       "cadence": "core"
     },
     {
-      "tld": "club",
-      "count": 563835,
-      "share_pct": 3.310648752929372,
-      "delta_abs": 2655.0,
-      "delta_pct": 0.0047311023201111945,
-      "delta_7d_abs": 2655.0,
-      "delta_30d_abs": 10327.0,
-      "delta_7d_pct": 0.0047311023201111945,
-      "delta_30d_pct": 0.01865736357920753,
+      "tld": "tech",
+      "count": 651436,
+      "share_pct": 2.5720255678536206,
+      "delta_abs": 11600.0,
+      "delta_pct": 0.01812964572171619,
+      "delta_7d_abs": 11600.0,
+      "delta_30d_abs": 33343.0,
+      "delta_7d_pct": 0.01812964572171619,
+      "delta_30d_pct": 0.053944956503309376,
+      "anomaly_score": 0.0,
+      "sector": "ai_tech",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "fun",
+      "count": 453330,
+      "share_pct": 1.7898555662798525,
+      "delta_abs": 12031.0,
+      "delta_pct": 0.027262694907534347,
+      "delta_7d_abs": 12031.0,
+      "delta_30d_abs": 40531.0,
+      "delta_7d_pct": 0.027262694907534347,
+      "delta_30d_pct": 0.09818579986870123,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "buzz",
-      "count": 289872,
-      "share_pct": 1.7020305147944752,
-      "delta_abs": 2408.0,
-      "delta_pct": 0.00837670108257034,
-      "delta_7d_abs": 2408.0,
-      "delta_30d_abs": 9456.0,
-      "delta_7d_pct": 0.00837670108257034,
-      "delta_30d_pct": 0.03372132831222184,
+      "tld": "lat",
+      "count": 268500,
+      "share_pct": 1.0601023968105803,
+      "delta_abs": 6774.0,
+      "delta_pct": 0.025882029297815273,
+      "delta_7d_abs": 6774.0,
+      "delta_30d_abs": 14313.0,
+      "delta_7d_pct": 0.025882029297815273,
+      "delta_30d_pct": 0.05630893790791819,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "pics",
-      "count": 122361,
-      "share_pct": 0.7184624793728501,
-      "delta_abs": 1251.0,
-      "delta_pct": 0.010329452563784989,
-      "delta_7d_abs": 1251.0,
-      "delta_30d_abs": 5132.0,
-      "delta_7d_pct": 0.010329452563784989,
-      "delta_30d_pct": 0.04377756357215365,
+      "tld": "boats",
+      "count": 268171,
+      "share_pct": 1.0588034259035013,
+      "delta_abs": 134539.0,
+      "delta_pct": 1.0067872964559388,
+      "delta_7d_abs": 134539.0,
+      "delta_30d_abs": 237467.0,
+      "delta_7d_pct": 1.0067872964559388,
+      "delta_30d_pct": 7.734073736321,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "cat",
-      "count": 119267,
-      "share_pct": 0.7002955559971046,
-      "delta_abs": 575.0,
-      "delta_pct": 0.004844471404980959,
-      "delta_7d_abs": 575.0,
-      "delta_30d_abs": 989.0,
-      "delta_7d_pct": 0.004844471404980959,
-      "delta_30d_pct": 0.008361656436530885,
+      "tld": "company",
+      "count": 109153,
+      "share_pct": 0.43096222316225424,
+      "delta_abs": 1105.0,
+      "delta_pct": 0.010226936176514143,
+      "delta_7d_abs": 1105.0,
+      "delta_30d_abs": 2778.0,
+      "delta_7d_pct": 0.010226936176514143,
+      "delta_30d_pct": 0.026115158636897767,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "design",
-      "count": 116755,
-      "share_pct": 0.6855459401212569,
-      "delta_abs": 129.0,
-      "delta_pct": 0.001106099840515837,
-      "delta_7d_abs": 129.0,
-      "delta_30d_abs": 994.0,
-      "delta_7d_pct": 0.001106099840515837,
-      "delta_30d_pct": 0.008586656991560197,
+      "tld": "fit",
+      "count": 100995,
+      "share_pct": 0.3987524825545048,
+      "delta_abs": 1629.0,
+      "delta_pct": 0.016393937564156753,
+      "delta_7d_abs": 1629.0,
+      "delta_30d_abs": 5029.0,
+      "delta_7d_pct": 0.016393937564156753,
+      "delta_30d_pct": 0.05240397640831128,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "news",
-      "count": 76937,
-      "share_pct": 0.45174808783443227,
-      "delta_abs": 327.0,
-      "delta_pct": 0.0042683722751599,
-      "delta_7d_abs": 327.0,
-      "delta_30d_abs": 85.0,
-      "delta_7d_pct": 0.0042683722751599,
-      "delta_30d_pct": 0.0011060219642950086,
-      "anomaly_score": 0.0,
-      "sector": "media_social",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "africa",
-      "count": 63780,
-      "share_pct": 0.3744946260197316,
-      "delta_abs": 334.0,
-      "delta_pct": 0.005264319263625761,
-      "delta_7d_abs": 334.0,
-      "delta_30d_abs": 1182.0,
-      "delta_7d_pct": 0.005264319263625761,
-      "delta_30d_pct": 0.018882392408703152,
+      "tld": "tokyo",
+      "count": 73074,
+      "share_pct": 0.2885136780057219,
+      "delta_abs": 56.0,
+      "delta_pct": 0.0007669341806129995,
+      "delta_7d_abs": 56.0,
+      "delta_30d_abs": -1243.0,
+      "delta_7d_pct": 0.0007669341806129995,
+      "delta_30d_pct": -0.016725648236608045,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "works",
-      "count": 41397,
-      "share_pct": 0.24306920717056804,
-      "delta_abs": 652.0,
-      "delta_pct": 0.01600196343109584,
-      "delta_7d_abs": 652.0,
-      "delta_30d_abs": 1320.0,
-      "delta_7d_pct": 0.01600196343109584,
-      "delta_30d_pct": 0.032936597050677446,
+      "tld": "bar",
+      "count": 61513,
+      "share_pct": 0.24286807722536025,
+      "delta_abs": 747.0,
+      "delta_pct": 0.012293058618306289,
+      "delta_7d_abs": 747.0,
+      "delta_30d_abs": 4022.0,
+      "delta_7d_pct": 0.012293058618306289,
+      "delta_30d_pct": 0.06995877615626794,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "energy",
-      "count": 29835,
-      "share_pct": 0.17518104683754615,
-      "delta_abs": 161.0,
-      "delta_pct": 0.005425625126373256,
-      "delta_7d_abs": 161.0,
-      "delta_30d_abs": 601.0,
-      "delta_7d_pct": 0.005425625126373256,
-      "delta_30d_pct": 0.020558254087706097,
+      "tld": "center",
+      "count": 47925,
+      "share_pct": 0.1892193942910505,
+      "delta_abs": -222.0,
+      "delta_pct": -0.004610879182503583,
+      "delta_7d_abs": -222.0,
+      "delta_30d_abs": -192.0,
+      "delta_7d_pct": -0.004610879182503583,
+      "delta_30d_pct": -0.003990273707837147,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "video",
-      "count": 27921,
-      "share_pct": 0.1639426850595316,
-      "delta_abs": 304.0,
-      "delta_pct": 0.011007712640764746,
-      "delta_7d_abs": 304.0,
-      "delta_30d_abs": 1126.0,
-      "delta_7d_pct": 0.011007712640764746,
-      "delta_30d_pct": 0.04202276544131368,
-      "anomaly_score": 0.0,
-      "sector": "media_social",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "bayern",
-      "count": 27535,
-      "share_pct": 0.16167622338434162,
-      "delta_abs": 17.0,
-      "delta_pct": 0.0006177774547568864,
-      "delta_7d_abs": 17.0,
-      "delta_30d_abs": -232.0,
-      "delta_7d_pct": 0.0006177774547568864,
-      "delta_30d_pct": -0.008355241833831527,
+      "tld": "church",
+      "count": 34556,
+      "share_pct": 0.13643537588151364,
+      "delta_abs": 82.0,
+      "delta_pct": 0.0023786041654580265,
+      "delta_7d_abs": 82.0,
+      "delta_30d_abs": 243.0,
+      "delta_7d_pct": 0.0023786041654580265,
+      "delta_30d_pct": 0.007081864016553493,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "cash",
-      "count": 22148,
-      "share_pct": 0.13004557819198834,
-      "delta_abs": 182.0,
-      "delta_pct": 0.0082855321861058,
-      "delta_7d_abs": 182.0,
-      "delta_30d_abs": 566.0,
-      "delta_7d_pct": 0.0082855321861058,
-      "delta_30d_pct": 0.02622555833565008,
+      "tld": "photography",
+      "count": 32857,
+      "share_pct": 0.12972731639480536,
+      "delta_abs": -83.0,
+      "delta_pct": -0.0025197328476017,
+      "delta_7d_abs": -83.0,
+      "delta_30d_abs": -137.0,
+      "delta_7d_pct": -0.0025197328476017,
+      "delta_30d_pct": -0.004152270109716918,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "show",
-      "count": 20797,
-      "share_pct": 0.12211296232882342,
-      "delta_abs": 171.0,
-      "delta_pct": 0.00829050712692718,
-      "delta_7d_abs": 171.0,
-      "delta_30d_abs": 736.0,
-      "delta_7d_pct": 0.00829050712692718,
-      "delta_30d_pct": 0.03668810129106226,
+      "tld": "yoga",
+      "count": 27592,
+      "share_pct": 0.10893983364170401,
+      "delta_abs": 43.0,
+      "delta_pct": 0.0015608552034556608,
+      "delta_7d_abs": 43.0,
+      "delta_30d_abs": 155.0,
+      "delta_7d_pct": 0.0015608552034556608,
+      "delta_30d_pct": 0.005649305682108102,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "gay",
-      "count": 19805,
-      "share_pct": 0.11628827325683262,
-      "delta_abs": 187.0,
-      "delta_pct": 0.009532062391681109,
-      "delta_7d_abs": 187.0,
-      "delta_30d_abs": 102.0,
-      "delta_7d_pct": 0.009532062391681109,
-      "delta_30d_pct": 0.005176876617773943,
+      "tld": "school",
+      "count": 25638,
+      "share_pct": 0.10122497299601362,
+      "delta_abs": 154.0,
+      "delta_pct": 0.006043007377177837,
+      "delta_7d_abs": 154.0,
+      "delta_30d_abs": 465.0,
+      "delta_7d_pct": 0.006043007377177837,
+      "delta_30d_pct": 0.018472172565844356,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "aero",
-      "count": 14033,
-      "share_pct": 0.08239703805166029,
-      "delta_abs": 39.0,
-      "delta_pct": 0.0027869086751464915,
-      "delta_7d_abs": 39.0,
-      "delta_30d_abs": 106.0,
-      "delta_7d_pct": 0.0027869086751464915,
-      "delta_30d_pct": 0.007611115100165147,
+      "tld": "ventures",
+      "count": 24123,
+      "share_pct": 0.09524338963970812,
+      "delta_abs": -57.0,
+      "delta_pct": -0.0023573200992555833,
+      "delta_7d_abs": -57.0,
+      "delta_30d_abs": 129.0,
+      "delta_7d_pct": -0.0023573200992555833,
+      "delta_30d_pct": 0.005376344086021506,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "tours",
-      "count": 13431,
-      "share_pct": 0.0788622973043433,
-      "delta_abs": -20.0,
-      "delta_pct": -0.001486878299011226,
-      "delta_7d_abs": -20.0,
-      "delta_30d_abs": 107.0,
-      "delta_7d_pct": -0.001486878299011226,
-      "delta_30d_pct": 0.008030621435004503,
+      "tld": "gallery",
+      "count": 17966,
+      "share_pct": 0.07093407695008896,
+      "delta_abs": 68.0,
+      "delta_pct": 0.0037993071851603532,
+      "delta_7d_abs": 68.0,
+      "delta_30d_abs": 124.0,
+      "delta_7d_pct": 0.0037993071851603532,
+      "delta_30d_pct": 0.006949893509696222,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "vet",
-      "count": 12058,
-      "share_pct": 0.0708005048690173,
-      "delta_abs": 84.0,
-      "delta_pct": 0.007015199599131452,
-      "delta_7d_abs": 84.0,
-      "delta_30d_abs": 233.0,
-      "delta_7d_pct": 0.007015199599131452,
-      "delta_30d_pct": 0.019704016913319237,
+      "tld": "gov",
+      "count": 17298,
+      "share_pct": 0.06829665273753972,
+      "delta_abs": 65.0,
+      "delta_pct": 0.0037718331108918934,
+      "delta_7d_abs": 65.0,
+      "delta_30d_abs": 231.0,
+      "delta_7d_pct": 0.0037718331108918934,
+      "delta_30d_pct": 0.013534891896642644,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "estate",
-      "count": 11581,
-      "share_pct": 0.06799972191807012,
-      "delta_abs": 27.0,
-      "delta_pct": 0.0023368530379089493,
-      "delta_7d_abs": 27.0,
-      "delta_30d_abs": 160.0,
-      "delta_7d_pct": 0.0023368530379089493,
-      "delta_30d_pct": 0.014009281148761054,
+      "tld": "eus",
+      "count": 16643,
+      "share_pct": 0.0657105556428994,
+      "delta_abs": 135.0,
+      "delta_pct": 0.008177853162103222,
+      "delta_7d_abs": 135.0,
+      "delta_30d_abs": 248.0,
+      "delta_7d_pct": 0.008177853162103222,
+      "delta_30d_pct": 0.015126562976517231,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "lawyer",
-      "count": 8044,
-      "share_pct": 0.04723165211198998,
-      "delta_abs": -35.0,
-      "delta_pct": -0.0043322193340759995,
-      "delta_7d_abs": -35.0,
-      "delta_30d_abs": -104.0,
-      "delta_7d_pct": -0.0043322193340759995,
-      "delta_30d_pct": -0.012763868433971527,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "parts",
-      "count": 7765,
-      "share_pct": 0.045593458310492566,
-      "delta_abs": 17.0,
-      "delta_pct": 0.0021941146102219928,
-      "delta_7d_abs": 17.0,
+      "tld": "wedding",
+      "count": 12608,
+      "share_pct": 0.0497794078919471,
+      "delta_abs": 16.0,
+      "delta_pct": 0.0012706480304955528,
+      "delta_7d_abs": 16.0,
       "delta_30d_abs": 84.0,
-      "delta_7d_pct": 0.0021941146102219928,
-      "delta_30d_pct": 0.010936076031766696,
+      "delta_7d_pct": 0.0012706480304955528,
+      "delta_30d_pct": 0.00670712232513574,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "fish",
-      "count": 6085,
-      "share_pct": 0.035729065527282326,
-      "delta_abs": 41.0,
-      "delta_pct": 0.0067835870284579745,
-      "delta_7d_abs": 41.0,
-      "delta_30d_abs": 119.0,
-      "delta_7d_pct": 0.0067835870284579745,
-      "delta_30d_pct": 0.019946362722091854,
+      "tld": "contact",
+      "count": 12364,
+      "share_pct": 0.04881603737119559,
+      "delta_abs": 87.0,
+      "delta_pct": 0.00708642176427466,
+      "delta_7d_abs": 87.0,
+      "delta_30d_abs": 241.0,
+      "delta_7d_pct": 0.00708642176427466,
+      "delta_30d_pct": 0.019879567763754845,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "black",
-      "count": 5914,
-      "share_pct": 0.034725011261848425,
-      "delta_abs": -3.0,
-      "delta_pct": -0.000507013689369613,
-      "delta_7d_abs": -3.0,
-      "delta_30d_abs": 24.0,
-      "delta_7d_pct": -0.000507013689369613,
-      "delta_30d_pct": 0.0040747028862478775,
+      "tld": "coupons",
+      "count": 11243,
+      "share_pct": 0.044390060511513424,
+      "delta_abs": -388.0,
+      "delta_pct": -0.03335912647235835,
+      "delta_7d_abs": -388.0,
+      "delta_30d_abs": 1412.0,
+      "delta_7d_pct": -0.03335912647235835,
+      "delta_30d_pct": 0.143627301393551,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "trading",
-      "count": 5651,
-      "share_pct": 0.03318076405828635,
-      "delta_abs": 62.0,
-      "delta_pct": 0.011093218822687422,
-      "delta_7d_abs": 62.0,
-      "delta_30d_abs": 156.0,
-      "delta_7d_pct": 0.011093218822687422,
-      "delta_30d_pct": 0.028389444949954504,
+      "tld": "rip",
+      "count": 11137,
+      "share_pct": 0.043971547088563996,
+      "delta_abs": 44.0,
+      "delta_pct": 0.003966465338501758,
+      "delta_7d_abs": 44.0,
+      "delta_30d_abs": -251.0,
+      "delta_7d_pct": 0.003966465338501758,
+      "delta_30d_pct": -0.02204074464348437,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "voyage",
-      "count": 5208,
-      "share_pct": 0.030579617627951746,
-      "delta_abs": -31.0,
-      "delta_pct": -0.005917159763313609,
-      "delta_7d_abs": -31.0,
-      "delta_30d_abs": -6.0,
-      "delta_7d_pct": -0.005917159763313609,
-      "delta_30d_pct": -0.0011507479861910242,
+      "tld": "pizza",
+      "count": 10746,
+      "share_pct": 0.042427785311458084,
+      "delta_abs": 56.0,
+      "delta_pct": 0.005238540692235735,
+      "delta_7d_abs": 56.0,
+      "delta_30d_abs": 28.0,
+      "delta_7d_pct": 0.005238540692235735,
+      "delta_30d_pct": 0.0026124276917335325,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "boo",
-      "count": 4176,
-      "share_pct": 0.0245200620611226,
-      "delta_abs": 73.0,
-      "delta_pct": 0.017791859614915913,
-      "delta_7d_abs": 73.0,
-      "delta_30d_abs": 188.0,
-      "delta_7d_pct": 0.017791859614915913,
-      "delta_30d_pct": 0.04714142427281846,
+      "tld": "computer",
+      "count": 10299,
+      "share_pct": 0.04066292210336002,
+      "delta_abs": 88.0,
+      "delta_pct": 0.008618156889628832,
+      "delta_7d_abs": 88.0,
+      "delta_30d_abs": 337.0,
+      "delta_7d_pct": 0.008618156889628832,
+      "delta_30d_pct": 0.03382854848424011,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "how",
-      "count": 4061,
-      "share_pct": 0.02384482088846237,
-      "delta_abs": 39.0,
-      "delta_pct": 0.009696668324216808,
-      "delta_7d_abs": 39.0,
-      "delta_30d_abs": 91.0,
-      "delta_7d_pct": 0.009696668324216808,
-      "delta_30d_pct": 0.02292191435768262,
+      "tld": "frl",
+      "count": 9991,
+      "share_pct": 0.039446864232903195,
+      "delta_abs": 14.0,
+      "delta_pct": 0.001403227423073068,
+      "delta_7d_abs": 14.0,
+      "delta_30d_abs": 25.0,
+      "delta_7d_pct": 0.001403227423073068,
+      "delta_30d_pct": 0.0025085289985952238,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "holiday",
-      "count": 3396,
-      "share_pct": 0.019940165411774985,
+      "tld": "fan",
+      "count": 8859,
+      "share_pct": 0.034977456734990434,
+      "delta_abs": 161.0,
+      "delta_pct": 0.01851000229937917,
+      "delta_7d_abs": 161.0,
+      "delta_30d_abs": 423.0,
+      "delta_7d_pct": 0.01851000229937917,
+      "delta_30d_pct": 0.050142247510668564,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "villas",
+      "count": 6772,
+      "share_pct": 0.026737480190693667,
       "delta_abs": -39.0,
-      "delta_pct": -0.011353711790393014,
+      "delta_pct": -0.00572603141976215,
       "delta_7d_abs": -39.0,
-      "delta_30d_abs": -30.0,
-      "delta_7d_pct": -0.011353711790393014,
-      "delta_30d_pct": -0.008756567425569177,
+      "delta_30d_abs": -602.0,
+      "delta_7d_pct": -0.00572603141976215,
+      "delta_30d_pct": -0.08163818822891239,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "channel",
-      "count": 3226,
-      "share_pct": 0.018941982808712045,
-      "delta_abs": 63.0,
-      "delta_pct": 0.01991779955738223,
-      "delta_7d_abs": 63.0,
-      "delta_30d_abs": 292.0,
-      "delta_7d_pct": 0.01991779955738223,
-      "delta_30d_pct": 0.09952283571915474,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "esq",
-      "count": 2500,
-      "share_pct": 0.01467915592739619,
-      "delta_abs": 25.0,
-      "delta_pct": 0.010101010101010102,
-      "delta_7d_abs": 25.0,
-      "delta_30d_abs": 61.0,
-      "delta_7d_pct": 0.010101010101010102,
-      "delta_30d_pct": 0.025010250102501026,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "new",
-      "count": 2104,
-      "share_pct": 0.012353977628496634,
-      "delta_abs": 13.0,
-      "delta_pct": 0.006217120994739359,
-      "delta_7d_abs": 13.0,
-      "delta_30d_abs": 26.0,
-      "delta_7d_pct": 0.006217120994739359,
-      "delta_30d_pct": 0.012512030798845043,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "soy",
-      "count": 1946,
-      "share_pct": 0.011426254973885195,
+      "tld": "insure",
+      "count": 6413,
+      "share_pct": 0.025320062088440416,
       "delta_abs": 22.0,
-      "delta_pct": 0.011434511434511435,
+      "delta_pct": 0.0034423407917383822,
       "delta_7d_abs": 22.0,
-      "delta_30d_abs": 43.0,
-      "delta_7d_pct": 0.011434511434511435,
-      "delta_30d_pct": 0.02259590120861797,
+      "delta_30d_abs": 66.0,
+      "delta_7d_pct": 0.0034423407917383822,
+      "delta_30d_pct": 0.010398613518197574,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "bible",
-      "count": 1482,
-      "share_pct": 0.008701803633760462,
+      "tld": "army",
+      "count": 5679,
+      "share_pct": 0.022422054046507583,
+      "delta_abs": 26.0,
+      "delta_pct": 0.004599327790553688,
+      "delta_7d_abs": 26.0,
+      "delta_30d_abs": 26.0,
+      "delta_7d_pct": 0.004599327790553688,
+      "delta_30d_pct": 0.004599327790553688,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "toys",
+      "count": 5281,
+      "share_pct": 0.02085065459052765,
+      "delta_abs": 6.0,
+      "delta_pct": 0.001137440758293839,
+      "delta_7d_abs": 6.0,
+      "delta_30d_abs": 33.0,
+      "delta_7d_pct": 0.001137440758293839,
+      "delta_30d_pct": 0.006288109756097561,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "irish",
+      "count": 5009,
+      "share_pct": 0.01977673335428006,
+      "delta_abs": 33.0,
+      "delta_pct": 0.006631832797427652,
+      "delta_7d_abs": 33.0,
+      "delta_30d_abs": 134.0,
+      "delta_7d_pct": 0.006631832797427652,
+      "delta_30d_pct": 0.027487179487179488,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "contractors",
+      "count": 3608,
+      "share_pct": 0.014245249339637145,
+      "delta_abs": 7.0,
+      "delta_pct": 0.0019439044709802832,
+      "delta_7d_abs": 7.0,
+      "delta_30d_abs": 40.0,
+      "delta_7d_pct": 0.0019439044709802832,
+      "delta_30d_pct": 0.011210762331838564,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "supplies",
+      "count": 2742,
+      "share_pct": 0.010826073638937098,
       "delta_abs": 1.0,
-      "delta_pct": 0.0006752194463200541,
+      "delta_pct": 0.00036483035388544326,
       "delta_7d_abs": 1.0,
-      "delta_30d_abs": 18.0,
-      "delta_7d_pct": 0.0006752194463200541,
-      "delta_30d_pct": 0.012295081967213115,
+      "delta_30d_abs": 2.0,
+      "delta_7d_pct": 0.00036483035388544326,
+      "delta_30d_pct": 0.00072992700729927,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "pharmacy",
-      "count": 1193,
-      "share_pct": 0.007004893208553462,
-      "delta_abs": 2.0,
-      "delta_pct": 0.0016792611251049538,
-      "delta_7d_abs": 2.0,
-      "delta_30d_abs": 19.0,
-      "delta_7d_pct": 0.0016792611251049538,
-      "delta_30d_pct": 0.016183986371379896,
+      "tld": "giving",
+      "count": 2133,
+      "share_pct": 0.008421595576897459,
+      "delta_abs": -6.0,
+      "delta_pct": -0.002805049088359046,
+      "delta_7d_abs": -6.0,
+      "delta_30d_abs": 34.0,
+      "delta_7d_pct": -0.002805049088359046,
+      "delta_30d_pct": 0.016198189614101955,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "kyoto",
-      "count": 949,
-      "share_pct": 0.005572207590039594,
-      "delta_abs": -4.0,
-      "delta_pct": -0.004197271773347324,
-      "delta_7d_abs": -4.0,
-      "delta_30d_abs": -8.0,
-      "delta_7d_pct": -0.004197271773347324,
-      "delta_30d_pct": -0.008359456635318705,
+      "tld": "desi",
+      "count": 1851,
+      "share_pct": 0.007308191942258414,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "abudhabi",
-      "count": 866,
-      "share_pct": 0.005084859613250041,
+      "tld": "surgery",
+      "count": 1637,
+      "share_pct": 0.006463268616681266,
+      "delta_abs": 8.0,
+      "delta_pct": 0.004910988336402701,
+      "delta_7d_abs": 8.0,
+      "delta_30d_abs": 23.0,
+      "delta_7d_pct": 0.004910988336402701,
+      "delta_30d_pct": 0.014250309789343246,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "bargains",
+      "count": 1559,
+      "share_pct": 0.006155305909227913,
       "delta_abs": 5.0,
-      "delta_pct": 0.005807200929152149,
+      "delta_pct": 0.0032175032175032173,
       "delta_7d_abs": 5.0,
-      "delta_30d_abs": 9.0,
-      "delta_7d_pct": 0.005807200929152149,
-      "delta_30d_pct": 0.010501750291715286,
+      "delta_30d_abs": -2.0,
+      "delta_7d_pct": 0.0032175032175032173,
+      "delta_30d_pct": -0.0012812299807815502,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "juegos",
-      "count": 469,
-      "share_pct": 0.0027538096519795253,
-      "delta_abs": 0.0,
-      "delta_pct": 0.0,
-      "delta_7d_abs": 0.0,
+      "tld": "organic",
+      "count": 1557,
+      "share_pct": 0.006147409429549622,
+      "delta_abs": 12.0,
+      "delta_pct": 0.007766990291262136,
+      "delta_7d_abs": 12.0,
       "delta_30d_abs": 1.0,
-      "delta_7d_pct": 0.0,
-      "delta_30d_pct": 0.002136752136752137,
+      "delta_7d_pct": 0.007766990291262136,
+      "delta_30d_pct": 0.0006426735218508997,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "xn--ngbc5azd",
-      "count": 401,
-      "share_pct": 0.002354536610754349,
-      "delta_abs": -4.0,
-      "delta_pct": -0.009876543209876543,
-      "delta_7d_abs": -4.0,
-      "delta_30d_abs": -6.0,
-      "delta_7d_pct": -0.009876543209876543,
-      "delta_30d_pct": -0.014742014742014743,
+      "tld": "republican",
+      "count": 1324,
+      "share_pct": 0.005227469547028709,
+      "delta_abs": 20.0,
+      "delta_pct": 0.015337423312883436,
+      "delta_7d_abs": 20.0,
+      "delta_30d_abs": 103.0,
+      "delta_7d_pct": 0.015337423312883436,
+      "delta_30d_pct": 0.08435708435708436,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "car",
-      "count": 309,
-      "share_pct": 0.0018143436726261691,
-      "delta_abs": -3.0,
-      "delta_pct": -0.009615384615384616,
-      "delta_7d_abs": -3.0,
-      "delta_30d_abs": 1.0,
-      "delta_7d_pct": -0.009615384615384616,
-      "delta_30d_pct": 0.003246753246753247,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "protection",
-      "count": 104,
-      "share_pct": 0.0006106528865796815,
-      "delta_abs": 0.0,
-      "delta_pct": 0.0,
-      "delta_7d_abs": 0.0,
-      "delta_30d_abs": 1.0,
-      "delta_7d_pct": 0.0,
-      "delta_30d_pct": 0.009708737864077669,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "cba",
-      "count": 85,
-      "share_pct": 0.0004990913015314705,
+      "tld": "seat",
+      "count": 794,
+      "share_pct": 0.0031349024322815666,
       "delta_abs": 1.0,
-      "delta_pct": 0.011904761904761904,
+      "delta_pct": 0.0012610340479192938,
       "delta_7d_abs": 1.0,
       "delta_30d_abs": 1.0,
-      "delta_7d_pct": 0.011904761904761904,
-      "delta_30d_pct": 0.011904761904761904,
+      "delta_7d_pct": 0.0012610340479192938,
+      "delta_30d_pct": 0.0012610340479192938,
       "anomaly_score": 0.0,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "pru",
-      "count": 75,
-      "share_pct": 0.0004403746778218857,
+      "tld": "basketball",
+      "count": 725,
+      "share_pct": 0.002862473883380524,
+      "delta_abs": 3.0,
+      "delta_pct": 0.004155124653739612,
+      "delta_7d_abs": 3.0,
+      "delta_30d_abs": 21.0,
+      "delta_7d_pct": 0.004155124653739612,
+      "delta_30d_pct": 0.029829545454545456,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "viajes",
+      "count": 658,
+      "share_pct": 0.0025979418141577723,
+      "delta_abs": -2.0,
+      "delta_pct": -0.0030303030303030303,
+      "delta_7d_abs": -2.0,
+      "delta_30d_abs": -5.0,
+      "delta_7d_pct": -0.0030303030303030303,
+      "delta_30d_pct": -0.007541478129713424,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--rhqv96g",
+      "count": 518,
+      "share_pct": 0.002045188236677395,
+      "delta_abs": 41.0,
+      "delta_pct": 0.0859538784067086,
+      "delta_7d_abs": 41.0,
+      "delta_30d_abs": 40.0,
+      "delta_7d_pct": 0.0859538784067086,
+      "delta_30d_pct": 0.08368200836820083,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "insurance",
+      "count": 160,
+      "share_pct": 0.0006317183742632881,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -905,9 +961,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "canon",
-      "count": 74,
-      "share_pct": 0.00043450301545092725,
+      "tld": "target",
+      "count": 154,
+      "share_pct": 0.0006080289352284148,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -919,9 +975,23 @@
       "cadence": "rolling"
     },
     {
-      "tld": "marriott",
-      "count": 55,
-      "share_pct": 0.0003229414304027162,
+      "tld": "gmo",
+      "count": 142,
+      "share_pct": 0.0005606500571586681,
+      "delta_abs": 1.0,
+      "delta_pct": 0.0070921985815602835,
+      "delta_7d_abs": 1.0,
+      "delta_30d_abs": 4.0,
+      "delta_7d_pct": 0.0070921985815602835,
+      "delta_30d_pct": 0.028985507246376812,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--cck2b3b",
+      "count": 140,
+      "share_pct": 0.000552753577480377,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -933,9 +1003,23 @@
       "cadence": "rolling"
     },
     {
-      "tld": "trust",
-      "count": 51,
-      "share_pct": 0.0002994547809188823,
+      "tld": "yandex",
+      "count": 119,
+      "share_pct": 0.0004698405408583205,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 2.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.017094017094017096,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--rovu88b",
+      "count": 49,
+      "share_pct": 0.000193463752118132,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -947,9 +1031,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "ipiranga",
-      "count": 38,
-      "share_pct": 0.0002231231700964221,
+      "tld": "ismaili",
+      "count": 34,
+      "share_pct": 0.0001342401545309487,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -961,9 +1045,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "sap",
-      "count": 32,
-      "share_pct": 0.00018789319587067123,
+      "tld": "nhk",
+      "count": 29,
+      "share_pct": 0.00011449895533522097,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -975,9 +1059,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hitachi",
-      "count": 16,
-      "share_pct": 9.394659793533561e-05,
+      "tld": "praxi",
+      "count": 19,
+      "share_pct": 7.501655694376545e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -989,9 +1073,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "amex",
-      "count": 9,
-      "share_pct": 5.284496133862629e-05,
+      "tld": "sfr",
+      "count": 14,
+      "share_pct": 5.5275357748037705e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1003,23 +1087,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--zfr164b",
-      "count": 9,
-      "share_pct": 5.284496133862629e-05,
-      "delta_abs": 2.0,
-      "delta_pct": 0.2857142857142857,
-      "delta_7d_abs": 2.0,
-      "delta_30d_abs": -3.0,
-      "delta_7d_pct": 0.2857142857142857,
-      "delta_30d_pct": -0.25,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "chanel",
-      "count": 5,
-      "share_pct": 2.935831185479238e-05,
+      "tld": "yodobashi",
+      "count": 13,
+      "share_pct": 5.132711790889215e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1031,9 +1101,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "grainger",
-      "count": 5,
-      "share_pct": 2.935831185479238e-05,
+      "tld": "lexus",
+      "count": 12,
+      "share_pct": 4.7378878069746605e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1045,9 +1115,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "play",
-      "count": 5,
-      "share_pct": 2.935831185479238e-05,
+      "tld": "sony",
+      "count": 8,
+      "share_pct": 3.1585918713164406e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1059,9 +1129,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "volvo",
-      "count": 5,
-      "share_pct": 2.935831185479238e-05,
+      "tld": "bbc",
+      "count": 6,
+      "share_pct": 2.3689439034873302e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1073,23 +1143,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "yahoo",
-      "count": 5,
-      "share_pct": 2.935831185479238e-05,
-      "delta_abs": 0.0,
-      "delta_pct": 0.0,
-      "delta_7d_abs": 0.0,
-      "delta_30d_abs": 0.0,
-      "delta_7d_pct": 0.0,
-      "delta_30d_pct": 0.0,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "jaguar",
+      "tld": "americanexpress",
       "count": 4,
-      "share_pct": 2.3486649483833904e-05,
+      "share_pct": 1.5792959356582203e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1101,9 +1157,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "nokia",
+      "tld": "eurovision",
       "count": 4,
-      "share_pct": 2.3486649483833904e-05,
+      "share_pct": 1.5792959356582203e-05,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1115,9 +1171,23 @@
       "cadence": "rolling"
     },
     {
-      "tld": "caravan",
+      "tld": "bcg",
+      "count": 3,
+      "share_pct": 1.1844719517436651e-05,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "nextdirect",
       "count": 2,
-      "share_pct": 1.1743324741916952e-05,
+      "share_pct": 7.896479678291101e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1129,9 +1199,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hdfcbank",
+      "tld": "travelersinsurance",
       "count": 2,
-      "share_pct": 1.1743324741916952e-05,
+      "share_pct": 7.896479678291101e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1143,37 +1213,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hughes",
-      "count": 2,
-      "share_pct": 1.1743324741916952e-05,
-      "delta_abs": 0.0,
-      "delta_pct": 0.0,
-      "delta_7d_abs": 0.0,
-      "delta_30d_abs": 0.0,
-      "delta_7d_pct": 0.0,
-      "delta_30d_pct": 0.0,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "star",
-      "count": 2,
-      "share_pct": 1.1743324741916952e-05,
-      "delta_abs": 0.0,
-      "delta_pct": 0.0,
-      "delta_7d_abs": 0.0,
-      "delta_30d_abs": 0.0,
-      "delta_7d_pct": 0.0,
-      "delta_30d_pct": 0.0,
-      "anomaly_score": 0.0,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "cal",
+      "tld": "aramco",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1185,9 +1227,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "goldpoint",
+      "tld": "banamex",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1199,9 +1241,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hotels",
+      "tld": "dclk",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1213,9 +1255,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "intuit",
+      "tld": "drive",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1227,9 +1269,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "sina",
+      "tld": "nba",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1241,9 +1283,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--30rr7y",
+      "tld": "nikon",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1255,9 +1297,9 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--eckvdtc9d",
+      "tld": "obi",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1269,9 +1311,121 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--fzys8d69uvgm",
+      "tld": "pccw",
       "count": 1,
-      "share_pct": 5.871662370958476e-06,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "pnc",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "song",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "tkmaxx",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--42c2d9a",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--c2br7g",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--j1aef",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--mgba3a3ejt",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
+      "delta_abs": 0.0,
+      "delta_pct": 0.0,
+      "delta_7d_abs": 0.0,
+      "delta_30d_abs": 0.0,
+      "delta_7d_pct": 0.0,
+      "delta_30d_pct": 0.0,
+      "anomaly_score": 0.0,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--nqv7fs00ema",
+      "count": 1,
+      "share_pct": 3.948239839145551e-06,
       "delta_abs": 0.0,
       "delta_pct": 0.0,
       "delta_7d_abs": 0.0,
@@ -1288,356 +1442,411 @@
       {
         "rank": 1,
         "tld": "xyz",
-        "count": 12453092
+        "count": 12584156
       },
       {
         "rank": 2,
-        "tld": "app",
-        "count": 2041759
+        "tld": "top",
+        "count": 6298735
       },
       {
         "rank": 3,
-        "tld": "dev",
-        "count": 876411
+        "tld": "app",
+        "count": 2046609
       },
       {
         "rank": 4,
-        "tld": "club",
-        "count": 563835
+        "tld": "pro",
+        "count": 1153316
       },
       {
         "rank": 5,
-        "tld": "buzz",
-        "count": 289872
+        "tld": "dev",
+        "count": 877719
       },
       {
         "rank": 6,
-        "tld": "pics",
-        "count": 122361
+        "tld": "tech",
+        "count": 651436
       },
       {
         "rank": 7,
-        "tld": "cat",
-        "count": 119267
+        "tld": "fun",
+        "count": 453330
       },
       {
         "rank": 8,
-        "tld": "design",
-        "count": 116755
+        "tld": "lat",
+        "count": 268500
       },
       {
         "rank": 9,
-        "tld": "news",
-        "count": 76937
+        "tld": "boats",
+        "count": 268171
       },
       {
         "rank": 10,
-        "tld": "africa",
-        "count": 63780
+        "tld": "company",
+        "count": 109153
       },
       {
         "rank": 11,
-        "tld": "works",
-        "count": 41397
+        "tld": "fit",
+        "count": 100995
       },
       {
         "rank": 12,
-        "tld": "energy",
-        "count": 29835
+        "tld": "tokyo",
+        "count": 73074
       },
       {
         "rank": 13,
-        "tld": "video",
-        "count": 27921
+        "tld": "bar",
+        "count": 61513
       },
       {
         "rank": 14,
-        "tld": "bayern",
-        "count": 27535
+        "tld": "center",
+        "count": 47925
       },
       {
         "rank": 15,
-        "tld": "cash",
-        "count": 22148
+        "tld": "church",
+        "count": 34556
       },
       {
         "rank": 16,
-        "tld": "show",
-        "count": 20797
+        "tld": "photography",
+        "count": 32857
       },
       {
         "rank": 17,
-        "tld": "gay",
-        "count": 19805
+        "tld": "yoga",
+        "count": 27592
       },
       {
         "rank": 18,
-        "tld": "aero",
-        "count": 14033
+        "tld": "school",
+        "count": 25638
       },
       {
         "rank": 19,
-        "tld": "tours",
-        "count": 13431
+        "tld": "ventures",
+        "count": 24123
       },
       {
         "rank": 20,
-        "tld": "vet",
-        "count": 12058
+        "tld": "gallery",
+        "count": 17966
       },
       {
         "rank": 21,
-        "tld": "estate",
-        "count": 11581
+        "tld": "gov",
+        "count": 17298
       },
       {
         "rank": 22,
-        "tld": "lawyer",
-        "count": 8044
+        "tld": "eus",
+        "count": 16643
       },
       {
         "rank": 23,
-        "tld": "parts",
-        "count": 7765
+        "tld": "wedding",
+        "count": 12608
       },
       {
         "rank": 24,
-        "tld": "fish",
-        "count": 6085
+        "tld": "contact",
+        "count": 12364
       },
       {
         "rank": 25,
-        "tld": "black",
-        "count": 5914
+        "tld": "coupons",
+        "count": 11243
       },
       {
         "rank": 26,
-        "tld": "trading",
-        "count": 5651
+        "tld": "rip",
+        "count": 11137
       },
       {
         "rank": 27,
-        "tld": "voyage",
-        "count": 5208
+        "tld": "pizza",
+        "count": 10746
       },
       {
         "rank": 28,
-        "tld": "boo",
-        "count": 4176
+        "tld": "computer",
+        "count": 10299
       },
       {
         "rank": 29,
-        "tld": "how",
-        "count": 4061
+        "tld": "frl",
+        "count": 9991
       },
       {
         "rank": 30,
-        "tld": "holiday",
-        "count": 3396
+        "tld": "fan",
+        "count": 8859
       },
       {
         "rank": 31,
-        "tld": "channel",
-        "count": 3226
+        "tld": "villas",
+        "count": 6772
       },
       {
         "rank": 32,
-        "tld": "esq",
-        "count": 2500
+        "tld": "insure",
+        "count": 6413
       },
       {
         "rank": 33,
-        "tld": "new",
-        "count": 2104
+        "tld": "army",
+        "count": 5679
       },
       {
         "rank": 34,
-        "tld": "soy",
-        "count": 1946
+        "tld": "toys",
+        "count": 5281
       },
       {
         "rank": 35,
-        "tld": "bible",
-        "count": 1482
+        "tld": "irish",
+        "count": 5009
       },
       {
         "rank": 36,
-        "tld": "pharmacy",
-        "count": 1193
+        "tld": "contractors",
+        "count": 3608
       },
       {
         "rank": 37,
-        "tld": "kyoto",
-        "count": 949
+        "tld": "supplies",
+        "count": 2742
       },
       {
         "rank": 38,
-        "tld": "abudhabi",
-        "count": 866
+        "tld": "giving",
+        "count": 2133
       },
       {
         "rank": 39,
-        "tld": "juegos",
-        "count": 469
+        "tld": "desi",
+        "count": 1851
       },
       {
         "rank": 40,
-        "tld": "xn--ngbc5azd",
-        "count": 401
+        "tld": "surgery",
+        "count": 1637
       },
       {
         "rank": 41,
-        "tld": "car",
-        "count": 309
+        "tld": "bargains",
+        "count": 1559
       },
       {
         "rank": 42,
-        "tld": "protection",
-        "count": 104
+        "tld": "organic",
+        "count": 1557
       },
       {
         "rank": 43,
-        "tld": "cba",
-        "count": 85
+        "tld": "republican",
+        "count": 1324
       },
       {
         "rank": 44,
-        "tld": "pru",
-        "count": 75
+        "tld": "seat",
+        "count": 794
       },
       {
         "rank": 45,
-        "tld": "canon",
-        "count": 74
+        "tld": "basketball",
+        "count": 725
       },
       {
         "rank": 46,
-        "tld": "marriott",
-        "count": 55
+        "tld": "viajes",
+        "count": 658
       },
       {
         "rank": 47,
-        "tld": "trust",
-        "count": 51
+        "tld": "xn--rhqv96g",
+        "count": 518
       },
       {
         "rank": 48,
-        "tld": "ipiranga",
-        "count": 38
+        "tld": "insurance",
+        "count": 160
       },
       {
         "rank": 49,
-        "tld": "sap",
-        "count": 32
+        "tld": "target",
+        "count": 154
       },
       {
         "rank": 50,
-        "tld": "hitachi",
-        "count": 16
+        "tld": "gmo",
+        "count": 142
       },
       {
         "rank": 51,
-        "tld": "amex",
-        "count": 9
+        "tld": "xn--cck2b3b",
+        "count": 140
       },
       {
         "rank": 52,
-        "tld": "xn--zfr164b",
-        "count": 9
+        "tld": "yandex",
+        "count": 119
       },
       {
         "rank": 53,
-        "tld": "chanel",
-        "count": 5
+        "tld": "xn--rovu88b",
+        "count": 49
       },
       {
         "rank": 54,
-        "tld": "grainger",
-        "count": 5
+        "tld": "ismaili",
+        "count": 34
       },
       {
         "rank": 55,
-        "tld": "play",
-        "count": 5
+        "tld": "nhk",
+        "count": 29
       },
       {
         "rank": 56,
-        "tld": "volvo",
-        "count": 5
+        "tld": "praxi",
+        "count": 19
       },
       {
         "rank": 57,
-        "tld": "yahoo",
-        "count": 5
+        "tld": "sfr",
+        "count": 14
       },
       {
         "rank": 58,
-        "tld": "jaguar",
-        "count": 4
+        "tld": "yodobashi",
+        "count": 13
       },
       {
         "rank": 59,
-        "tld": "nokia",
-        "count": 4
+        "tld": "lexus",
+        "count": 12
       },
       {
         "rank": 60,
-        "tld": "caravan",
-        "count": 2
+        "tld": "sony",
+        "count": 8
       },
       {
         "rank": 61,
-        "tld": "hdfcbank",
-        "count": 2
+        "tld": "bbc",
+        "count": 6
       },
       {
         "rank": 62,
-        "tld": "hughes",
-        "count": 2
+        "tld": "americanexpress",
+        "count": 4
       },
       {
         "rank": 63,
-        "tld": "star",
-        "count": 2
+        "tld": "eurovision",
+        "count": 4
       },
       {
         "rank": 64,
-        "tld": "cal",
-        "count": 1
+        "tld": "bcg",
+        "count": 3
       },
       {
         "rank": 65,
-        "tld": "goldpoint",
-        "count": 1
+        "tld": "nextdirect",
+        "count": 2
       },
       {
         "rank": 66,
-        "tld": "hotels",
-        "count": 1
+        "tld": "travelersinsurance",
+        "count": 2
       },
       {
         "rank": 67,
-        "tld": "intuit",
+        "tld": "aramco",
         "count": 1
       },
       {
         "rank": 68,
-        "tld": "sina",
+        "tld": "banamex",
         "count": 1
       },
       {
         "rank": 69,
-        "tld": "xn--30rr7y",
+        "tld": "dclk",
         "count": 1
       },
       {
         "rank": 70,
-        "tld": "xn--eckvdtc9d",
+        "tld": "drive",
         "count": 1
       },
       {
         "rank": 71,
-        "tld": "xn--fzys8d69uvgm",
+        "tld": "nba",
+        "count": 1
+      },
+      {
+        "rank": 72,
+        "tld": "nikon",
+        "count": 1
+      },
+      {
+        "rank": 73,
+        "tld": "obi",
+        "count": 1
+      },
+      {
+        "rank": 74,
+        "tld": "pccw",
+        "count": 1
+      },
+      {
+        "rank": 75,
+        "tld": "pnc",
+        "count": 1
+      },
+      {
+        "rank": 76,
+        "tld": "song",
+        "count": 1
+      },
+      {
+        "rank": 77,
+        "tld": "tkmaxx",
+        "count": 1
+      },
+      {
+        "rank": 78,
+        "tld": "xn--42c2d9a",
+        "count": 1
+      },
+      {
+        "rank": 79,
+        "tld": "xn--c2br7g",
+        "count": 1
+      },
+      {
+        "rank": 80,
+        "tld": "xn--j1aef",
+        "count": 1
+      },
+      {
+        "rank": 81,
+        "tld": "xn--mgba3a3ejt",
+        "count": 1
+      },
+      {
+        "rank": 82,
+        "tld": "xn--nqv7fs00ema",
         "count": 1
       }
     ],
@@ -1645,401 +1854,391 @@
       {
         "rank": 1,
         "tld": "xyz",
-        "count": 10985764
+        "count": 10907586
       },
       {
         "rank": 2,
-        "tld": "shop",
-        "count": 4145748
+        "tld": "app",
+        "count": 1911543
       },
       {
         "rank": 3,
-        "tld": "app",
-        "count": 1905575
+        "tld": "biz",
+        "count": 1310736
       },
       {
         "rank": 4,
         "tld": "dev",
-        "count": 839261
+        "count": 840485
       },
       {
         "rank": 5,
-        "tld": "asia",
-        "count": 773972
+        "tld": "art",
+        "count": 317029
       },
       {
         "rank": 6,
-        "tld": "cfd",
-        "count": 676650
+        "tld": "email",
+        "count": 124928
       },
       {
         "rank": 7,
-        "tld": "space",
-        "count": 591706
+        "tld": "casa",
+        "count": 95991
       },
       {
         "rank": 8,
-        "tld": "cloud",
-        "count": 583240
+        "tld": "xin",
+        "count": 61891
       },
       {
         "rank": 9,
-        "tld": "one",
-        "count": 267030
+        "tld": "hair",
+        "count": 43837
       },
       {
         "rank": 10,
-        "tld": "wiki",
-        "count": 196876
+        "tld": "xxx",
+        "count": 35890
       },
       {
         "rank": 11,
-        "tld": "baby",
-        "count": 125719
+        "tld": "farm",
+        "count": 27960
       },
       {
         "rank": 12,
-        "tld": "agency",
-        "count": 124507
+        "tld": "party",
+        "count": 27948
       },
       {
         "rank": 13,
-        "tld": "rest",
-        "count": 116039
+        "tld": "software",
+        "count": 26839
       },
       {
         "rank": 14,
-        "tld": "solutions",
-        "count": 103438
+        "tld": "realtor",
+        "count": 20193
       },
       {
         "rank": 15,
-        "tld": "monster",
-        "count": 50125
+        "tld": "paris",
+        "count": 19155
       },
       {
         "rank": 16,
-        "tld": "study",
-        "count": 48819
+        "tld": "day",
+        "count": 15381
       },
       {
         "rank": 17,
-        "tld": "events",
-        "count": 37518
+        "tld": "blue",
+        "count": 15051
       },
       {
         "rank": 18,
-        "tld": "finance",
-        "count": 34849
+        "tld": "sale",
+        "count": 14949
       },
       {
         "rank": 19,
-        "tld": "foundation",
-        "count": 31092
+        "tld": "kiwi",
+        "count": 13371
       },
       {
         "rank": 20,
-        "tld": "living",
-        "count": 28636
+        "tld": "direct",
+        "count": 12371
       },
       {
         "rank": 21,
-        "tld": "coffee",
-        "count": 28449
+        "tld": "express",
+        "count": 11202
       },
       {
         "rank": 22,
-        "tld": "swiss",
-        "count": 23108
+        "tld": "ceo",
+        "count": 10902
       },
       {
         "rank": 23,
-        "tld": "dog",
-        "count": 18326
+        "tld": "dvag",
+        "count": 9448
       },
       {
         "rank": 24,
-        "tld": "pub",
-        "count": 17399
+        "tld": "promo",
+        "count": 6813
       },
       {
         "rank": 25,
-        "tld": "wien",
-        "count": 14708
+        "tld": "cpa",
+        "count": 6594
       },
       {
         "rank": 26,
-        "tld": "rent",
-        "count": 11219
+        "tld": "ski",
+        "count": 6479
       },
       {
         "rank": 27,
-        "tld": "productions",
-        "count": 10929
+        "tld": "diy",
+        "count": 5976
       },
       {
         "rank": 28,
-        "tld": "download",
-        "count": 10098
+        "tld": "barcelona",
+        "count": 4564
       },
       {
         "rank": 29,
-        "tld": "repair",
-        "count": 9056
+        "tld": "bingo",
+        "count": 4453
       },
       {
         "rank": 30,
-        "tld": "dance",
-        "count": 8797
+        "tld": "kaufen",
+        "count": 4422
       },
       {
         "rank": 31,
-        "tld": "university",
-        "count": 7994
+        "tld": "dating",
+        "count": 4417
       },
       {
         "rank": 32,
-        "tld": "review",
-        "count": 7529
+        "tld": "ruhr",
+        "count": 4334
       },
       {
         "rank": 33,
-        "tld": "locker",
-        "count": 7463
+        "tld": "okinawa",
+        "count": 4107
       },
       {
         "rank": 34,
-        "tld": "equipment",
-        "count": 4291
+        "tld": "yokohama",
+        "count": 3668
       },
       {
         "rank": 35,
-        "tld": "gives",
-        "count": 3520
+        "tld": "discount",
+        "count": 3341
       },
       {
         "rank": 36,
-        "tld": "catering",
-        "count": 3008
+        "tld": "singles",
+        "count": 3124
       },
       {
         "rank": 37,
-        "tld": "futbol",
-        "count": 2579
+        "tld": "limo",
+        "count": 2216
       },
       {
         "rank": 38,
-        "tld": "plumbing",
-        "count": 2455
+        "tld": "rehab",
+        "count": 2100
       },
       {
         "rank": 39,
-        "tld": "xn--80asehdb",
-        "count": 1869
+        "tld": "vodka",
+        "count": 1762
       },
       {
         "rank": 40,
-        "tld": "lease",
-        "count": 1831
+        "tld": "durban",
+        "count": 1578
       },
       {
         "rank": 41,
-        "tld": "florist",
-        "count": 1743
+        "tld": "xn--q9jyb4c",
+        "count": 1526
       },
       {
         "rank": 42,
-        "tld": "career",
-        "count": 1349
+        "tld": "condos",
+        "count": 1340
       },
       {
         "rank": 43,
-        "tld": "hot",
-        "count": 1192
+        "tld": "versicherung",
+        "count": 1231
       },
       {
         "rank": 44,
-        "tld": "xn--d1acj3b",
-        "count": 1040
+        "tld": "xn--9dbq2a",
+        "count": 981
       },
       {
         "rank": 45,
-        "tld": "physio",
-        "count": 954
+        "tld": "xn--nqv7f",
+        "count": 536
       },
       {
         "rank": 46,
-        "tld": "gmx",
-        "count": 478
+        "tld": "lidl",
+        "count": 137
       },
       {
         "rank": 47,
-        "tld": "lundbeck",
-        "count": 272
+        "tld": "cisco",
+        "count": 44
       },
       {
         "rank": 48,
-        "tld": "godaddy",
-        "count": 138
+        "tld": "walter",
+        "count": 30
       },
       {
         "rank": 49,
-        "tld": "kfh",
-        "count": 94
+        "tld": "pioneer",
+        "count": 26
       },
       {
         "rank": 50,
-        "tld": "mango",
-        "count": 51
+        "tld": "hyatt",
+        "count": 22
       },
       {
         "rank": 51,
-        "tld": "smart",
-        "count": 50
+        "tld": "dell",
+        "count": 21
       },
       {
         "rank": 52,
-        "tld": "airbus",
-        "count": 48
+        "tld": "bbva",
+        "count": 13
       },
       {
         "rank": 53,
-        "tld": "anz",
-        "count": 45
+        "tld": "ntt",
+        "count": 13
       },
       {
         "rank": 54,
-        "tld": "jio",
-        "count": 36
+        "tld": "genting",
+        "count": 8
       },
       {
         "rank": 55,
-        "tld": "latrobe",
-        "count": 27
-      },
-      {
-        "rank": 56,
-        "tld": "xbox",
-        "count": 25
-      },
-      {
-        "rank": 57,
-        "tld": "amfam",
-        "count": 9
-      },
-      {
-        "rank": 58,
-        "tld": "cfa",
+        "tld": "aetna",
         "count": 7
       },
       {
-        "rank": 59,
-        "tld": "beats",
-        "count": 6
+        "rank": 56,
+        "tld": "ericsson",
+        "count": 5
       },
       {
-        "rank": 60,
-        "tld": "aarp",
-        "count": 4
+        "rank": 57,
+        "tld": "frogans",
+        "count": 5
       },
       {
-        "rank": 61,
-        "tld": "zara",
-        "count": 4
-      },
-      {
-        "rank": 62,
-        "tld": "xn--8y0a063a",
+        "rank": 58,
+        "tld": "crown",
         "count": 3
       },
       {
-        "rank": 63,
-        "tld": "ads",
+        "rank": 59,
+        "tld": "pohl",
+        "count": 3
+      },
+      {
+        "rank": 60,
+        "tld": "docs",
         "count": 2
+      },
+      {
+        "rank": 61,
+        "tld": "ups",
+        "count": 2
+      },
+      {
+        "rank": 62,
+        "tld": "asda",
+        "count": 1
+      },
+      {
+        "rank": 63,
+        "tld": "blockbuster",
+        "count": 1
       },
       {
         "rank": 64,
-        "tld": "anquan",
-        "count": 2
+        "tld": "comsec",
+        "count": 1
       },
       {
         "rank": 65,
-        "tld": "xn--mgba7c0bbn0a",
-        "count": 2
+        "tld": "ggee",
+        "count": 1
       },
       {
         "rank": 66,
-        "tld": "accenture",
+        "tld": "imdb",
         "count": 1
       },
       {
         "rank": 67,
-        "tld": "barefoot",
+        "tld": "joy",
         "count": 1
       },
       {
         "rank": 68,
-        "tld": "bofa",
+        "tld": "netflix",
         "count": 1
       },
       {
         "rank": 69,
-        "tld": "fidelity",
+        "tld": "playstation",
         "count": 1
       },
       {
         "rank": 70,
-        "tld": "george",
+        "tld": "ril",
         "count": 1
       },
       {
         "rank": 71,
-        "tld": "grocery",
+        "tld": "secure",
         "count": 1
       },
       {
         "rank": 72,
-        "tld": "lifeinsurance",
+        "tld": "tci",
         "count": 1
       },
       {
         "rank": 73,
-        "tld": "mls",
+        "tld": "tunes",
         "count": 1
       },
       {
         "rank": 74,
-        "tld": "norton",
+        "tld": "xn--efvy88h",
         "count": 1
       },
       {
         "rank": 75,
-        "tld": "pin",
+        "tld": "xn--mgbt3dhd",
         "count": 1
       },
       {
         "rank": 76,
-        "tld": "safety",
+        "tld": "xn--ngbrx",
         "count": 1
       },
       {
         "rank": 77,
-        "tld": "save",
+        "tld": "xn--qcka1pmc",
         "count": 1
       },
       {
         "rank": 78,
-        "tld": "scholarships",
-        "count": 1
-      },
-      {
-        "rank": 79,
-        "tld": "search",
-        "count": 1
-      },
-      {
-        "rank": 80,
-        "tld": "viva",
+        "tld": "zero",
         "count": 1
       }
     ],
@@ -2450,526 +2649,562 @@
         "count": 1
       }
     ],
-    "date_utc_today": "2026-12-24",
-    "date_utc_d30": "2026-11-24",
+    "date_utc_today": "2026-12-25",
+    "date_utc_d30": "2026-11-25",
     "date_utc_d90": "2026-08-18"
   },
   "radar_points": [
     {
       "tld": "xyz",
-      "growth_pct": 0.4425553565216564,
-      "volatility": 0.007366458460755543,
+      "growth_pct": 1.0524615091577256,
+      "volatility": 0.00714610762104732,
       "anomaly_score": 0.0,
-      "count": 12453092,
+      "count": 12584156,
       "sector": "other",
       "cadence": "core"
+    },
+    {
+      "tld": "top",
+      "growth_pct": -0.6991552845832224,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 6298735,
+      "sector": "other",
+      "cadence": "rolling"
     },
     {
       "tld": "app",
-      "growth_pct": 0.26626241137886314,
-      "volatility": 0.0011076079976574458,
+      "growth_pct": 0.2375402777702951,
+      "volatility": 0.0011072557081998557,
       "anomaly_score": 0.0,
-      "count": 2041759,
+      "count": 2046609,
       "sector": "ai_tech",
       "cadence": "core"
+    },
+    {
+      "tld": "pro",
+      "growth_pct": -0.21957790516795375,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1153316,
+      "sector": "other",
+      "cadence": "rolling"
     },
     {
       "tld": "dev",
-      "growth_pct": 0.3346353928159288,
-      "volatility": 0.0011347465247638785,
-      "anomaly_score": 4.446879263597158,
-      "count": 876411,
+      "growth_pct": 0.1492450459886971,
+      "volatility": 0.0011347270162841106,
+      "anomaly_score": 0.0,
+      "count": 877719,
       "sector": "ai_tech",
       "cadence": "core"
     },
     {
-      "tld": "club",
-      "growth_pct": 0.47311023201111946,
+      "tld": "tech",
+      "growth_pct": 1.812964572171619,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 563835,
+      "count": 651436,
+      "sector": "ai_tech",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "fun",
+      "growth_pct": 2.7262694907534346,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 453330,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "buzz",
-      "growth_pct": 0.8376701082570339,
+      "tld": "lat",
+      "growth_pct": 2.588202929781527,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 289872,
+      "count": 268500,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "pics",
-      "growth_pct": 1.0329452563784989,
+      "tld": "boats",
+      "growth_pct": 100.67872964559388,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 122361,
+      "count": 268171,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "cat",
-      "growth_pct": 0.4844471404980959,
+      "tld": "company",
+      "growth_pct": 1.0226936176514143,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 119267,
+      "count": 109153,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "design",
-      "growth_pct": 0.1106099840515837,
+      "tld": "fit",
+      "growth_pct": 1.6393937564156753,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 116755,
+      "count": 100995,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "news",
-      "growth_pct": 0.42683722751599,
+      "tld": "tokyo",
+      "growth_pct": 0.07669341806129995,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 76937,
-      "sector": "media_social",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "africa",
-      "growth_pct": 0.5264319263625761,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 63780,
+      "count": 73074,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "works",
-      "growth_pct": 1.600196343109584,
+      "tld": "bar",
+      "growth_pct": 1.229305861830629,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 41397,
+      "count": 61513,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "energy",
-      "growth_pct": 0.5425625126373257,
+      "tld": "center",
+      "growth_pct": -0.4610879182503583,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 29835,
+      "count": 47925,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "video",
-      "growth_pct": 1.1007712640764746,
+      "tld": "church",
+      "growth_pct": 0.23786041654580264,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 27921,
-      "sector": "media_social",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "bayern",
-      "growth_pct": 0.061777745475688636,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 27535,
+      "count": 34556,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "cash",
-      "growth_pct": 0.82855321861058,
+      "tld": "photography",
+      "growth_pct": -0.25197328476017,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 22148,
+      "count": 32857,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "show",
-      "growth_pct": 0.829050712692718,
+      "tld": "yoga",
+      "growth_pct": 0.15608552034556608,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 20797,
+      "count": 27592,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "gay",
-      "growth_pct": 0.9532062391681109,
+      "tld": "school",
+      "growth_pct": 0.6043007377177837,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 19805,
+      "count": 25638,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "aero",
-      "growth_pct": 0.27869086751464917,
+      "tld": "ventures",
+      "growth_pct": -0.23573200992555834,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 14033,
+      "count": 24123,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "tours",
-      "growth_pct": -0.14868782990112261,
+      "tld": "gallery",
+      "growth_pct": 0.3799307185160353,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 13431,
+      "count": 17966,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "vet",
-      "growth_pct": 0.7015199599131452,
+      "tld": "gov",
+      "growth_pct": 0.37718331108918934,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 12058,
+      "count": 17298,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "estate",
-      "growth_pct": 0.23368530379089492,
+      "tld": "eus",
+      "growth_pct": 0.8177853162103222,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 11581,
+      "count": 16643,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "lawyer",
-      "growth_pct": -0.43322193340759996,
+      "tld": "wedding",
+      "growth_pct": 0.12706480304955528,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 8044,
+      "count": 12608,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "parts",
-      "growth_pct": 0.21941146102219927,
+      "tld": "contact",
+      "growth_pct": 0.708642176427466,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 7765,
+      "count": 12364,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "fish",
-      "growth_pct": 0.6783587028457975,
+      "tld": "coupons",
+      "growth_pct": -3.335912647235835,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 6085,
+      "count": 11243,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "black",
-      "growth_pct": -0.0507013689369613,
+      "tld": "rip",
+      "growth_pct": 0.3966465338501758,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5914,
+      "count": 11137,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "trading",
-      "growth_pct": 1.1093218822687423,
+      "tld": "pizza",
+      "growth_pct": 0.5238540692235735,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5651,
+      "count": 10746,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "voyage",
-      "growth_pct": -0.591715976331361,
+      "tld": "computer",
+      "growth_pct": 0.8618156889628833,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5208,
+      "count": 10299,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "boo",
-      "growth_pct": 1.7791859614915913,
+      "tld": "frl",
+      "growth_pct": 0.14032274230730682,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 4176,
+      "count": 9991,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "how",
-      "growth_pct": 0.9696668324216808,
+      "tld": "fan",
+      "growth_pct": 1.851000229937917,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 4061,
+      "count": 8859,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "holiday",
-      "growth_pct": -1.1353711790393013,
+      "tld": "villas",
+      "growth_pct": -0.572603141976215,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 3396,
+      "count": 6772,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "channel",
-      "growth_pct": 1.991779955738223,
+      "tld": "insure",
+      "growth_pct": 0.34423407917383825,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 3226,
+      "count": 6413,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "esq",
-      "growth_pct": 1.0101010101010102,
+      "tld": "army",
+      "growth_pct": 0.4599327790553688,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 2500,
+      "count": 5679,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "new",
-      "growth_pct": 0.6217120994739359,
+      "tld": "toys",
+      "growth_pct": 0.1137440758293839,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 2104,
+      "count": 5281,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "soy",
-      "growth_pct": 1.1434511434511436,
+      "tld": "irish",
+      "growth_pct": 0.6631832797427653,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 1946,
+      "count": 5009,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "bible",
-      "growth_pct": 0.0675219446320054,
+      "tld": "contractors",
+      "growth_pct": 0.19439044709802833,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 1482,
+      "count": 3608,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "pharmacy",
-      "growth_pct": 0.16792611251049538,
+      "tld": "supplies",
+      "growth_pct": 0.036483035388544326,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 1193,
+      "count": 2742,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "kyoto",
-      "growth_pct": -0.4197271773347324,
+      "tld": "giving",
+      "growth_pct": -0.2805049088359046,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 949,
+      "count": 2133,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "abudhabi",
-      "growth_pct": 0.5807200929152149,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 866,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "juegos",
+      "tld": "desi",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 469,
+      "count": 1851,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "xn--ngbc5azd",
-      "growth_pct": -0.9876543209876543,
+      "tld": "surgery",
+      "growth_pct": 0.49109883364027007,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 401,
+      "count": 1637,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "car",
-      "growth_pct": -0.9615384615384616,
+      "tld": "bargains",
+      "growth_pct": 0.32175032175032175,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 309,
+      "count": 1559,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "protection",
+      "tld": "organic",
+      "growth_pct": 0.7766990291262136,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1557,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "republican",
+      "growth_pct": 1.5337423312883436,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1324,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "seat",
+      "growth_pct": 0.12610340479192939,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 794,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "basketball",
+      "growth_pct": 0.41551246537396125,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 725,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "viajes",
+      "growth_pct": -0.30303030303030304,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 658,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--rhqv96g",
+      "growth_pct": 8.59538784067086,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 518,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "insurance",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 104,
+      "count": 160,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "cba",
-      "growth_pct": 1.1904761904761905,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 85,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "pru",
+      "tld": "target",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 75,
+      "count": 154,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "canon",
+      "tld": "gmo",
+      "growth_pct": 0.7092198581560284,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 142,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--cck2b3b",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 74,
+      "count": 140,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "marriott",
+      "tld": "yandex",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 55,
+      "count": 119,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "trust",
+      "tld": "xn--rovu88b",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 51,
+      "count": 49,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "ipiranga",
+      "tld": "ismaili",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 38,
+      "count": 34,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "sap",
+      "tld": "nhk",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 32,
+      "count": 29,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "hitachi",
+      "tld": "praxi",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 16,
+      "count": 19,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "amex",
+      "tld": "sfr",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 9,
+      "count": 14,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "xn--zfr164b",
-      "growth_pct": 28.57142857142857,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 9,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "chanel",
+      "tld": "yodobashi",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5,
+      "count": 13,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "grainger",
+      "tld": "lexus",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5,
+      "count": 12,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "play",
+      "tld": "sony",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5,
+      "count": 8,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "volvo",
+      "tld": "bbc",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
-      "count": 5,
+      "count": 6,
       "sector": "other",
       "cadence": "rolling"
     },
     {
-      "tld": "yahoo",
-      "growth_pct": 0.0,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 5,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "jaguar",
+      "tld": "americanexpress",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -2978,7 +3213,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "nokia",
+      "tld": "eurovision",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -2987,7 +3222,16 @@
       "cadence": "rolling"
     },
     {
-      "tld": "caravan",
+      "tld": "bcg",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 3,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "nextdirect",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -2996,7 +3240,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hdfcbank",
+      "tld": "travelersinsurance",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3005,25 +3249,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hughes",
-      "growth_pct": 0.0,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 2,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "star",
-      "growth_pct": 0.0,
-      "volatility": null,
-      "anomaly_score": 0.0,
-      "count": 2,
-      "sector": "other",
-      "cadence": "rolling"
-    },
-    {
-      "tld": "cal",
+      "tld": "aramco",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3032,7 +3258,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "goldpoint",
+      "tld": "banamex",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3041,7 +3267,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "hotels",
+      "tld": "dclk",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3050,7 +3276,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "intuit",
+      "tld": "drive",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3059,7 +3285,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "sina",
+      "tld": "nba",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3068,7 +3294,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--30rr7y",
+      "tld": "nikon",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3077,7 +3303,7 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--eckvdtc9d",
+      "tld": "obi",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3086,7 +3312,79 @@
       "cadence": "rolling"
     },
     {
-      "tld": "xn--fzys8d69uvgm",
+      "tld": "pccw",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "pnc",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "song",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "tkmaxx",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--42c2d9a",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--c2br7g",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--j1aef",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--mgba3a3ejt",
+      "growth_pct": 0.0,
+      "volatility": null,
+      "anomaly_score": 0.0,
+      "count": 1,
+      "sector": "other",
+      "cadence": "rolling"
+    },
+    {
+      "tld": "xn--nqv7fs00ema",
       "growth_pct": 0.0,
       "volatility": null,
       "anomaly_score": 0.0,
@@ -3098,15 +3396,11 @@
   "sector_indices": [
     {
       "sector": "other",
-      "total_delegated": 14007924,
-      "delta_7d_pct": 0.03396643945805043,
-      "delta_30d_pct": -0.024525639244532514,
-      "volatility": 0.25653775459334416,
+      "total_delegated": 21751978,
+      "delta_7d_pct": 0.6763518625427074,
+      "delta_30d_pct": 0.6556996750176116,
+      "volatility": 0.2717284012955026,
       "series_30d": [
-        {
-          "date_utc": "2026-11-24",
-          "sector_count": 14360115
-        },
         {
           "date_utc": "2026-11-25",
           "sector_count": 13137635
@@ -3222,20 +3516,20 @@
         {
           "date_utc": "2026-12-24",
           "sector_count": 14007924
+        },
+        {
+          "date_utc": "2026-12-25",
+          "sector_count": 21751978
         }
       ]
     },
     {
       "sector": "ai_tech",
-      "total_delegated": 2918170,
-      "delta_7d_pct": 0.015324310764385417,
-      "delta_30d_pct": -0.1231660575058983,
-      "volatility": 0.12282021863488445,
+      "total_delegated": 3575764,
+      "delta_7d_pct": 0.24230249699826567,
+      "delta_30d_pct": 0.28677047156269087,
+      "volatility": 0.12341519461528845,
       "series_30d": [
-        {
-          "date_utc": "2026-11-24",
-          "sector_count": 3328076
-        },
         {
           "date_utc": "2026-11-25",
           "sector_count": 2778867
@@ -3351,6 +3645,10 @@
         {
           "date_utc": "2026-12-24",
           "sector_count": 2918170
+        },
+        {
+          "date_utc": "2026-12-25",
+          "sector_count": 3575764
         }
       ]
     },
@@ -3486,7 +3784,7 @@
     {
       "sector": "finance",
       "total_delegated": 35061,
-      "delta_7d_pct": 13.90688775510204,
+      "delta_7d_pct": 0.5353389385181293,
       "delta_30d_pct": 0.0060833883325203016,
       "volatility": 4.051260522676851,
       "series_30d": [
@@ -3615,8 +3913,8 @@
     {
       "sector": "geo_local",
       "total_delegated": 18999,
-      "delta_7d_pct": -0.6859565605474561,
-      "delta_30d_pct": -0.4646359332732191,
+      "delta_7d_pct": -0.4645001268355929,
+      "delta_30d_pct": -0.008144087705559907,
       "volatility": 1.0809624963662885,
       "series_30d": [
         {
@@ -3745,7 +4043,7 @@
       "sector": "commerce",
       "total_delegated": 15279,
       "delta_7d_pct": 0.5340361445783133,
-      "delta_30d_pct": -0.9963145372077609,
+      "delta_30d_pct": 0.02207505518763797,
       "volatility": 42.36925879637202,
       "series_30d": [
         {
@@ -3874,9 +4172,9 @@
   "market_risk": {
     "concentration_risk": "high",
     "concentration_score": 100.0,
-    "top10_share_pct": 98.19808663661316,
-    "top3_share_pct": 90.25486067954394,
-    "hhi": 0.5532692072357578,
+    "top10_share_pct": 97.56544819510557,
+    "top3_share_pct": 82.63468571339679,
+    "hhi": 0.3197812981705071,
     "fragmentation": "low",
     "tiny_tld_saturation_trend": "rising",
     "core_dominance": "stable"
@@ -3884,320 +4182,320 @@
   "top_movers_abs": [
     {
       "tld": "xyz",
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "count": 12453092
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "count": 12584156
     },
     {
       "tld": "app",
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "count": 2041759
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "count": 2046609
     },
     {
       "tld": "dev",
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "count": 876411
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "count": 877719
     }
   ],
   "top_movers_pct": [
     {
       "tld": "xyz",
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "count": 12453092
-    },
-    {
-      "tld": "dev",
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "count": 876411
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "count": 12584156
     },
     {
       "tld": "app",
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "count": 2041759
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "count": 2046609
+    },
+    {
+      "tld": "dev",
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "count": 877719
     }
   ],
   "top_decliners_abs": [
     {
       "tld": "dev",
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "count": 876411
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "count": 877719
     },
     {
       "tld": "app",
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "count": 2041759
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "count": 2046609
     },
     {
       "tld": "xyz",
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "count": 12453092
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "count": 12584156
     }
   ],
   "core_movers_abs": [
     {
       "tld": "xyz",
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "count": 12453092
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "count": 12584156
     },
     {
       "tld": "app",
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "count": 2041759
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "count": 2046609
     },
     {
       "tld": "dev",
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "count": 876411
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "count": 877719
     }
   ],
   "core_movers_pct": [
     {
       "tld": "xyz",
-      "delta_abs": 54869.0,
-      "delta_pct": 0.004425553565216564,
-      "count": 12453092
-    },
-    {
-      "tld": "dev",
-      "delta_abs": 2923.0,
-      "delta_pct": 0.003346353928159288,
-      "count": 876411
+      "delta_abs": 131064.0,
+      "delta_pct": 0.010524615091577257,
+      "count": 12584156
     },
     {
       "tld": "app",
-      "delta_abs": 5422.0,
-      "delta_pct": 0.0026626241137886314,
-      "count": 2041759
+      "delta_abs": 4850.0,
+      "delta_pct": 0.002375402777702951,
+      "count": 2046609
+    },
+    {
+      "tld": "dev",
+      "delta_abs": 1308.0,
+      "delta_pct": 0.001492450459886971,
+      "count": 877719
     }
   ],
   "rolling_updates": [
     {
-      "tld": "club",
-      "count": 563835,
-      "prev_date_utc": "2026-12-10",
+      "tld": "boats",
+      "count": 268171,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 2655.0,
-      "delta_pct": 0.0047311023201111945,
+      "delta_abs": 134539.0,
+      "delta_pct": 1.0067872964559388,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "buzz",
-      "count": 289872,
-      "prev_date_utc": "2026-12-10",
+      "tld": "top",
+      "count": 6298735,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 2408.0,
-      "delta_pct": 0.00837670108257034,
+      "delta_abs": -44348.0,
+      "delta_pct": -0.0069915528458322235,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "pics",
-      "count": 122361,
-      "prev_date_utc": "2026-12-10",
+      "tld": "fun",
+      "count": 453330,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 1251.0,
-      "delta_pct": 0.010329452563784989,
+      "delta_abs": 12031.0,
+      "delta_pct": 0.027262694907534347,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "works",
-      "count": 41397,
-      "prev_date_utc": "2026-12-10",
+      "tld": "tech",
+      "count": 651436,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 652.0,
-      "delta_pct": 0.01600196343109584,
+      "delta_abs": 11600.0,
+      "delta_pct": 0.01812964572171619,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "cat",
-      "count": 119267,
-      "prev_date_utc": "2026-12-10",
+      "tld": "lat",
+      "count": 268500,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 575.0,
-      "delta_pct": 0.004844471404980959,
+      "delta_abs": 6774.0,
+      "delta_pct": 0.025882029297815273,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "africa",
-      "count": 63780,
-      "prev_date_utc": "2026-12-10",
+      "tld": "pro",
+      "count": 1153316,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 334.0,
-      "delta_pct": 0.005264319263625761,
+      "delta_abs": -2538.0,
+      "delta_pct": -0.0021957790516795375,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "news",
-      "count": 76937,
-      "prev_date_utc": "2026-12-10",
+      "tld": "fit",
+      "count": 100995,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 327.0,
-      "delta_pct": 0.0042683722751599,
+      "delta_abs": 1629.0,
+      "delta_pct": 0.016393937564156753,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "video",
-      "count": 27921,
-      "prev_date_utc": "2026-12-10",
+      "tld": "company",
+      "count": 109153,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 304.0,
-      "delta_pct": 0.011007712640764746,
+      "delta_abs": 1105.0,
+      "delta_pct": 0.010226936176514143,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "gay",
-      "count": 19805,
-      "prev_date_utc": "2026-12-10",
+      "tld": "bar",
+      "count": 61513,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 187.0,
-      "delta_pct": 0.009532062391681109,
+      "delta_abs": 747.0,
+      "delta_pct": 0.012293058618306289,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "cash",
-      "count": 22148,
-      "prev_date_utc": "2026-12-10",
+      "tld": "coupons",
+      "count": 11243,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 182.0,
-      "delta_pct": 0.0082855321861058,
+      "delta_abs": -388.0,
+      "delta_pct": -0.03335912647235835,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "show",
-      "count": 20797,
-      "prev_date_utc": "2026-12-10",
+      "tld": "center",
+      "count": 47925,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 171.0,
-      "delta_pct": 0.00829050712692718,
+      "delta_abs": -222.0,
+      "delta_pct": -0.004610879182503583,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "energy",
-      "count": 29835,
-      "prev_date_utc": "2026-12-10",
+      "tld": "fan",
+      "count": 8859,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
       "delta_abs": 161.0,
-      "delta_pct": 0.005425625126373256,
+      "delta_pct": 0.01851000229937917,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "design",
-      "count": 116755,
-      "prev_date_utc": "2026-12-10",
+      "tld": "school",
+      "count": 25638,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 129.0,
-      "delta_pct": 0.001106099840515837,
+      "delta_abs": 154.0,
+      "delta_pct": 0.006043007377177837,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "vet",
-      "count": 12058,
-      "prev_date_utc": "2026-12-10",
+      "tld": "eus",
+      "count": 16643,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 84.0,
-      "delta_pct": 0.007015199599131452,
+      "delta_abs": 135.0,
+      "delta_pct": 0.008177853162103222,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "boo",
-      "count": 4176,
-      "prev_date_utc": "2026-12-10",
+      "tld": "computer",
+      "count": 10299,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 73.0,
-      "delta_pct": 0.017791859614915913,
+      "delta_abs": 88.0,
+      "delta_pct": 0.008618156889628832,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "channel",
-      "count": 3226,
-      "prev_date_utc": "2026-12-10",
+      "tld": "contact",
+      "count": 12364,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 63.0,
-      "delta_pct": 0.01991779955738223,
+      "delta_abs": 87.0,
+      "delta_pct": 0.00708642176427466,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "trading",
-      "count": 5651,
-      "prev_date_utc": "2026-12-10",
+      "tld": "photography",
+      "count": 32857,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 62.0,
-      "delta_pct": 0.011093218822687422,
+      "delta_abs": -83.0,
+      "delta_pct": -0.0025197328476017,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "fish",
-      "count": 6085,
-      "prev_date_utc": "2026-12-10",
+      "tld": "church",
+      "count": 34556,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 41.0,
-      "delta_pct": 0.0067835870284579745,
+      "delta_abs": 82.0,
+      "delta_pct": 0.0023786041654580265,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "aero",
-      "count": 14033,
-      "prev_date_utc": "2026-12-10",
+      "tld": "gallery",
+      "count": 17966,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 39.0,
-      "delta_pct": 0.0027869086751464915,
+      "delta_abs": 68.0,
+      "delta_pct": 0.0037993071851603532,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
     },
     {
-      "tld": "how",
-      "count": 4061,
-      "prev_date_utc": "2026-12-10",
+      "tld": "gov",
+      "count": 17298,
+      "prev_date_utc": "2026-12-11",
       "days_since_prev": 14,
-      "delta_abs": 39.0,
-      "delta_pct": 0.009696668324216808,
+      "delta_abs": 65.0,
+      "delta_pct": 0.0037718331108918934,
       "cadence": "rolling",
       "status": "ok",
       "is_first_seen": false
@@ -4205,40 +4503,35 @@
   ],
   "anomalies": [
     {
-      "tld": "dev",
-      "reason": "robust_z",
-      "delta_pct": 0.003346353928159288,
-      "z": 1.7387026111757968,
-      "robust_z": 4.446879263597158
+      "tld": "boats",
+      "reason": "suspicious_jump",
+      "delta_pct": 1.0067872964559388,
+      "z": null,
+      "robust_z": null
     }
   ],
   "sector_snapshot": [
     {
       "sector": "ai_tech",
-      "sector_count": 2918170,
-      "sector_delta_pct": -0.006383562632664583
-    },
-    {
-      "sector": "media_social",
-      "sector_count": 104858,
-      "sector_delta_pct": -0.7271859235034096
+      "sector_count": 3575764,
+      "sector_delta_pct": 0.22534465092849285
     },
     {
       "sector": "other",
-      "sector_count": 14007924,
-      "sector_delta_pct": -0.04612209894044618
+      "sector_count": 21751978,
+      "sector_delta_pct": 0.5528338103490568
     }
   ],
   "insights": [
     {
       "kind": "market",
       "severity": "info",
-      "text": "Top 10 TLDs hold 98.20% of delegations; median TLD has 1,193 names; 29 TLDs have <100."
+      "text": "Top 10 TLDs hold 97.57% of delegations; median TLD has 1,558 names; 30 TLDs have <100."
     },
     {
       "kind": "movers",
       "severity": "positive",
-      "text": "Core movers: .xyz +54,869, .app +5,422, .dev +2,923 (day-over-day)."
+      "text": "Core movers: .xyz +131,064, .app +4,850, .dev +1,308 (day-over-day)."
     },
     {
       "kind": "approvals",
@@ -4248,41 +4541,41 @@
     {
       "kind": "coverage",
       "severity": "neutral",
-      "text": "Observed today: 71 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 71. Missing ever: 1."
+      "text": "Observed today: 82 (core+rolling) out of 1,023 approved TLDs; snapshot rows today: 82. Missing ever: 1."
     }
   ],
   "security_status": {
-    "date_utc": "2026-12-24",
-    "checked_at_utc": "2026-12-24T10:48:16.910496+00:00",
+    "date_utc": "2026-12-25",
+    "checked_at_utc": "2026-12-25T10:58:35.076996+00:00",
     "no_raw_zones_tracked": true,
     "no_ai_dir_tracked": true,
     "no_env_tracked": true,
-    "last_local_run_id": "aaec0fd1-a725-4a27-a72c-249fb715ecf5",
+    "last_local_run_id": "2f321ece-5fad-4b76-b6fb-8bd0c7c862f2",
     "runtime_read_only": true,
     "runtime_platform": "gcp-cloud-run"
   },
   "model_version": "rootfetch_model_v1",
   "methodology_version": "2026-03-01",
   "dvi_components": {
-    "dispersion_norm": 0.091693,
-    "concentration_norm": 0.140416,
-    "anomaly_norm": 0.004888
+    "dispersion_norm": 0.108201,
+    "concentration_norm": 0.852953,
+    "anomaly_norm": 0.009775
   },
   "regime": "FRAGMENTING",
-  "regime_confidence": 0.6,
+  "regime_confidence": 1.0,
   "regime_inputs": {
-    "delta_hhi": 0.03844,
-    "top10_share_delta": -0.000424,
+    "delta_hhi": -0.233488,
+    "top10_share_delta": -0.006326,
     "median_delta": 0.0
   },
-  "regime_base": "STABLE",
-  "regime_candidate": "STABLE",
-  "regime_duration_snapshots": 3,
-  "dvi_band": "stable",
+  "regime_base": "ELEVATED",
+  "regime_candidate": "FRAGMENTING",
+  "regime_duration_snapshots": 4,
+  "dvi_band": "elevated",
   "model_calibration": {
     "window_dates": 180,
     "dispersion_p99": 3.0,
-    "concentration_p99": 0.273759,
+    "concentration_p99": 0.273741,
     "anomaly_p99": 0.2,
     "anomaly_z_threshold": 2.5,
     "weights": {
@@ -4294,5 +4587,5 @@
     "hysteresis_snapshots": 2,
     "min_regime_duration_snapshots": 3
   },
-  "model_effective_date_utc": "2026-12-24"
+  "model_effective_date_utc": "2026-12-25"
 }
